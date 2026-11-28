@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-11-28 02:02",
+ "exported_at": "2026-11-29 02:01",
  "meta": {
-  "lastImportedAt": "2026-11-28 02:02",
-  "lastSearchPeriod": "20261121~20261127",
+  "lastImportedAt": "2026-11-29 02:01",
+  "lastSearchPeriod": "20261122~20261128",
   "total": 1359,
   "bySource": {
    "contract": 764,
@@ -3319,9 +3319,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-11-28 02:02",
+   "last_imported_at": "2026-11-29 02:01",
    "first_imported_at": "2026-11-26 02:04",
-   "import_count": 3
+   "import_count": 4
   },
   {
    "id": "plan:R26DD20942900",
