@@ -1,17 +1,51 @@
 {
- "exported_at": "2026-11-29 02:01",
+ "exported_at": "2026-11-30 02:01",
  "meta": {
-  "lastImportedAt": "2026-11-29 02:01",
-  "lastSearchPeriod": "20261122~20261128",
-  "total": 1359,
+  "lastImportedAt": "2026-11-30 02:01",
+  "lastSearchPeriod": "20261123~20261129",
+  "total": 1360,
   "bySource": {
    "contract": 764,
-   "bid": 251,
+   "bid": 252,
    "award": 76,
    "plan": 268
   }
  },
  "records": [
+  {
+   "id": "bid:R26BK01859394-000",
+   "source": "bid",
+   "name": "2027학년도 인천신현초등학교 늘봄학교 프로그램 운영 용역",
+   "institution": "인천광역시교육청 인천광역시서부교육지원청 인천신현초등학교",
+   "contract_institution": "인천광역시교육청 인천광역시서부교육지원청 인천신현초등학교",
+   "jurisdiction": "",
+   "counterpart": "",
+   "counterpart_bizno": "",
+   "amount": "89,461,900",
+   "date": "2026-11-29",
+   "registered_at": "2026-11-29 21:44:32",
+   "method": "제한경쟁",
+   "bid_method": "전자입찰",
+   "close_at": "2026-12-10 11:00:00",
+   "open_at": "2026-12-18 10:00:00",
+   "notice_kind": "등록공고",
+   "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859394&bidPbancOrd=000",
+   "classification": "",
+   "changed_at": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "인천",
+   "school_name": "인천신현초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "last_imported_at": "2026-11-30 02:00",
+   "first_imported_at": "2026-11-30 02:00",
+   "import_count": 1
+  },
   {
    "id": "contract:R26TA02477190",
    "contract_no": "R26TA02477190",
@@ -3319,9 +3353,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-11-29 02:01",
+   "last_imported_at": "2026-11-30 02:01",
    "first_imported_at": "2026-11-26 02:04",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "plan:R26DD20942900",
