@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-06 02:01",
+ "exported_at": "2026-12-07 02:01",
  "meta": {
-  "lastImportedAt": "2026-12-06 02:01",
-  "lastSearchPeriod": "20261129~20261205",
+  "lastImportedAt": "2026-12-07 02:01",
+  "lastSearchPeriod": "20261130~20261206",
   "total": 1451,
   "bySource": {
    "contract": 797,
@@ -954,9 +954,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-05 02:03",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "award:R26BK01874594-000-0",
@@ -1002,9 +1002,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-05 02:03",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "bid:R26BK01878842-000",
@@ -1594,9 +1594,9 @@
    "school_category": "기타기관",
    "is_negotiated": true,
    "public_org": true,
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-03 02:02",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "bid:R26BK01874594-000",
@@ -1630,9 +1630,9 @@
    "school_category": "기타기관",
    "is_negotiated": true,
    "public_org": true,
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-03 02:02",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "contract:R26TA02487876",
@@ -2442,9 +2442,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-02 02:02",
-   "import_count": 5
+   "import_count": 6
   },
   {
    "id": "bid:R26BK01870537-001",
@@ -2475,9 +2475,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-02 02:02",
-   "import_count": 5
+   "import_count": 6
   },
   {
    "id": "bid:R26BK01870537-000",
@@ -2508,9 +2508,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-06 02:01",
+   "last_imported_at": "2026-12-07 02:01",
    "first_imported_at": "2026-12-02 02:02",
-   "import_count": 5
+   "import_count": 6
   },
   {
    "id": "bid:R26BK01869826-000",
