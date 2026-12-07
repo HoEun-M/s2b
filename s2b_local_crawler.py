@@ -550,7 +550,7 @@ def filter_records(records, covers, backfill_terms=None):
         if backfill_terms:
             if not any(term in name for term in backfill_terms):
                 continue
-        elif is_excluded_contract_name(name) or is_irrelevant_uncategorized(name, record.get("계약대상자", "")):
+        elif is_excluded_contract_name(name) or is_irrelevant_uncategorized(name, record.get("계약대상자", ""), institution=record.get("계약기관", "")):
             continue
         tagged = dict(record)
         tagged["매칭키워드"] = tag_keywords(name) or list(covers)
@@ -1882,6 +1882,12 @@ PURCHASE_TYPE_MANUAL_OVERRIDES = {
     "contract:R26TA01931534": "aiep",
     "contract:R26TA01573010": "aiep",
 }
+# 미분류 재검토(2026-12-07)에서 규칙으로 묶이지 않아 건별로 정한 유형은 purchase_type_manual_overrides.json 에 둔다.
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "purchase_type_manual_overrides.json"), "r", encoding="utf-8") as _overrides_file:
+        PURCHASE_TYPE_MANUAL_OVERRIDES.update(json.load(_overrides_file).get("overrides", {}))
+except (OSError, ValueError):
+    pass
 # 키워드에 하나도 걸리지 않은 계약(미분류)을 계약명 표현으로 한 번 더 나누는 보조 규칙 (2026-11-24).
 #   1) 구독·이용권·라이선스·소프트웨어            -> 코스웨어  ("프로그램 구독", "소프트웨어 라이선스 구입")
 #   2) 물품                                       -> 기타기기  ("AI 디지털 활용 선도학교 운영 물품 구입")
@@ -1990,19 +1996,179 @@ UNCATEGORIZED_EXCLUDE_RE = re.compile(
     "|운영비")
 
 
-def is_irrelevant_uncategorized(name, counterpart=""):
-    if is_vendor_courseware(counterpart):
+# ---------------------------------------------------------------------------
+# 미분류 재검토 규칙 (2026-12-07). 위 키워드·보조 규칙으로 유형이 정해지지 않은 계약명에만 쓴다.
+#   review_decision(계약명, 계약대상자, source) -> (유형 key 또는 "", 제외 사유 또는 "")
+#   유형이 나오면 그 유형으로 분류한다. 제외 사유가 나오면 계약(학교장터 계약·나라장터 계약)을 수집에서 뺀다
+#   (입찰공고·발주계획은 빼지 않고 미분류로 둔다).
+# 보는 순서: 제품 이름 -> 무관한 품목(제외) -> 업체 -> 일반 표현 -> 검색어 오탐(제외) -> 강사형 교육·위탁(제외)
+# ---------------------------------------------------------------------------
+def _review_re(pattern):
+    return re.compile(pattern, re.I)
+
+
+# 1) 계약명에 제품·품목 이름이 있는 것
+REVIEW_NAMED_TYPES = [
+    ("aidt", _review_re(r"디지[털텔] ?교과서|대지털교육자료|인공지능 교과서|교과서형 AI")),
+    ("courseware", _review_re(
+        r"마타수학|메타수학|리딩비|원서학습|스마트리영어|잉글리쉬캐슬|세종파닉스|체리스쿨|알프로연산|일프로연산|스마트스피드업수학|풀리수학|도토 ?수학"
+        r"|토도|알공|매쓰케이프|문제G|문항생성기|스피킹버디|셀파키즈수학")),
+    ("teacherAi", _review_re(
+        r"오픈라우터|OpenRouter|OpenAI|릴리스|Lilys|라이너|Liner|퀼봇|QuillBot|딥엘|DeepL(?![A-Za-z])|헤이젠|HeyGen|나노바나나|이보토|Evoto|크레아|Krea"
+        r"|하이루오|Hailuo|디비드|Deevid|노벨AI|NovelAI|루마AI|LumaAI|스테이블 디퓨전|메쉬 AI|meshy|VEO3|구글 플로우|파이어플라이|higgsfield"
+        r"|Copilot|코파일럿|Notebook|코랩|CUSOR|캐럿|팩트챗|따능AI|클리포AI|챗피티|재미나이|구글 클라우드")),
+    ("tool", _review_re(
+        r"클립 스튜디오|CLIP STUDIO|파워디렉터|어도비|듀오링고|Duolingo|멘티미터|Mentimeter|워드월|Wordwall|패들릿|아하 슬라이드|브리스크|레드멘타|Redmenta"
+        r"|퀴지즈|Quizizz|뮤지아|밀리의서재|과학동아AiR|dbpia|보이스캡션|TkitaCaption|라이브캡션|동시통역 ?서비스|통.?번역 ?시스템|딜라이텍스|심그라운드|글잼"
+        r"|리로스쿨|모의 ?면접|면접 실전연습|진로정보 시스템|진로진학 (솔루션|시스템)|학생부·진로진학|클래스고")),
+    ("material", _review_re(
+        r"큐브로이드|기어블록|네오씽카|자율주행차|자율주행 ?자동차|자율주행 경기장|라인 트레이스|미러봇|빈치봇|코드위즈|(?<![A-Za-z])MODI(?![A-Za-z])|아두이노|라즈베리파이"
+        r"|라즈봇|마이크로비트|(?<![A-Za-z])VEX(?![A-Za-z])|스피로|라쿤봇|로보독|고릴라셀|네오봇|코코캠|로보티즈|고카트|로보로보"
+        r"|탱고보드|매직큐브|자석 ?블[럭록]|수학실로폰|분수학습|분수 타일|퍼즐|러닝리소스|계산기|수학학습센터|수학트레인|다면체|평면도형|양팔 저울|스도쿠"
+        r"|수학공부 ?세트|확률탐구기|큐볼루션")),
+    ("book", _review_re(
+        r"(영어|영문|외국어) ?원서|원서 ?(구입|구매|도서)|국외서|모의고사|수학도둑|쎈|개념 ?연산|기적의|독해력|독해가|독해전략|단어장|수학사전|영어 ?사전|국어 ?사전"
+        r"|어휘|따라쓰기|필사|TOEFL|수능 영어|서적 구입")),
+]
+# 나라장터에만: 교육부·교육청의 교수학습 플랫폼 구축·고도화·운영 사업
+REVIEW_G2B_AIEP_RE = _review_re(r"맞춤형 교수학습 플랫폼|공공학습플랫폼|학습관리시스템 운영|통합학습플랫폼|정보전략계획|(?<![A-Za-z])ISP(?![A-Za-z])|K-SHIFT")
+
+# 2) 교육 제품 구매와 무관한 품목 (제외)
+REVIEW_EXCLUDE_GROUPS = [
+    ("시설 공사·설비·청소", _review_re(
+        r"리모델링|도장|도색|시공|건축 ?설계|실시설계|설계 ?용역|(구축|시설|전기) ?설계|(교육실|교실|수학실|교육공간) ?구축(?!용)|감리|수배전반|개폐기|전등|조명기구|배선|선로|케이블 정비|랜 포설|랜포트|통신선|네트워크 설치|무선망"
+        r"|청소(?!년)|소독(?!기)|제초|조경|필터|보수|교체|간판|현판|어닝|휀스|울타리|페인트|코킹|힌지|마루|분전함|철거|안테나|전광판|환경 ?개선|현대화 구축|인프라 구축"
+        r"|환경조성|전기통신|유지관리비|건설|유지보수계약|해수냉각기|공기조화|공기순환|주차장|증축")),
+    ("가구·집기", _review_re(
+        r"책상|책걸상|테이블|수납장|붙박이장|캐비닛|칠판|게시판|타공|탁자|안내판|시약장|작업대|리프트|도구함|벽시계|바구니|보관함|리빙박스|이사박스|인피니티미러|벽지|비닐|사이니지")),
+    ("가전·생활·안전·체육·음악 용품", _review_re(
+        r"온수기|제세동기|심장충격기|소독기|음식물|냉.?난방기|온풍기|가스레인지|수비드|분무기|드릴|워셔액|휠체어|지우개|헤드기어|피아노|바이올린|장갑|유도매트|피펫"
+        r"|전동비행기|눈 운동기|안구운동기|스마트가든|식물재배기|포토박스|사진기|스마트홈 플러그|전기요금|바둑판|마이크(?!로)|라벨|쓰레기통|휴지통|라디에이터|선풍기|세단기|복사기"
+        r"|체력측정기|피부진단기|인바디|체중계|키오스크|혈압계|사격장비|라이딩 시뮬레이터|스포츠 영상|탐지장비|탐지기|부정행위|드럼 패드|악기|이펙터|CD 플레이어|CD 카세트"
+        r"|라디오|손난로|보조배터리|무풍|오브제컬렉션|무빙스타일|리모컨|스마트기타|촬영 장비|방송실|방송장비|음향|프리젠터|레이저포인터|거리측정기|게임기|게임팩|비상벨"
+        r"|스마트카라|릴콘센트|걸상|소화기|포스터")),
+    ("소모품·사무용품·문구", _review_re(
+        r"소모품|사무용품|토너|복사용지|중질지|건전지|케이블|이어폰|헤드셋|USB|SD카드|충전기|필라멘트|생수|커피|물티슈|손소독|종량제|포스트잇|스티커|스탬프|샤프|볼펜|분필"
+        r"|파스텔|색종이|문구세트|수첩|연습장|스테플러|테이프|결재판|핸드피켓|청소용품|의약품|활명수|비타민|삼각대|짐벌|터치펜|외장하드|잉크|카트리지|페이퍼 용지"
+        r"|운영 ?용품|수업 ?용품|학습용품|출력 용품|프레파라트|휴지|장식품")),
+    ("상품·홍보·유니폼·체육", _review_re(
+        r"상품(?!권)|격려|홍보|유니폼|훈련복|피복|활동복|의상|훈련용품|체육용품|체육과|스포츠클럽|셔틀콕|배구공|피클볼|족구|음악과")),
+    ("행사·여행·워크숍·연구", _review_re(
+        r"워크숍|워크샵|(?<![가-힣])버스|관광|투어|답사|탐방|박람회|콘서트|뮤지컬|포럼|한마당|배움자리|설명회|성과공유회|아이디어톤|해커톤|기행|숙박|산책|올림픽|교육극|응시료"
+        r"|실태 조사|연구 ?용역|위탁연구|연구$|모델 개발 연구|분석 연구|원가계산|임대|렌탈|인솔|이음마당|과학의날|Science day|AI 데이|디딤돌데이")),
+    ("교과서·콘텐츠 개발 용역", _review_re(r"콘텐츠 .*개발|자료 개발|자막 개발|웹사이트 개발|교과서\(|교과서 정산")),
+    ("내용을 알 수 없는 계약", _review_re(r"^AI봇$")),
+]
+
+# 3) 업체로 정하는 유형: (유형, 업체 정규식, 계약명 정규식 — None이면 계약명을 보지 않는다)
+REVIEW_VENDOR_TYPES = [
+    ("aidt", _review_re(r"와이비엠|동아출판|아이스크림미디어|씨마스"), _review_re(r"교육자료|수학자료|교과서")),
+    ("aidt", _review_re(r"천재교과서|비상교육"), _review_re(r"AI 교육자료|정보 교육자료|인공지능 교과서")),
+    ("courseware", _review_re(
+        r"아이스크림에듀|천재교과서|천재교육|프리윌린|마타에듀|웅진씽크빅|디엔소프트|에누마코리아|팀플백|아이포트폴리오|리딩게이트|리딩스타|비상교육|메가클래스|슬링"
+        r"|매쓰마스터|메타교육|신지식교육|커넥트에듀|팀모노리스|엘리스그룹|^씨티$|감각교육|퍼블위즈"), None),
+    ("coding", _review_re(r"퓨너스"), None),
+]
+
+# 4) 강사가 와서 하는 교육·특강·위탁 운영 (제외어 "강사·체험·캠프·행사"와 같은 성격). 일반 표현보다 먼저 본다.
+REVIEW_INSTRUCTION_RE = _review_re(
+    r"특강|위탁|교육 ?운영|수업 +운영|교실 운영|동아리 운영|동아리 활동|찾아가는|찾아오는|프로젝트 운영|캠프|CAMP(?![A-Za-z])|교육$|교육 계약|교육계약|교육 실시|교육 ?견적"
+    r"|교육비|방과후|중재교육|클래스 견적|운영 계약|운영$|체험|체힘|교육 활동|교육활동|윤리 교육|리터러시 교육|역량 ?강화 교육|정보교육|영어교육|AI교육|SW 교육|융합교육"
+    r"|진로탐색|주제탐구|탐구활동 견적|프로젝트 계약|과정 운영|이수제|멘토링|맞춤형 건강교실|운영 관련 견적|수업 운영 계약|창의융합 수업|수업 견적|웹툰교실|자격증반"
+    r"|지원비|운영 의뢰|프로젝트  견적|디지털 놀이터|학력신장 운영|미래교육$|진단 ?검사|심층진단|심리검사")
+# 강사형 표현이 있어도 무엇을 사는지 분명하면 구매로 본다
+REVIEW_PURCHASE_PHRASE_RE = _review_re(r"(SW|소프트웨어|플랫폼|콘텐츠|컨텐츠|계정|사용권|이용권|서버) ?(구입|구매)")
+
+# 5) 일반 표현. 유형이 None이면 제외 (AI 번역기·스마트안경·교실 장비처럼 교육 제품이 아닌 기기)
+REVIEW_GENERIC_TYPES = [
+    ("teacherAi", _review_re(
+        r"생성형|생성행|AI ?계정|계정 ?구입|계정 사용|계정 구매|계정 추가|LLM|(?<![A-Za-z])API(?![A-Za-z])|크레딧|AI ?도구|AI ?서비스|업무지원 AI|AI ?구입|AI 구매"
+        r"|AI 사용료|AI 사용권|AI이용|AI 보조도구|AI 활용 서비스|AI 통합 플랫폼")),
+    ("hardware", _review_re(
+        r"GPU|서버|컴퓨터|(?<![A-Za-z])PC(?![A-Za-z])|갤럭시 ?북|(?<![가-힣])그램|스마트패드|단말기|디스플레이(?! ?안경)|스탠바이미|3D ?프린터|프린터|각인기|IPAD|셋톱박스|그래픽 어댑터|레이져")),
+    (None, _review_re(
+        r"번역기|통역기|전자사전|보카펜|번역펜|스마트 ?안경|스마트 ?글래스|디스플레이 ?안경|웨어러블캠|녹음기|사운드패드|학습 비콘|로봇|인터랙티브|인터렉티브|3차원 공간수업"
+        r"|AI-CoSpace|K보드|수업장비|교육장비|교육기구|실습장비|장비 구입|미러링|IOT시스템|화상회의|엠클래싱|M-AI|과학플러스|스마트카트|(?<![A-Za-z])XR(?![A-Za-z])"
+        r"|교육용품|실습용품|과학용품|교보재|기자개|기가재|용품 구입|모형")),
+    ("courseware", _review_re(
+        r"플랫폼|풀랫폼|콘텐츠|컨텐츠|콘탠츠|콘턴츠|컨텐트|콘덴츠|사용료|이용료|사용권|SW ?구입|교육용 ?SW|활용 ?SW|기반 SW|수학 SW|수업용 SW|앱|어플리케이션|솔루션|솔수션"
+        r"|학습 ?시스템|코스웨워|에듀데크|수강료|온라인 영어|AI ?튜터")),
+    ("tool", _review_re(r"디지털 ?도구|수업 ?도구|학습 ?도구|교수학습 도구|활용 도구|교수개발 도구|수업활동도구|지원 도구")),
+]
+REVIEW_DEVICE_EXCLUDE_LABEL = "교육 제품이 아닌 AI 기기·장비"
+REVIEW_INSTRUCTION_LABEL = "강사형 교육·특강·위탁 운영"
+
+# 6) 검색어가 다른 낱말 속에 걸린 것 (그 검색어 하나로만 수집된 계약명에 쓴다)
+REVIEW_AI_EMBED_OK_RE = re.compile(r"OpenAI|NovelAI|LumaAI|AIEP|AIoT|AIDT|SWAI|AIP|AID교육|AID 범교과", re.I)
+REVIEW_MATH_FALSE_RE = re.compile(r"교수학습|교수학급|우수학교|우수학급|우수학생|수학능력|수학능혁|수학 ?여행|수학여|특수학|수학동 |수학과동")
+REVIEW_KOREAN_FALSE_RE = re.compile(r"중국어|국어로드")
+
+
+def review_false_keyword(name):
+    name = name or ""
+    matched = set(keyword for keyword in KEYWORDS if keyword in name)
+    if matched == {"AI"} and not re.search(r"(?<![A-Za-z])AI(?![A-Za-z])", name) and not REVIEW_AI_EMBED_OK_RE.search(name):
+        return "검색어 오탐: AI가 다른 영어 낱말 속 (RINNAI·HAINS·MAIN 등)"
+    if matched == {"수학"} and "수학" not in REVIEW_MATH_FALSE_RE.sub("", name):
+        return "검색어 오탐: 수학이 다른 낱말 속 (교수학습·우수학교·수학능력시험 등)"
+    if matched == {"국어"} and "국어" not in REVIEW_KOREAN_FALSE_RE.sub("", name):
+        return "검색어 오탐: 국어가 다른 낱말 속 (중국어 등)"
+    if matched == {"마타"} and re.search(r"마타바|마타타", name):
+        return "검색어 오탐: 마타가 다른 낱말 속"
+    if matched == {"지니아"} and "지니아트" in name:
+        return "검색어 오탐: 지니아가 다른 낱말 속"
+    if matched and matched <= {"미래엔", "천재교육"} and re.search(r"교과서|시험지|받침대", name):
+        return "검색어 오탐: 교과서·실험재료 (발행사 이름만 걸림)"
+    return ""
+
+
+def review_decision(name, counterpart="", source="s2b"):
+    name = name or ""
+    vendor = re.sub(r"주식회사|\(주\)|㈜|\s+", "", counterpart or "")
+    if source == "g2b" and REVIEW_G2B_AIEP_RE.search(name):
+        return "aiep", ""
+    for key, pattern in REVIEW_NAMED_TYPES:
+        if pattern.search(name):
+            return key, ""
+    false_keyword = review_false_keyword(name)
+    for label, pattern in REVIEW_EXCLUDE_GROUPS:
+        if pattern.search(name):
+            return "", false_keyword or label
+    for key, vendor_pattern, name_pattern in REVIEW_VENDOR_TYPES:
+        if vendor and vendor_pattern.search(vendor) and (name_pattern is None or name_pattern.search(name)):
+            return key, ""
+    instruction = bool(REVIEW_INSTRUCTION_RE.search(name)) and not REVIEW_PURCHASE_PHRASE_RE.search(name)
+    for key, pattern in REVIEW_GENERIC_TYPES:
+        if instruction and key in ("teacherAi", "courseware", "tool"):
+            continue
+        if pattern.search(name):
+            return (key, "") if key else ("", REVIEW_DEVICE_EXCLUDE_LABEL)
+    if false_keyword:
+        return "", false_keyword
+    if instruction:
+        return "", REVIEW_INSTRUCTION_LABEL
+    return "", ""
+
+
+def is_irrelevant_uncategorized(name, counterpart="", source="s2b", institution=""):
+    # institution을 주면 시도교육청 플랫폼(AIEP) 계약은 빼지 않는다
+    if is_vendor_courseware(counterpart) or is_sido_office_platform(name, institution):
         return False
     if classify_purchase_type_key(name) != "uncategorized" or fallback_purchase_type_key(name):
         return False
-    return bool(UNCATEGORIZED_EXCLUDE_RE.search(name or ""))
+    if UNCATEGORIZED_EXCLUDE_RE.search(name or ""):
+        return True
+    return bool(review_decision(name, counterpart, source)[1])
 
 
 def build_purchase_type_overrides(records):
-    # records: (레코드 id, 계약명, 발주 기관) 목록 -> {레코드 id: 유형 key}.
+    # records: (레코드 id, 계약명, 발주 기관[, 계약대상자[, source]]) 목록 -> {레코드 id: 유형 key}.
     # 페이지 스크립트의 PURCHASE_TYPE_OVERRIDES로 실린다 (분류할 때 가장 먼저 본다).
     overrides = {}
-    for record_id, name, institution in records:
+    for record in records:
+        record_id, name, institution = record[0], record[1], record[2]
+        counterpart = record[3] if len(record) > 3 else ""
+        source = record[4] if len(record) > 4 else "s2b"
         if not record_id:
             continue
         keyword_type = classify_purchase_type_key(name)
@@ -2012,7 +2178,7 @@ def build_purchase_type_overrides(records):
             continue
         if keyword_type != "uncategorized":
             continue
-        key = fallback_purchase_type_key(name)
+        key = fallback_purchase_type_key(name) or review_decision(name, counterpart, source)[0]
         if key:
             overrides[str(record_id)] = key
     overrides.update(PURCHASE_TYPE_MANUAL_OVERRIDES)
@@ -2022,13 +2188,13 @@ def build_purchase_type_overrides(records):
 def extra_purchase_type_pairs():
     # 통합 페이지에는 싣지 않지만 영업관리 화면이 같은 규칙으로 분류하는 레코드 (나라장터 발주계획·공공기관 건, 학교장터 공고)
     pairs = []
-    for file_name in ("g2b_cumulative.json", "s2b_notices.json"):
+    for file_name, source in (("g2b_cumulative.json", "g2b"), ("s2b_notices.json", "s2b")):
         try:
             with open(os.path.join(APP_DIR, file_name), "r", encoding="utf-8") as file:
                 records = json.load(file).get("records", [])
         except Exception:
             continue
-        pairs.extend((record.get("id", ""), record.get("name", ""), record.get("institution", "")) for record in records)
+        pairs.extend((record.get("id", ""), record.get("name", ""), record.get("institution", ""), record.get("counterpart", ""), source) for record in records)
     return pairs
 
 # ---------------------------------------------------------------------------
@@ -2111,7 +2277,7 @@ def final_purchase_type_key(record_id, name, institution, counterpart, source="s
     key = classify_purchase_type_key(name)
     if key != "uncategorized":
         return key
-    return fallback_purchase_type_key(name) or "uncategorized"
+    return fallback_purchase_type_key(name) or review_decision(name, counterpart, source)[0] or "uncategorized"
 
 GEO_FIELDS = ("region", "region_status", "region_source", "region_candidates", "support_office", "subregion")
 
@@ -2515,7 +2681,7 @@ def build_cumulative_html(data):
     institution_by_id = {str(row.get("id") or row.get("tender_no", "")): row.get("institution", "") for row in records}
     purchase_type_overrides = build_purchase_type_overrides(
         # 업체로 코스웨어가 정해진 계약(미래엔·씨티, VENDOR_COURSEWARE_IDS)은 여기서 다른 유형으로 바꾸지 않는다
-        [(rec["id"], rec["name"], institution_by_id.get(str(rec["id"]), "")) for rec in dashboard_records if str(rec["id"]) not in vendor_courseware]
+        [(rec["id"], rec["name"], institution_by_id.get(str(rec["id"]), ""), rec["counterpart"], rec["source"]) for rec in dashboard_records if str(rec["id"]) not in vendor_courseware]
         + extra_purchase_type_pairs()
     )
     purchase_type_overrides_json = json.dumps(purchase_type_overrides, ensure_ascii=False, separators=(",", ":"))

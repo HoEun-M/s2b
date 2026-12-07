@@ -515,7 +515,7 @@ def enrich(record, category):
     name = record.get("name", "")
     if record.get("source") == "contract":
         # 계약은 매출 집계로 들어가므로, 미분류로 남을 무관한 계약(인쇄·임차·운영비 등)도 뺀다
-        record["excluded"] = local.is_excluded_contract_name(name) or local.is_irrelevant_uncategorized(name, record.get("counterpart", ""))
+        record["excluded"] = local.is_excluded_contract_name(name) or local.is_irrelevant_uncategorized(name, record.get("counterpart", ""), source="g2b", institution=record.get("institution", ""))
     else:
         record["excluded"] = is_excluded_g2b_name(name)
     region = local.region_from_institution_name(institution) or {}
