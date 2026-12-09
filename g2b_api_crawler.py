@@ -73,6 +73,9 @@ def is_public_edu(name, *institutions):
         return False
     if PUBLIC_NOISE_PATTERN.search(text):
         return False
+    # 임차(버스·시설·클라우드 서비스)·출간, 성과보고회·공유회 같은 행사 운영은 공공기관 건에서도 뺀다 (2026-12-09)
+    if local.ALWAYS_EXCLUDE_RE.search(text) or local.CONTRACT_EVENT_EXCLUDE_RE.search(text):
+        return False
     if PUBLIC_EDU_STRONG.search(text):
         return True
     return bool(PUBLIC_EDU_WEAK.search(text) and PUBLIC_STUDENT_CONTEXT.search(text))

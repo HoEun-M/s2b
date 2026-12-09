@@ -435,9 +435,20 @@ def validate_delay_range(min_seconds, max_seconds, option_name):
     return (float(min_seconds), float(max_seconds))
 
 
+# 유형 키워드("프로그램"·"두드림"·"연수"·"학력진단" 등)가 함께 있어도 교육 제품 구매가 아닌 계약 (2026-12-09).
+# 버스·연수시설·복합기 임차, 클라우드 서비스(인프라) 임차, 시집·책 출간. 학교장터·나라장터 모든 종류(계약·입찰공고·낙찰·발주계획)에 쓴다.
+ALWAYS_EXCLUDE_RE = re.compile(
+    r"(?<!메타)버스 ?(임차|임대|대여|계약)|전세 ?버스|(통학|통근|관광|셔틀) ?버스"
+    r"|(시설|세미나실|연수원|강의실|회의실|복합기|복사기) ?(\([^)]*\))? ?임차|연수 ?(\d+기)? ?임차"
+    r"|클라우드 ?서비스 ?임차"
+    r"|시집|출간")
+
+
 def is_excluded_contract_name(contract_name):
     text = contract_name or ""
     if any(exclude in text for exclude in EXCLUDE_WORDS):
+        return True
+    if ALWAYS_EXCLUDE_RE.search(text):
         return True
     matched = [keyword for keyword in KEYWORDS if keyword in text]
 
@@ -1995,6 +2006,10 @@ UNCATEGORIZED_EXCLUDE_RE = re.compile(
     "|과자|다과|초콜릿"
     "|운영비")
 
+# 유형 키워드가 있어도 빼는 계약: 성과보고회·성과공유회·발표회 같은 행사의 운영·위탁·운영물품 (2026-12-09).
+# 계약(학교장터 계약, 나라장터 계약)에만 쓴다 — 입찰공고·발주계획은 그대로 둔다 ("연수 및 성과공유회 위탁 용역" 공고).
+CONTRACT_EVENT_EXCLUDE_RE = re.compile(r"보고회|공유회|발표회")
+
 
 # ---------------------------------------------------------------------------
 # 미분류 재검토 규칙 (2026-12-07). 위 키워드·보조 규칙으로 유형이 정해지지 않은 계약명에만 쓴다.
@@ -2154,6 +2169,8 @@ def is_irrelevant_uncategorized(name, counterpart="", source="s2b", institution=
     # institution을 주면 시도교육청 플랫폼(AIEP) 계약은 빼지 않는다
     if is_vendor_courseware(counterpart) or is_sido_office_platform(name, institution):
         return False
+    if CONTRACT_EVENT_EXCLUDE_RE.search(name or ""):
+        return True
     if classify_purchase_type_key(name) != "uncategorized" or fallback_purchase_type_key(name):
         return False
     if UNCATEGORIZED_EXCLUDE_RE.search(name or ""):

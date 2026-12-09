@@ -3,7 +3,7 @@
   "meta": {
     "lastImportedAt": "2026-12-09 02:37",
     "lastSearchPeriod": "20261202~20261208",
-    "total": 19785
+    "total": 19760
   },
   "records": [
     {
@@ -7315,42 +7315,6 @@
       "import_count": 2
     },
     {
-      "id": "202612071728953",
-      "tender_no": "202612071728953",
-      "contract_name": "2026학년도 AI역량강화연수 및 학교교육과정평가회 전세버스 임차",
-      "institution": "전주생명과학고등학교",
-      "counterpart": "(유)하늘고속관광",
-      "amount": "2,890,000",
-      "contract_date": "2026-12-07",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202612071728953&excelSection=N",
-      "search_period_from": "2026.12.02",
-      "search_period_to": "2026.12.08",
-      "last_imported_at": "2026-12-09 02:37",
-      "school_level": "고",
-      "school_type": "선도",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "전주생명과학고등학교",
-          "region": "전북",
-          "district": "전주시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 전주시 덕진구 안덕원로 195",
-          "school_code": "8321085"
-        }
-      ],
-      "support_office": "전북특별자치도전주교육지원청",
-      "subregion": "전주",
-      "first_imported_at": "2026-12-08 02:38",
-      "import_count": 2
-    },
-    {
       "id": "202612041724081",
       "tender_no": "202612041724081",
       "contract_name": "2026학년도 AI 디지털 활용 선도학교 영어 원서 독서 코스웨어 11월 시상 및 격려품 구입",
@@ -12005,42 +11969,6 @@
       ],
       "support_office": "",
       "subregion": "서부",
-      "first_imported_at": "2026-12-05 02:36",
-      "import_count": 5
-    },
-    {
-      "id": "202612021715460",
-      "tender_no": "202612021715460",
-      "contract_name": "2026 역사AI탐구반 AI융합직업탐구 프로그램 전세버스 임차",
-      "institution": "전주생명과학고등학교",
-      "counterpart": "(유)하늘관광",
-      "amount": "770,000",
-      "contract_date": "2026-12-04",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202612021715460&excelSection=N",
-      "search_period_from": "2026.12.02",
-      "search_period_to": "2026.12.08",
-      "last_imported_at": "2026-12-09 02:37",
-      "school_level": "고",
-      "school_type": "선도",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "전주생명과학고등학교",
-          "region": "전북",
-          "district": "전주시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 전주시 덕진구 안덕원로 195",
-          "school_code": "8321085"
-        }
-      ],
-      "support_office": "전북특별자치도전주교육지원청",
-      "subregion": "전주",
       "first_imported_at": "2026-12-05 02:36",
       "import_count": 5
     },
@@ -19958,42 +19886,6 @@
       "import_count": 5
     },
     {
-      "id": "202612021714988",
-      "tender_no": "202612021714988",
-      "contract_name": "2026학년도 과학수학축전 및 동아리발표회 부스 운영물품 구입",
-      "institution": "이리고등학교",
-      "counterpart": "주식회사 제이손",
-      "amount": "2,366,400",
-      "contract_date": "2026-12-02",
-      "keywords": [
-        "수학"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202612021714988&excelSection=N",
-      "search_period_from": "2026.12.01",
-      "search_period_to": "2026.12.07",
-      "last_imported_at": "2026-12-08 02:38",
-      "school_level": "고",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "이리고등학교",
-          "region": "전북",
-          "district": "익산시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 익산시 익산대로36길 35",
-          "school_code": "8321119"
-        }
-      ],
-      "support_office": "전북특별자치도익산교육지원청",
-      "subregion": "익산",
-      "first_imported_at": "2026-12-03 02:35",
-      "import_count": 6
-    },
-    {
       "id": "202612021717030",
       "tender_no": "202612021717030",
       "contract_name": "2026년 대전 직업교육 혁신지구 직업계고 AI 직무능력 역량강화 사업 2차 디지털 수업 도구 구입",
@@ -24543,32 +24435,6 @@
       ],
       "support_office": "전라남도나주교육지원청",
       "subregion": "나주",
-      "first_imported_at": "2026-12-02 02:39",
-      "import_count": 6
-    },
-    {
-      "id": "202611301708517",
-      "tender_no": "202611301708517",
-      "contract_name": "2026 중등 기초학력보장 지원사업 공과공유회 운영물품 구입",
-      "institution": "전북특별자치도교육청 중등교육과",
-      "counterpart": "주식회사한국페이퍼",
-      "amount": "5,700,000",
-      "contract_date": "2026-12-01",
-      "keywords": [
-        "기초학력"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611301708517&excelSection=N",
-      "search_period_from": "2026.11.30",
-      "search_period_to": "2026.12.06",
-      "last_imported_at": "2026-12-07 02:35",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "",
-      "subregion": "",
       "first_imported_at": "2026-12-02 02:39",
       "import_count": 6
     },
@@ -36867,32 +36733,6 @@
       "import_count": 6
     },
     {
-      "id": "202611251695425",
-      "tender_no": "202611251695425",
-      "contract_name": "2026 부산 AI정보교육 성과공유회 운영을 위한 물품 구입",
-      "institution": "부산광역시교육청 디지털미래교육과",
-      "counterpart": "퍼플칠리 주식회사",
-      "amount": "1,580,850",
-      "contract_date": "2026-11-26",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611251695425&excelSection=N",
-      "search_period_from": "2026.11.26",
-      "search_period_to": "2026.12.02",
-      "last_imported_at": "2026-12-03 02:35",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "부산",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "",
-      "subregion": "",
-      "first_imported_at": "2026-12-02 02:39",
-      "import_count": 2
-    },
-    {
       "id": "202611261699817",
       "tender_no": "202611261699817",
       "contract_name": "2025학년도 SW AI 교육 학생 동아리 AI 프로그램 구독",
@@ -41141,43 +40981,6 @@
       "region_candidates": [],
       "support_office": "창녕교육지원청",
       "subregion": "창녕",
-      "first_imported_at": "2026-11-26 02:41",
-      "import_count": 6
-    },
-    {
-      "id": "202611241690853",
-      "tender_no": "202611241690853",
-      "contract_name": "2026. 동계 AI에듀테크 페어 참가 전세버스 임차 견적 요청",
-      "institution": "청주여자상업고등학교",
-      "counterpart": "(주)하나항공여행사",
-      "amount": "440,000",
-      "contract_date": "2026-11-25",
-      "keywords": [
-        "AI",
-        "에듀테크"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611241690853&excelSection=N",
-      "search_period_from": "2026.11.24",
-      "search_period_to": "2026.11.30",
-      "last_imported_at": "2026-12-01 02:39",
-      "school_level": "고",
-      "school_type": "선도",
-      "region": "충북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "청주여자상업고등학교",
-          "region": "충북",
-          "district": "청주시",
-          "education_office": "충청북도교육청",
-          "support_office": "충청북도교육청",
-          "address": "충청북도 청주시 서원구 무심서로 377-1",
-          "school_code": "8000140"
-        }
-      ],
-      "support_office": "충청북도청주교육지원청",
-      "subregion": "청주",
       "first_imported_at": "2026-11-26 02:41",
       "import_count": 6
     },
@@ -55875,32 +55678,6 @@
       "import_count": 6
     },
     {
-      "id": "202611171674445",
-      "tender_no": "202611171674445",
-      "contract_name": "2026 읽걷쓰AI 교육활동 공유회 운영 물품 구입",
-      "institution": "인천광역시서부교육지원청 초등교육과",
-      "counterpart": "스쿨런",
-      "amount": "110,000",
-      "contract_date": "2026-11-19",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_2&tender_num=202611171674445&excelSection=N",
-      "search_period_from": "2026.11.19",
-      "search_period_to": "2026.11.25",
-      "last_imported_at": "2026-11-26 02:41",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "인천",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "인천광역시서부교육지원청",
-      "subregion": "서부",
-      "first_imported_at": "2026-11-20 10:38",
-      "import_count": 6
-    },
-    {
       "id": "202611191679652",
       "tender_no": "202611191679652",
       "contract_name": "(본사) 토도한글",
@@ -64298,32 +64075,6 @@
       "import_count": 5
     },
     {
-      "id": "202611141666536",
-      "tender_no": "202611141666536",
-      "contract_name": "2026년 AI중점학교 도산 AI성과공유회 프로그램 운영 견적 요청",
-      "institution": "통영도산초등학교",
-      "counterpart": "제이에스 드림(Js Dream)",
-      "amount": "1,980,000",
-      "contract_date": "2026-11-17",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611141666536&excelSection=N",
-      "search_period_from": "2026.11.17",
-      "search_period_to": "2026.11.23",
-      "last_imported_at": "2026-11-24 02:42",
-      "school_level": "초",
-      "school_type": "선도",
-      "region": "경남",
-      "region_status": "matched",
-      "region_source": "institution_district_prefix",
-      "region_candidates": [],
-      "support_office": "통영교육지원청",
-      "subregion": "통영",
-      "first_imported_at": "2026-11-20 10:38",
-      "import_count": 5
-    },
-    {
       "id": "202611131666244",
       "tender_no": "202611131666244",
       "contract_name": "2026. 특수교육지원강화사업(에듀테크 교육) 물품 구입 신청",
@@ -64439,32 +64190,6 @@
       ],
       "support_office": "충청북도청주교육지원청",
       "subregion": "청주",
-      "first_imported_at": "2026-11-20 10:38",
-      "import_count": 5
-    },
-    {
-      "id": "202611171674446",
-      "tender_no": "202611171674446",
-      "contract_name": "2026 읽걷쓰AI 교육활동 공유회 운영 물품 구입",
-      "institution": "인천광역시서부교육지원청 초등교육과",
-      "counterpart": "(주)올더스탬",
-      "amount": "216,600",
-      "contract_date": "2026-11-17",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_2&tender_num=202611171674446&excelSection=N",
-      "search_period_from": "2026.11.17",
-      "search_period_to": "2026.11.23",
-      "last_imported_at": "2026-11-24 02:42",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "인천",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "인천광역시서부교육지원청",
-      "subregion": "서부",
       "first_imported_at": "2026-11-20 10:38",
       "import_count": 5
     },
@@ -80529,32 +80254,6 @@
       "import_count": 2
     },
     {
-      "id": "202611111657263",
-      "tender_no": "202611111657263",
-      "contract_name": "2026. 초중등 영어교과연구회 성과공유회 운영 물품 구입",
-      "institution": "전남광주통합특별시교육청국제교육원",
-      "counterpart": "여수고서점, 문구",
-      "amount": "1,730,000",
-      "contract_date": "2026-11-11",
-      "keywords": [
-        "영어"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611111657263&excelSection=N",
-      "search_period_from": "2026.11.06",
-      "search_period_to": "2026.11.19",
-      "last_imported_at": "2026-11-20 10:38",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "전남",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "",
-      "subregion": "",
-      "first_imported_at": "2026-11-12 02:41",
-      "import_count": 2
-    },
-    {
       "id": "202611111655500",
       "tender_no": "202611111655500",
       "contract_name": "2026. 교내 수학 창의력 한마당 운영을 위한 물품 구입",
@@ -80589,42 +80288,6 @@
       "subregion": "목포",
       "first_imported_at": "2026-11-12 02:41",
       "import_count": 2
-    },
-    {
-      "id": "202611101651603",
-      "tender_no": "202611101651603",
-      "contract_name": "2026 학교문화 책임규약 실천 우수학교 학교폭력예방 캠페인 스포츠 활동(축구) 프로그램 실시 버스 임차",
-      "institution": "군산중학교",
-      "counterpart": "(유)아리울관광여행사",
-      "amount": "450,000",
-      "contract_date": "2026-11-11",
-      "keywords": [
-        "수학"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611101651603&excelSection=N",
-      "search_period_from": "2026.11.06",
-      "search_period_to": "2026.11.19",
-      "last_imported_at": "2026-11-20 10:38",
-      "school_level": "중",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "군산중학교",
-          "region": "전북",
-          "district": "군산시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도군산교육지원청",
-          "address": "전북특별자치도 군산시 군중길 18",
-          "school_code": "8342137"
-        }
-      ],
-      "support_office": "전북특별자치도군산교육지원청",
-      "subregion": "군산",
-      "first_imported_at": "2026-11-20 10:38",
-      "import_count": 1
     },
     {
       "id": "202611101652942",
@@ -89372,32 +89035,6 @@
       ],
       "support_office": "",
       "subregion": "동부",
-      "first_imported_at": "2026-11-10 02:41",
-      "import_count": 8
-    },
-    {
-      "id": "202611091646949",
-      "tender_no": "202611091646949",
-      "contract_name": "AI 중점학교 성과보고회 운영물품 타월세트 구입",
-      "institution": "전북특별자치도교육청 미래교육과",
-      "counterpart": "유한회사 비타민G&P",
-      "amount": "1,320,000",
-      "contract_date": "2026-11-09",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202611091646949&excelSection=N",
-      "search_period_from": "2026.11.06",
-      "search_period_to": "2026.11.19",
-      "last_imported_at": "2026-11-20 10:38",
-      "school_level": "기타",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "support_office": "",
-      "subregion": "",
       "first_imported_at": "2026-11-10 02:41",
       "import_count": 8
     },
@@ -116715,52 +116352,6 @@
       "subregion": "평택",
       "first_imported_at": "2026-11-04 13:45",
       "import_count": 1
-    },
-    {
-      "id": "202610281617062",
-      "tender_no": "202610281617062",
-      "contract_name": "남원중학교 두드림 호연지기 프로그램 버스임차계약",
-      "institution": "남원중학교",
-      "counterpart": "내일관광여행사사회적협동조합",
-      "amount": "800,000",
-      "contract_date": "2026-10-29",
-      "keywords": [
-        "두드림"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202610281617062&excelSection=N",
-      "search_period_from": "2026.10.16",
-      "search_period_to": "2026.10.31",
-      "last_imported_at": "2026-11-04 13:45",
-      "school_level": "중",
-      "school_type": "",
-      "region": "",
-      "region_status": "ambiguous",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "남원중학교",
-          "region": "전북",
-          "district": "남원시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도남원교육지원청",
-          "address": "전북특별자치도 남원시 만인로 41-51",
-          "school_code": "8372061"
-        },
-        {
-          "school_name": "남원중학교",
-          "region": "제주",
-          "district": "서귀포시",
-          "education_office": "제주특별자치도교육청",
-          "support_office": "서귀포시교육지원청",
-          "address": "제주특별자치도 서귀포시 남원읍 남한로 36",
-          "school_code": "9299017"
-        }
-      ],
-      "support_office": "",
-      "subregion": "남원 / 서귀포",
-      "first_imported_at": "2026-11-04 13:45",
-      "import_count": 1,
-      "business_place": "남원중학교"
     },
     {
       "id": "202610291618973",
@@ -200262,42 +199853,6 @@
       "import_count": 2
     },
     {
-      "id": "202609281532216",
-      "tender_no": "202609281532216",
-      "contract_name": "기계과 2,3학년 AI직업 탐방 프로그램 버스 임차",
-      "institution": "정읍제일고등학교",
-      "counterpart": "(유)두승산관광",
-      "amount": "550,000",
-      "contract_date": "2026-09-28",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202609281532216&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "고",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "정읍제일고등학교",
-          "region": "전북",
-          "district": "정읍시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 정읍시 충정로 252",
-          "school_code": "8321138"
-        }
-      ],
-      "support_office": "전북특별자치도정읍교육지원청",
-      "subregion": "정읍",
-      "first_imported_at": "2026-09-30 10:19",
-      "import_count": 2
-    },
-    {
       "id": "202609281532437",
       "tender_no": "202609281532437",
       "contract_name": "구림공고 AI역량강화사업 운영 AI컨텐츠(챗지피티 플러스) 구입",
@@ -203915,78 +203470,6 @@
       ],
       "support_office": "충청남도예산교육지원청",
       "subregion": "예산",
-      "first_imported_at": "2026-09-30 10:19",
-      "import_count": 2
-    },
-    {
-      "id": "202609221525078",
-      "tender_no": "202609221525078",
-      "contract_name": "[AI 역량강화사업 6-1]/[AI 역량강화사업 6-2]/[전북직업교육혁신지구참여지원] 프로그램 운영 버스 임차(통합)",
-      "institution": "원광보건고등학교",
-      "counterpart": "(주)동양해외관광",
-      "amount": "3,360,000",
-      "contract_date": "2026-09-23",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202609221525078&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "고",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "원광보건고등학교",
-          "region": "전북",
-          "district": "익산시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 익산시 선화로13길 72",
-          "school_code": "8321129"
-        }
-      ],
-      "support_office": "전북특별자치도익산교육지원청",
-      "subregion": "익산",
-      "first_imported_at": "2026-09-30 10:19",
-      "import_count": 2
-    },
-    {
-      "id": "202609221524297",
-      "tender_no": "202609221524297",
-      "contract_name": "[AI 역량강화사업 6-1]/[AI 역량강화사업 6-2]/[전북직업교육혁신지구참여지원] 프로그램 운영 버스 임차(당일)",
-      "institution": "원광보건고등학교",
-      "counterpart": "유한회사 동우관광여행사",
-      "amount": "3,360,000",
-      "contract_date": "2026-09-23",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202609221524297&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "고",
-      "school_type": "",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "원광보건고등학교",
-          "region": "전북",
-          "district": "익산시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도교육청",
-          "address": "전북특별자치도 익산시 선화로13길 72",
-          "school_code": "8321129"
-        }
-      ],
-      "support_office": "전북특별자치도익산교육지원청",
-      "subregion": "익산",
       "first_imported_at": "2026-09-30 10:19",
       "import_count": 2
     },
@@ -347230,42 +346713,6 @@
       "school_type": ""
     },
     {
-      "id": "202607211389621",
-      "tender_no": "202607211389621",
-      "contract_name": "AI 중점학교 운영 교육프로그램 참여 캠퍼스 투어 전세버스 임차",
-      "institution": "천안월봉고등학교",
-      "counterpart": "(주)천일관광",
-      "amount": "550,000",
-      "contract_date": "2026-07-21",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202607211389621&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "고",
-      "region": "충남",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "천안월봉고등학교",
-          "region": "충남",
-          "district": "천안시",
-          "education_office": "충청남도교육청",
-          "support_office": "충청남도교육청",
-          "address": "충청남도 천안시 서북구 불당11로 51",
-          "school_code": "8140214"
-        }
-      ],
-      "support_office": "충청남도천안교육지원청",
-      "first_imported_at": "2026-08-16 07:54",
-      "import_count": 3,
-      "subregion": "천안",
-      "school_type": "선도"
-    },
-    {
       "id": "202607211390729",
       "tender_no": "202607211390729",
       "contract_name": "AI 음악생성 에듀테크 수노(Suno) 6개월",
@@ -361729,78 +361176,6 @@
       "school_type": "선도"
     },
     {
-      "id": "202607081359975",
-      "tender_no": "202607081359975",
-      "contract_name": "2026 고교 일학습병행 전기 바이오 AI 역량 강화 연수 버스 임차",
-      "institution": "대전생활과학고등학교",
-      "counterpart": "(주)즐거운여행명성관광",
-      "amount": "5,280,000",
-      "contract_date": "2026-07-13",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202607081359975&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "고",
-      "region": "대전",
-      "region_status": "direct",
-      "region_source": "institution_name_neis_stripped",
-      "region_candidates": [
-        {
-          "school_name": "대경생활과학고등학교",
-          "region": "서울",
-          "district": "중구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 중구 매봉18길 111",
-          "school_code": "7011507"
-        },
-        {
-          "school_name": "서서울생활과학고등학교",
-          "region": "서울",
-          "district": "구로구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 구로구 오리로 1355-10",
-          "school_code": "7010721"
-        },
-        {
-          "school_name": "인천생활과학고등학교",
-          "region": "인천",
-          "district": "연수구",
-          "education_office": "인천광역시교육청",
-          "support_office": "인천광역시교육청",
-          "address": "인천광역시 연수구 함박뫼로 103",
-          "school_code": "7310193"
-        },
-        {
-          "school_name": "대전생활과학고등학교",
-          "region": "대전",
-          "district": "대덕구",
-          "education_office": "대전광역시교육청",
-          "support_office": "대전광역시교육청",
-          "address": "대전광역시 대덕구 동산초교로63번길 12",
-          "school_code": "7430329"
-        },
-        {
-          "school_name": "울산생활과학고등학교",
-          "region": "울산",
-          "district": "동구",
-          "education_office": "울산광역시교육청",
-          "support_office": "울산광역시교육청",
-          "address": "울산광역시 동구 학문로 70",
-          "school_code": "7480047"
-        }
-      ],
-      "support_office": "대전광역시동부교육지원청",
-      "first_imported_at": "2026-08-16 06:54",
-      "import_count": 3,
-      "subregion": "동부",
-      "school_type": ""
-    },
-    {
       "id": "202607131370785",
       "tender_no": "202607131370785",
       "contract_name": "챗지피티5 챗GPT 플러스 라이선스 에듀테크 안심구독 1개월에서 12개월",
@@ -362169,42 +361544,6 @@
       "import_count": 2,
       "support_office": "경기도성남교육지원청",
       "subregion": "성남",
-      "school_type": "선도"
-    },
-    {
-      "id": "202607101368582",
-      "tender_no": "202607101368582",
-      "contract_name": "2026.에듀테크 선진지 견학 연수 임차",
-      "institution": "청주혜원학교",
-      "counterpart": "(주)직지고속관광운수",
-      "amount": "1,320,000",
-      "contract_date": "2026-07-13",
-      "keywords": [
-        "에듀테크"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202607101368582&excelSection=N",
-      "search_period_from": "2026.07.01",
-      "search_period_to": "2026.08.31",
-      "last_imported_at": "2026-09-23 14:51",
-      "school_level": "기타",
-      "region": "충북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "청주혜원학교",
-          "region": "충북",
-          "district": "청주시",
-          "education_office": "충청북도교육청",
-          "support_office": "충청북도교육청",
-          "address": "충청북도 청주시 상당구 중고개로248번길 25",
-          "school_code": "8000159"
-        }
-      ],
-      "first_imported_at": "2026-08-13 07:23",
-      "import_count": 2,
-      "support_office": "충청북도청주교육지원청",
-      "subregion": "청주",
       "school_type": "선도"
     },
     {
@@ -366819,32 +366158,6 @@
       "import_count": 3,
       "subregion": "북부",
       "school_type": "선도"
-    },
-    {
-      "id": "202607071357950",
-      "tender_no": "202607071357950",
-      "contract_name": "AI·디지털 기반 학교 관리자 역량강화 연수 임차",
-      "institution": "전남광주통합특별시해남교육지원청",
-      "counterpart": "(유)땅끝리무진투어",
-      "amount": "3,960,000",
-      "contract_date": "2026-07-09",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202607071357950&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "기타",
-      "region": "전남",
-      "region_status": "direct",
-      "region_source": "institution_name",
-      "region_candidates": [],
-      "first_imported_at": "2026-08-16 06:54",
-      "import_count": 3,
-      "school_type": "",
-      "support_office": "전라남도해남교육지원청",
-      "subregion": "해남"
     },
     {
       "id": "202607091363467",
@@ -377374,42 +376687,6 @@
       "school_type": "중점"
     },
     {
-      "id": "202606181316542",
-      "tender_no": "202606181316542",
-      "contract_name": "2026학년도 파주 영어마을 프로그램 전세버스 계약 건",
-      "institution": "성암국제무역고등학교",
-      "counterpart": "(주) 버스하나",
-      "amount": "798,000",
-      "contract_date": "2026-07-03",
-      "keywords": [
-        "영어"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202606181316542&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-08 08:11",
-      "school_level": "고",
-      "region": "서울",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "성암국제무역고등학교",
-          "region": "서울",
-          "district": "강북구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 강북구 도봉로29길 52",
-          "school_code": "7010837"
-        }
-      ],
-      "first_imported_at": "2026-08-07 10:37",
-      "import_count": 3,
-      "support_office": "서울특별시성북강북교육지원청",
-      "subregion": "성북,강북",
-      "school_type": ""
-    },
-    {
       "id": "202607021346020",
       "tender_no": "202607021346020",
       "contract_name": "2026학년도  AI중점 학교 물품코스웨어 구입",
@@ -382347,78 +381624,6 @@
       "import_count": 3,
       "support_office": "부산광역시해운대교육지원청",
       "subregion": "해운대",
-      "school_type": ""
-    },
-    {
-      "id": "202606301340032",
-      "tender_no": "202606301340032",
-      "contract_name": "[협약형교육청]학교생활우수학생 공동체역량강화연수 버스대여",
-      "institution": "부산관광고등학교",
-      "counterpart": "(주) 부산고속관광",
-      "amount": "1,600,000",
-      "contract_date": "2026-07-01",
-      "keywords": [
-        "수학"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202606301340032&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-08 08:11",
-      "school_level": "고",
-      "region": "부산",
-      "region_status": "direct",
-      "region_source": "institution_name_neis_stripped",
-      "region_candidates": [
-        {
-          "school_name": "대일관광고등학교",
-          "region": "서울",
-          "district": "양천구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 양천구 신정이펜1로 11",
-          "school_code": "7011186"
-        },
-        {
-          "school_name": "서울관광고등학교",
-          "region": "서울",
-          "district": "관악구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 관악구 은천로15길 25",
-          "school_code": "7010739"
-        },
-        {
-          "school_name": "서울다솜관광고등학교",
-          "region": "서울",
-          "district": "종로구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 종로구 종로58길 30",
-          "school_code": "7011320"
-        },
-        {
-          "school_name": "선정국제관광고등학교",
-          "region": "서울",
-          "district": "은평구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 은평구 서오릉로20길 19",
-          "school_code": "7011315"
-        },
-        {
-          "school_name": "송곡관광고등학교",
-          "region": "서울",
-          "district": "중랑구",
-          "education_office": "서울특별시교육청",
-          "support_office": "서울특별시교육청",
-          "address": "서울특별시 중랑구 양원역로 67",
-          "school_code": "7011085"
-        }
-      ],
-      "first_imported_at": "2026-08-06 19:22",
-      "import_count": 3,
-      "support_office": "",
-      "subregion": "서부",
       "school_type": ""
     },
     {
@@ -449274,42 +448479,6 @@
       "school_type": ""
     },
     {
-      "id": "202606011278418",
-      "tender_no": "202606011278418",
-      "contract_name": "2026학년도 두드림학교 사제동행 전세버스 임차 견적 요청",
-      "institution": "성주여자고등학교",
-      "counterpart": "이천이월드고속관광주식회사",
-      "amount": "800,000",
-      "contract_date": "2026-06-02",
-      "keywords": [
-        "두드림"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202606011278418&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.06.30",
-      "last_imported_at": "2026-11-06 15:27",
-      "school_level": "고",
-      "region": "경북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "성주여자고등학교",
-          "region": "경북",
-          "district": "성주군",
-          "education_office": "경상북도교육청",
-          "support_office": "경상북도교육청",
-          "address": "경상북도 성주군 성주읍 성주여중고길 19",
-          "school_code": "8750465"
-        }
-      ],
-      "first_imported_at": "2026-07-22 18:40",
-      "import_count": 2,
-      "support_office": "경상북도성주교육지원청",
-      "subregion": "성주",
-      "school_type": ""
-    },
-    {
       "id": "202606021282033",
       "tender_no": "202606021282033",
       "contract_name": "2026. 디지털선도학교 에듀테크 소프트웨어(수노) 구입",
@@ -467514,53 +466683,6 @@
       "school_type": "선도"
     },
     {
-      "id": "202605271265861",
-      "tender_no": "202605271265861",
-      "contract_name": "남원중학교 두드림 호연지기 프로그램 버스임차계약",
-      "institution": "남원중학교",
-      "counterpart": "내일관광여행사사회적협동조합",
-      "amount": "500,000",
-      "contract_date": "2026-05-27",
-      "keywords": [
-        "두드림"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202605271265861&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.06.30",
-      "last_imported_at": "2026-11-06 15:27",
-      "school_level": "중",
-      "region": "전북",
-      "region_status": "matched",
-      "region_source": "institution_district_prefix",
-      "region_candidates": [
-        {
-          "school_name": "남원중학교",
-          "region": "전북",
-          "district": "남원시",
-          "education_office": "전북특별자치도교육청",
-          "support_office": "전북특별자치도남원교육지원청",
-          "address": "전북특별자치도 남원시 만인로 41-51",
-          "school_code": "8372061"
-        },
-        {
-          "school_name": "남원중학교",
-          "region": "제주",
-          "district": "서귀포시",
-          "education_office": "제주특별자치도교육청",
-          "support_office": "서귀포시교육지원청",
-          "address": "제주특별자치도 서귀포시 남원읍 남한로 36",
-          "school_code": "9299017"
-        }
-      ],
-      "first_imported_at": "2026-07-22 17:03",
-      "import_count": 2,
-      "business_place": "남원중학교",
-      "support_office": "전북특별자치도남원교육지원청",
-      "support_office_source": "institution_district_prefix",
-      "subregion": "남원",
-      "school_type": ""
-    },
-    {
       "id": "202605261261259",
       "tender_no": "202605261261259",
       "contract_name": "과학과 교수학습 물품 구입",
@@ -479368,42 +478490,6 @@
       "import_count": 2,
       "subregion": "강남,서초",
       "school_type": ""
-    },
-    {
-      "id": "202605191246164",
-      "tender_no": "202605191246164",
-      "contract_name": "2026. 초평 AI디지털 프로젝트 프로그램 운영 VR버스 임차 견적 요청",
-      "institution": "초평초등학교",
-      "counterpart": "탑교육문화원",
-      "amount": "2,500,000",
-      "contract_date": "2026-05-22",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202605191246164&excelSection=N",
-      "search_period_from": "2026.02.01",
-      "search_period_to": "2026.09.30",
-      "last_imported_at": "2026-10-07 23:11",
-      "school_level": "초",
-      "region": "충북",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "초평초등학교",
-          "region": "충북",
-          "district": "진천군",
-          "education_office": "충청북도교육청",
-          "support_office": "충청북도진천교육지원청",
-          "address": "충청북도 진천군 초평면 초동로 143",
-          "school_code": "8081022"
-        }
-      ],
-      "support_office": "충청북도진천교육지원청",
-      "first_imported_at": "2026-08-15 14:18",
-      "import_count": 2,
-      "subregion": "진천",
-      "school_type": "선도"
     },
     {
       "id": "202605191249093",
