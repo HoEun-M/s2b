@@ -3,7 +3,7 @@
   "meta": {
     "lastImportedAt": "2026-12-09 02:37",
     "lastSearchPeriod": "20261202~20261208",
-    "total": 19172
+    "total": 19171
   },
   "records": [
     {
@@ -10091,42 +10091,6 @@
       "subregion": "",
       "first_imported_at": "2026-12-09 02:37",
       "import_count": 1
-    },
-    {
-      "id": "202612041722808",
-      "tender_no": "202612041722808",
-      "contract_name": "AI 활용 학교 부정 행위 방지를 위한 물품 구입",
-      "institution": "고흥도화고등학교",
-      "counterpart": "고흥컴퓨터랜드",
-      "amount": "1,386,000",
-      "contract_date": "2026-12-04",
-      "keywords": [
-        "AI"
-      ],
-      "link": "https://www.s2b.kr/S2BNCustomer/tcmo001.do?forwardName=view03_1&tender_num=202612041722808&excelSection=N",
-      "search_period_from": "2026.12.02",
-      "search_period_to": "2026.12.08",
-      "last_imported_at": "2026-12-09 02:37",
-      "school_level": "고",
-      "school_type": "",
-      "region": "전남",
-      "region_status": "matched",
-      "region_source": "neis_school_info",
-      "region_candidates": [
-        {
-          "school_name": "고흥도화고등학교",
-          "region": "전남",
-          "district": "고흥군",
-          "education_office": "전남광주통합특별시교육청(전남)",
-          "support_office": "전라남도교육청",
-          "address": "전남광주통합특별시 고흥군 도화면 도화로 476",
-          "school_code": "7140198"
-        }
-      ],
-      "support_office": "전라남도고흥교육지원청",
-      "subregion": "고흥",
-      "first_imported_at": "2026-12-05 02:36",
-      "import_count": 5
     },
     {
       "id": "202611301707120",
