@@ -195,7 +195,7 @@ def collect_plans(session, date_from, date_to):
             rows, last = plan_list_page(session, chunk_from, chunk_to, page_no)
             print("[발주계획] " + local.display_date(chunk_from) + "~" + local.display_date(chunk_to) + " " + str(page_no) + "/" + str(last) + "쪽 " + str(len(rows)) + "건")
             for row in rows:
-                if is_test_post(row["name"]):
+                if is_test_post(row["name"]) or local.ALWAYS_EXCLUDE_RE.search(row["name"]):   # 시험 글, 버스·시설 임차 등 늘 빼는 것
                     continue
                 records.append(normalize_plan(row, plan_detail(session, row["seq"])))
             page_no += 1
@@ -276,7 +276,7 @@ def collect_bids(session, date_from, date_to):
                 if rows:
                     print("[입찰공고] " + local.display_date(chunk_from) + "~" + local.display_date(chunk_to) + " " + city + " " + str(page_no) + "/" + str(last) + "쪽 " + str(len(rows)) + "건")
                 for row in rows:
-                    if is_test_post(re.sub(r"^\[취소\]\s*", "", row["name"])):
+                    if is_test_post(re.sub(r"^\[취소\]\s*", "", row["name"])) or local.ALWAYS_EXCLUDE_RE.search(row["name"]):
                         continue
                     records.append(normalize_bid(row, city, bid_detail(session, row["num"])))
                 page_no += 1
