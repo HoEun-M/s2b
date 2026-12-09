@@ -436,12 +436,16 @@ def validate_delay_range(min_seconds, max_seconds, option_name):
 
 
 # 유형 키워드("프로그램"·"두드림"·"연수"·"학력진단" 등)가 함께 있어도 교육 제품 구매가 아닌 계약 (2026-12-09).
-# 버스·연수시설·복합기 임차, 클라우드 서비스(인프라) 임차, 시집·책 출간. 학교장터·나라장터 모든 종류(계약·입찰공고·낙찰·발주계획)에 쓴다.
+# 버스·연수시설·복합기 임차, 클라우드 서비스(인프라) 임차, 시집·책 출간, 시험 부정행위 방지 물품·보안장비(전파탐지기 등).
+# 플랫폼 구축 사업에 딸린 개인정보영향평가 용역도 뺀다.
+# 학교장터·나라장터 모든 종류(계약·입찰공고·낙찰·발주계획)에 쓴다.
 ALWAYS_EXCLUDE_RE = re.compile(
     r"(?<!메타)버스 ?(임차|임대|대여|계약)|전세 ?버스|(통학|통근|관광|셔틀) ?버스"
     r"|(시설|세미나실|연수원|강의실|회의실|복합기|복사기) ?(\([^)]*\))? ?임차|연수 ?(\d+기)? ?임차"
     r"|클라우드 ?서비스 ?임차"
-    r"|시집|출간")
+    r"|시집|출간"
+    r"|부정행위|보안 ?장비|전파 ?탐지|탐지기|탐지 ?장비"
+    r"|개인정보 ?영향 ?평가")
 
 
 def is_excluded_contract_name(contract_name):
@@ -2009,6 +2013,17 @@ UNCATEGORIZED_EXCLUDE_RE = re.compile(
 # 유형 키워드가 있어도 빼는 계약: 성과보고회·성과공유회·발표회 같은 행사의 운영·위탁·운영물품 (2026-12-09).
 # 계약(학교장터 계약, 나라장터 계약)에만 쓴다 — 입찰공고·발주계획은 그대로 둔다 ("연수 및 성과공유회 위탁 용역" 공고).
 CONTRACT_EVENT_EXCLUDE_RE = re.compile(r"보고회|공유회|발표회")
+# 유형 키워드가 있어도 빼는 계약: 강사·업체가 와서 하는 프로그램·교육 운영 위탁 (2026-12-09).
+#   "AI미래탐험대 프로그램 운영 위탁", "코딩교육 위탁 운영", "두드림학교 요리수업 위탁운영"
+# 키워드 유형이 코스웨어·코딩·교구이거나 없을 때만 뺀다 — 연수 위탁(연수·컨설팅·용역), 화상영어 위탁(수업도구), 위탁감리(AIEP)는 그대로.
+# 코스웨어·학습콘텐츠를 사는 것이 분명하거나 플랫폼 사업(위탁감리 등)이면 남긴다 ("AI코스웨어 지원 위탁 운영", "온라인 학습콘텐츠 운영 위탁"). 계약에만 쓴다.
+CONTRACT_CONSIGN_TYPES = ("courseware", "coding", "material", "uncategorized")
+CONTRACT_CONSIGN_KEEP_RE = re.compile(r"코스웨어|학습 ?콘텐츠|플랫폼|감리")
+
+
+def is_consigned_program(name):
+    name = name or ""
+    return "위탁" in name and not CONTRACT_CONSIGN_KEEP_RE.search(name) and classify_purchase_type_key(name) in CONTRACT_CONSIGN_TYPES
 
 
 # ---------------------------------------------------------------------------
@@ -2165,11 +2180,126 @@ def review_decision(name, counterpart="", source="s2b"):
     return "", ""
 
 
+# 유형 키워드가 있어도 빼는 계약 — 시상품·가구, 행사 운영물품, 내용 없는 운영비 지출 (2026-12-09). 계약에만 쓴다.
+#   contract_noise_reason(계약명, 계약대상자) -> 제외 사유 또는 ""
+CONTRACT_PRIZE_RE = re.compile(r"시상|상품권|격려품")
+CONTRACT_FURNITURE_RE = re.compile(r"가구|(?<![창회])의자")
+# 행사 낱말 + 물품·용품: "수학 한마당 운영 물품 구입", "텀블러(해커톤 물품)". 제품 이름이 있으면 남긴다 ("해커톤 물품 구입(딜라이텍스 에듀)")
+CONTRACT_EVENT_WORD_RE = re.compile(r"한마당|해커톤|아이디어톤|박람회|축전|워크숍|워크샵|설명회|부스(?!트)")
+CONTRACT_EVENT_SUPPLY_RE = re.compile(r"물품|용품|시상품")
+# "○○ 프로그램 운영비": 무엇을 샀는지 알 수 없는 지출. 구독·이용료·코스웨어·에듀테크가 함께 있거나, 제품 키워드(제미나이·패들렛 등)로
+# 유형이 정해졌거나, 계약대상자가 코스웨어 업체면 남긴다.
+CONTRACT_OPERATING_COST_KEEP_RE = re.compile(r"구독|이용료|사용료|이용권|라이선스|라이센스|코스웨어|에듀테크")
+
+
+# 전체 검토(2026-12-09): 일반 낱말("두드림"·"연수"·"물품") 하나로 유형이 정해진 계약 가운데 교육 제품 구매가 아닌 것.
+#   - 두드림학교 심리상담·진단검사·학습코칭·운영물품 (온라인 학습·코스웨어·문제집을 사는 것은 남긴다)
+#   - 연수 운영물품·연수용품
+#   - "물품"으로 기타기기가 된 계약 중 늘봄·유치원 물품, 체육·홍보·문구·소모품 등
+#   - 낱말 오탐: 셔틀콕(LAISICAR 의 AR), 근골격계 위험성 "평가", 회의장 대관, 달달빙수, 한줌 견과 등
+CONTRACT_FALSE_WORD_RE = re.compile(
+    r"근골격계|위험성 평가|대관(?!령)|견과|빙수|셔틀콕|제세동기|심장충격기|성격평가|질문지|휠체어|레코딩부스|플로터잉크|원목악기|음주측정기|박리|왁싱"
+    r"|복합기|소리집음기|핸드타올|스터디 플래너|문구류")
+CONTRACT_DODREAM_KEEP_RE = re.compile(r"온라인|코스웨어|구독|이용권|에듀테크|문제집")
+CONTRACT_TRAINING_SUPPLY_RE = re.compile(r"용품|물품|소모품|토너|대관")
+CONTRACT_GOODS_NOISE_RE = re.compile(
+    r"스포츠|체육|홍보|음악과|악기|의상|늘봄|돌봄|유치원|간식|생수|색종이|포스트잇|연습장|테이프|토너|복사용지|건전지|사무용품|소모품|청소|위생|벽시계|탁자|칠판|텀블러|선물|기념"
+    r"|우산|수건|타월|볼펜|사인펜|스티커|파일|바구니|문구|핸드타올|플래너|이어폰|케이블|프리젠터|레이저포인터|특강|힐링|카페|공예|요리|미술|사진|현수막|명찰|상담|심리|WEE|위클래스")
+
+
+# 강사·업체가 학교에 와서 하는 프로그램·교육 운영 (2026-12-09 전체 검토 1번).
+#   "AI중점학교 프로그램 운영 계약", "유치원 방과후 특성화프로그램 영어 계약", "코딩교육 프로그램 운영", "AI 진로 프로그램 운영"
+# "프로그램"(보조 규칙) 또는 "코딩"·"메이커"·"드론" 하나로 유형이 정해졌고, 운영·교육 표현이 있으며, 구입·구독·이용 같은 구매 표현이 없을 때만 뺀다.
+# 제품 이름이 있거나 계약대상자가 코스웨어 업체·유통사·제품 업체면 남긴다 (소프트웨어일 수 있다).
+CONTRACT_PROGRAM_OPERATE_RE = re.compile(
+    r"운영|특성화|방과후|교육$|교육 ?(계약|견적|실시|비)|실시$|수업 ?(견적|계약)?$|활동$|교실|올림픽|챌린지|특강|진로탐색|상담|캠프|데이 |멘토링|코칭|치료|강좌|동아리$")
+CONTRACT_PROGRAM_PURCHASE_RE = re.compile(
+    r"구입|구매|구독|이용|사용|라이선스|라이센스|계정|소프트웨어|(?<![A-Za-z])SW(?![A-Za-z])|앱|플랫폼|솔루션|콘텐츠|컨텐츠|코스웨어|에듀테크|온라인|학습지원|보관함")
+CONTRACT_PROGRAM_GOODS_RE = re.compile(
+    r"세트|키트|KIT|로봇|보드|드론|교구|외 ?\d+종|패키지|블록|카드|물품|RC카|마이크로비트|라즈베리|햄스터|아이온|번들|벌크|단품|확장팩|LEGO|레고|부스|장비|교재|용품|픽시케이드")
+CONTRACT_PROGRAM_KEEP_VENDOR_RE = re.compile(r"테크빌|화이트소프트|바이브온|리프레쉬업")
+
+
+def is_operated_program(name, counterpart=""):
+    name = name or ""
+    _key, basis = purchase_type_basis(name)
+    if basis not in ("프로그램", "코딩", "메이커", "드론"):
+        return False
+    if not CONTRACT_PROGRAM_OPERATE_RE.search(name) or CONTRACT_PROGRAM_PURCHASE_RE.search(name):
+        return False
+    if basis != "프로그램" and CONTRACT_PROGRAM_GOODS_RE.search(name):
+        return False
+    if any(pattern.search(name) for _type, pattern in REVIEW_NAMED_TYPES):
+        return False
+    vendor = counterpart or ""
+    if is_review_courseware_vendor(vendor) or CONTRACT_PROGRAM_KEEP_VENDOR_RE.search(vendor) or any(d in vendor for d in DISTRIBUTOR_VENDORS):
+        return False
+    return True
+
+
+def purchase_type_basis(name):
+    # 키워드·보조 규칙이 계약명의 어느 낱말로 유형을 정했는지: (유형 key, 낱말). 정해지지 않으면 ("", "")
+    text = normalize_search_text(name)
+    generic = False
+    for purchase_type in PURCHASE_TYPES:
+        for keyword in purchase_type["keywords"]:
+            if normalize_search_text(keyword) in text:
+                if purchase_type["key"] == "courseware" and keyword in ("코스웨어", "AI 코스웨어"):
+                    generic = True
+                if purchase_type["key"] != "courseware" or keyword != "코스웨어":
+                    return purchase_type["key"], keyword
+    if generic:
+        return "courseware", "코스웨어"
+    key = fallback_purchase_type_key(name)
+    if key:
+        for word in FALLBACK_COURSEWARE_STRONG + FALLBACK_ETC_DEVICE + FALLBACK_COURSEWARE_WEAK:
+            if word in text:
+                return key, word
+    return "", ""
+
+
+def is_review_courseware_vendor(counterpart):
+    vendor = re.sub(r"주식회사|\(주\)|㈜|\s+", "", counterpart or "")
+    return bool(vendor) and any(key == "courseware" and pattern.search(vendor) for key, pattern, _name in REVIEW_VENDOR_TYPES)
+
+
+def contract_noise_reason(name, counterpart=""):
+    name = name or ""
+    if CONTRACT_EVENT_EXCLUDE_RE.search(name):
+        return "성과보고회·공유회·발표회"
+    if is_consigned_program(name):
+        return "프로그램·교육 운영 위탁"
+    if CONTRACT_PRIZE_RE.search(name):
+        return "시상품·상품권"
+    if CONTRACT_FURNITURE_RE.search(name):
+        return "가구·의자"
+    if re.search(r"한마당 ?운영$", name) or (
+            CONTRACT_EVENT_WORD_RE.search(name) and CONTRACT_EVENT_SUPPLY_RE.search(name)
+            and not any(pattern.search(name) for _key, pattern in REVIEW_NAMED_TYPES)):
+        return "행사 운영·운영물품"
+    if ("운영비" in name and not CONTRACT_OPERATING_COST_KEEP_RE.search(name)
+            and classify_purchase_type_key(name) in CONTRACT_CONSIGN_TYPES + ("service",)
+            and not is_review_courseware_vendor(counterpart)):
+        return "내용 없는 운영비 지출"
+    if CONTRACT_FALSE_WORD_RE.search(name):
+        return "검색어·유형 낱말 오탐"
+    _key, basis = purchase_type_basis(name)
+    if basis == "두드림" and not CONTRACT_DODREAM_KEEP_RE.search(name) and not is_review_courseware_vendor(counterpart):
+        return "두드림학교 상담·검사·프로그램·물품"
+    if basis == "연수" and CONTRACT_TRAINING_SUPPLY_RE.search(name):
+        return "연수 운영물품·연수용품"
+    if basis == "물품" and CONTRACT_GOODS_NOISE_RE.search(name) and not any(pattern.search(name) for _type, pattern in REVIEW_NAMED_TYPES):
+        return "기타기기(물품) 중 무관한 품목"
+    if is_operated_program(name, counterpart):
+        return "강사·업체가 와서 하는 프로그램·교육 운영"
+    return ""
+
+
 def is_irrelevant_uncategorized(name, counterpart="", source="s2b", institution=""):
     # institution을 주면 시도교육청 플랫폼(AIEP) 계약은 빼지 않는다
     if is_vendor_courseware(counterpart) or is_sido_office_platform(name, institution):
         return False
-    if CONTRACT_EVENT_EXCLUDE_RE.search(name or ""):
+    if contract_noise_reason(name, counterpart):
         return True
     if classify_purchase_type_key(name) != "uncategorized" or fallback_purchase_type_key(name):
         return False
