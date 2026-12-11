@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-11 09:12",
+ "exported_at": "2026-12-12 02:38",
  "meta": {
-  "lastImportedAt": "2026-12-11 09:12",
-  "lastSearchPeriod": "20261101~20261210",
+  "lastImportedAt": "2026-12-12 02:38",
+  "lastSearchPeriod": "20261128~20261211",
   "total": 171,
   "bySource": {
    "plan": 152,
@@ -34,7 +34,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-11 09:12",
+   "last_imported_at": "2026-12-12 02:38",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -61,7 +61,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-11 09:12",
+   "last_imported_at": "2026-12-12 02:38",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -88,7 +88,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-11 09:12",
+   "last_imported_at": "2026-12-12 02:38",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -117,7 +117,7 @@
    "excluded": true,
    "school_level": "중",
    "school_category": "중학교",
-   "last_imported_at": "2026-12-11 09:12",
+   "last_imported_at": "2026-12-12 02:38",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
