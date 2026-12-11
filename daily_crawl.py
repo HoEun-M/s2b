@@ -5,7 +5,8 @@
 2) 나라장터: 최근 7일 중 원장에 없는 날만 받는다 (보통 어제 하루).
 3) 학교장터: 최근 7일(어제까지)을 한 구간으로 받는다. 검색어당 요청 수는 하루치와 같고,
    PC가 꺼져 하루 이틀 빠져도 다음 실행 때 같이 채워진다.
-4) 둘 다 끝나면 GitHub에 한 번 올린다.
+4) 학교장터 입찰공고·발주계획: 최근 14일을 공개 화면에서 다시 읽는다 (양이 적어 2~3분이면 끝난다).
+5) 모두 끝나면 GitHub에 한 번 올린다.
 
 로그: logs/daily_YYYYMMDD_HHMM.log
 """
@@ -16,6 +17,7 @@ from datetime import datetime, timedelta
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 WINDOW_DAYS = 7
+NOTICE_WINDOW_DAYS = 14   # 학교장터 공고는 요청이 적어 넉넉히 다시 읽는다 (정정·취소 공고와 며칠 빠진 날까지 채움)
 
 
 def main():
@@ -24,6 +26,7 @@ def main():
     now = datetime.now()
     date_to = (now - timedelta(days=1)).strftime("%Y%m%d")
     date_from = (now - timedelta(days=WINDOW_DAYS)).strftime("%Y%m%d")
+    notice_from = (now - timedelta(days=NOTICE_WINDOW_DAYS)).strftime("%Y%m%d")
     log_path = os.path.join("logs", "daily_" + now.strftime("%Y%m%d_%H%M") + ".log")
     env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
 
@@ -48,6 +51,8 @@ def main():
 
         g2b = run([sys.executable, "-u", "g2b_api_crawler.py", "--from", date_from, "--to", date_to, "--no-github-upload"], 3 * 3600)
         s2b = run([sys.executable, "-u", "s2b_local_crawler.py", "--from", date_from, "--to", date_to, "--no-github-upload"], 6 * 3600)
+        # 학교장터 입찰공고·발주계획 (s2b_notices.json). 계약 수집 뒤에 두어, 여기서 막혀도 계약 수집에는 영향이 없다.
+        notices = run([sys.executable, "-u", "s2b_notice_crawler.py", "--from", notice_from, "--to", date_to, "--no-github-upload"], 3600)
 
         # 한쪽이 실패해도 받은 만큼은 올린다 (원장에 완료로 남은 날만 다음에 건너뛴다)
         sys.path.insert(0, APP_DIR)
@@ -70,8 +75,8 @@ def main():
             uploaded = local.publish_to_github(date_from, date_to, True)
         finally:
             sys.stdout = stdout
-        say("done g2b=" + str(g2b) + " s2b=" + str(s2b) + " uploaded=" + str(uploaded))
-        return 0 if (g2b == 0 and s2b == 0 and uploaded) else 1
+        say("done g2b=" + str(g2b) + " s2b=" + str(s2b) + " uploaded=" + str(uploaded) + " notices=" + str(notices))
+        return 0 if (g2b == 0 and s2b == 0 and notices == 0 and uploaded) else 1
 
 
 if __name__ == "__main__":
