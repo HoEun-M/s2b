@@ -1,17 +1,49 @@
 {
- "exported_at": "2026-12-12 02:02",
+ "exported_at": "2026-12-13 02:02",
  "meta": {
-  "lastImportedAt": "2026-12-12 02:02",
-  "lastSearchPeriod": "20261205~20261211",
-  "total": 1265,
+  "lastImportedAt": "2026-12-13 02:02",
+  "lastSearchPeriod": "20261206~20261212",
+  "total": 1266,
   "bySource": {
    "contract": 545,
    "bid": 314,
    "award": 98,
-   "plan": 308
+   "plan": 309
   }
  },
  "records": [
+  {
+   "id": "plan:R26DD20970224",
+   "source": "plan",
+   "name": "2027학년도 구미원당초등학교 초등돌봄 선택형 및 맞춤형 프로그램(영어) 위탁운영 용역",
+   "institution": "경상북도교육청 경상북도구미교육지원청 구미원당초등학교",
+   "contract_institution": "경상북도교육청",
+   "jurisdiction": "교육기관",
+   "counterpart": "",
+   "amount": "49,565,000",
+   "date": "2026-12-12",
+   "registered_at": "2026-12-12 08:57:56",
+   "order_month": "2026-12",
+   "method": "제한경쟁",
+   "department": "구미원당초등학교",
+   "notice_nos": "",
+   "link": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20970224",
+   "classification": "",
+   "changed_at": "",
+   "category": "용역",
+   "keywords": [
+    "영어"
+   ],
+   "excluded": false,
+   "region": "경북",
+   "school_name": "구미원당초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "last_imported_at": "2026-12-13 02:01",
+   "first_imported_at": "2026-12-13 02:01",
+   "import_count": 1
+  },
   {
    "id": "plan:R26DD20970027",
    "source": "plan",
@@ -2983,9 +3015,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:02",
+   "last_imported_at": "2026-12-13 02:02",
    "first_imported_at": "2026-12-11 02:04",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "plan:R26DD20965928",
@@ -4045,9 +4077,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-12 02:02",
+   "last_imported_at": "2026-12-13 02:02",
    "first_imported_at": "2026-12-09 02:03",
-   "import_count": 3
+   "import_count": 4
   },
   {
    "id": "plan:R26DD20963756",
@@ -4540,9 +4572,9 @@
    "school_category": "기타기관",
    "is_negotiated": true,
    "public_org": true,
-   "last_imported_at": "2026-12-12 02:02",
+   "last_imported_at": "2026-12-13 02:02",
    "first_imported_at": "2026-12-08 02:02",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "award:R26BK01814806-000-0",
