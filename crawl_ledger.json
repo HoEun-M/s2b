@@ -13226,18 +13226,6 @@
     },
     {
       "search_term": "공사",
-      "kind": "g2b:bid",
-      "from": "20261213",
-      "to": "20261213",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-14 02:59"
-    },
-    {
-      "search_term": "공사",
       "kind": "g2b:award",
       "from": "20261213",
       "to": "20261213",
@@ -13250,15 +13238,27 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:bid",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 5",
+      "finished_at": "2026-12-14 08:03"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261213",
       "to": "20261213",
-      "status": "error",
-      "pages": 0,
+      "status": "complete",
+      "pages": 4,
       "records": 0,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-14 02:59"
+      "note": "raw 77 edu 20",
+      "finished_at": "2026-12-14 08:03"
     },
     {
       "search_term": "교과보충",
@@ -64898,42 +64898,6 @@
     },
     {
       "search_term": "용역",
-      "kind": "g2b:contract",
-      "from": "20261213",
-      "to": "20261213",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out.",
-      "finished_at": "2026-12-14 02:59"
-    },
-    {
-      "search_term": "용역",
-      "kind": "g2b:bid",
-      "from": "20261213",
-      "to": "20261213",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=120)",
-      "finished_at": "2026-12-14 02:59"
-    },
-    {
-      "search_term": "용역",
-      "kind": "g2b:award",
-      "from": "20261213",
-      "to": "20261213",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-14 02:59"
-    },
-    {
-      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261213",
       "to": "20261213",
@@ -64943,6 +64907,42 @@
       "mode": "api",
       "note": "raw 85 edu 22",
       "finished_at": "2026-12-14 02:59"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:contract",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 2,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1602 edu 130",
+      "finished_at": "2026-12-14 08:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:bid",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1 edu 1",
+      "finished_at": "2026-12-14 08:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-14 08:03"
     },
     {
       "search_term": "원아워",
@@ -79093,5 +79093,5 @@
       "finished_at": "2026-12-14 03:44"
     }
   ],
-  "updated_at": "2026-12-14 04:04"
+  "updated_at": "2026-12-14 08:03"
 }
