@@ -1,17 +1,49 @@
 {
- "exported_at": "2026-12-13 02:02",
+ "exported_at": "2026-12-14 03:26",
  "meta": {
-  "lastImportedAt": "2026-12-13 02:02",
-  "lastSearchPeriod": "20261206~20261212",
-  "total": 1266,
+  "lastImportedAt": "2026-12-14 03:26",
+  "lastSearchPeriod": "20261207~20261213",
+  "total": 1267,
   "bySource": {
    "contract": 545,
    "bid": 314,
    "award": 98,
-   "plan": 309
+   "plan": 310
   }
  },
  "records": [
+  {
+   "id": "plan:R26DD20970558",
+   "source": "plan",
+   "name": "2027학년도 학성초등학교 늘봄학교 프로그램 운영 용역",
+   "institution": "울산광역시강북교육청 학성초등학교",
+   "contract_institution": "울산광역시교육청",
+   "jurisdiction": "교육기관",
+   "counterpart": "",
+   "amount": "237,706,680",
+   "date": "2026-12-13",
+   "registered_at": "2026-12-13 19:34:46",
+   "order_month": "2026-12",
+   "method": "제한경쟁",
+   "department": "학성초등학교",
+   "notice_nos": "",
+   "link": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20970558",
+   "classification": "",
+   "changed_at": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "울산",
+   "school_name": "학성초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "last_imported_at": "2026-12-14 02:59",
+   "first_imported_at": "2026-12-14 02:59",
+   "import_count": 1
+  },
   {
    "id": "plan:R26DD20970224",
    "source": "plan",
@@ -3015,9 +3047,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-13 02:02",
+   "last_imported_at": "2026-12-14 03:26",
    "first_imported_at": "2026-12-11 02:04",
-   "import_count": 3
+   "import_count": 4
   },
   {
    "id": "plan:R26DD20965928",
@@ -4077,9 +4109,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-13 02:02",
+   "last_imported_at": "2026-12-14 03:26",
    "first_imported_at": "2026-12-09 02:03",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "plan:R26DD20963756",
@@ -4572,9 +4604,9 @@
    "school_category": "기타기관",
    "is_negotiated": true,
    "public_org": true,
-   "last_imported_at": "2026-12-13 02:02",
+   "last_imported_at": "2026-12-14 03:26",
    "first_imported_at": "2026-12-08 02:02",
-   "import_count": 5
+   "import_count": 6
   },
   {
    "id": "award:R26BK01814806-000-0",
