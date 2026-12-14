@@ -1,15 +1,42 @@
 {
- "exported_at": "2026-12-14 04:07",
+ "exported_at": "2026-12-15 02:48",
  "meta": {
-  "lastImportedAt": "2026-12-14 04:07",
-  "lastSearchPeriod": "20261130~20261213",
-  "total": 171,
+  "lastImportedAt": "2026-12-15 02:48",
+  "lastSearchPeriod": "20261201~20261214",
+  "total": 172,
   "bySource": {
-   "plan": 152,
+   "plan": 153,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026121403664",
+   "source": "plan",
+   "seq": "2026121404681",
+   "plan_no": "BJ2026121403664",
+   "name": "2026년 양양고등학교 사이클부 훈련용품(자전거 및 부속품 포함) 구입",
+   "institution": "양양고등학교",
+   "location": "강원 양양군 양양읍 복개길",
+   "region": "강원",
+   "category": "물품",
+   "method": "수의계약",
+   "method_reason": "수의계약 가능 범위",
+   "order_month": "2026-12",
+   "date": "2026-12-14",
+   "amount": "88,000,000",
+   "usage": "",
+   "spec": "로드사이클외 3종",
+   "quantity": "4 종",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": false,
+   "school_level": "고",
+   "school_category": "고등학교",
+   "last_imported_at": "2026-12-15 02:48",
+   "first_imported_at": "2026-12-15 02:48"
+  },
   {
    "id": "s2b_plan:BJ2026120303663",
    "source": "plan",
@@ -34,7 +61,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-14 04:07",
+   "last_imported_at": "2026-12-15 02:48",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -61,7 +88,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-14 04:07",
+   "last_imported_at": "2026-12-15 02:48",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -88,7 +115,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-14 04:07",
+   "last_imported_at": "2026-12-15 02:48",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -117,7 +144,7 @@
    "excluded": true,
    "school_level": "중",
    "school_category": "중학교",
-   "last_imported_at": "2026-12-14 04:07",
+   "last_imported_at": "2026-12-15 02:48",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
