@@ -1,17 +1,103 @@
 {
- "exported_at": "2026-12-16 04:22",
+ "exported_at": "2026-12-17 05:00",
  "meta": {
-  "lastImportedAt": "2026-12-16 04:22",
-  "lastSearchPeriod": "20261209~20261215",
-  "total": 1330,
+  "lastImportedAt": "2026-12-17 05:00",
+  "lastSearchPeriod": "20261210~20261216",
+  "total": 1331,
   "bySource": {
    "contract": 547,
    "bid": 343,
-   "award": 103,
+   "award": 104,
    "plan": 337
   }
  },
  "records": [
+  {
+   "id": "award:R26BK01852510-000-0",
+   "source": "award",
+   "name": "2027학년도 배산초등학교 방과후학교 프로그램(영어) 운영 용역 2단계 (규격,가격 동시) 입찰 공고",
+   "institution": "부산광역시해운대교육청 배산초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사에듀스토리",
+   "counterpart_bizno": "6178622112",
+   "amount": "52,000",
+   "date": "2026-12-16",
+   "registered_at": "2026-12-16 13:39:33",
+   "method": "",
+   "bid_rate": "63.107",
+   "participants": "5",
+   "notice_no": "R26BK01852510",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "영어"
+   ],
+   "excluded": false,
+   "region": "부산",
+   "school_name": "배산초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사에듀스토리",
+     "bizno": "6178622112",
+     "amount": "52,000",
+     "rate": "63.107",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 켈리스킹덤",
+     "bizno": "6078610166",
+     "amount": "54,150",
+     "rate": "65.717",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "오케이 잉글리쉬(OK ENGLISH)",
+     "bizno": "4589501387",
+     "amount": "65,980",
+     "rate": "80.074",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 에듀박스",
+     "bizno": "6078617816",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(사)글로벌청소년교육문화",
+     "bizno": "6038210977",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-17 04:20",
+   "first_imported_at": "2026-12-17 04:20",
+   "import_count": 1
+  },
   {
    "id": "bid:R26BK01906558-000",
    "source": "bid",
@@ -793,9 +879,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-16 04:22",
+   "last_imported_at": "2026-12-17 05:00",
    "first_imported_at": "2026-12-16 04:22",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01904930-000",

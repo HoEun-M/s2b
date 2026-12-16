@@ -1,15 +1,69 @@
 {
- "exported_at": "2026-12-15 02:48",
+ "exported_at": "2026-12-17 07:22",
  "meta": {
-  "lastImportedAt": "2026-12-15 02:48",
-  "lastSearchPeriod": "20261201~20261214",
-  "total": 172,
+  "lastImportedAt": "2026-12-17 07:22",
+  "lastSearchPeriod": "20261203~20261216",
+  "total": 174,
   "bySource": {
-   "plan": 153,
+   "plan": 155,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026121503666",
+   "source": "plan",
+   "seq": "2026121504683",
+   "plan_no": "BJ2026121503666",
+   "name": "구서초등학교 체육활동 여건 개선공사 및 기타공사",
+   "institution": "구서초등학교",
+   "location": "부산 금정구 구서중앙로",
+   "region": "부산",
+   "category": "공사",
+   "method": "제한경쟁",
+   "method_reason": "",
+   "order_month": "2026-12",
+   "date": "2026-12-15",
+   "amount": "",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "초",
+   "school_category": "초등학교",
+   "last_imported_at": "2026-12-17 07:22",
+   "first_imported_at": "2026-12-17 07:22"
+  },
+  {
+   "id": "s2b_plan:BJ2026121503665",
+   "source": "plan",
+   "seq": "2026121504682",
+   "plan_no": "BJ2026121503665",
+   "name": "2027학년도 유봉여자고등학교 교복 학교주관구매 견적제출",
+   "institution": "유봉여자고등학교",
+   "location": "강원 춘천시 교동",
+   "region": "강원",
+   "category": "물품",
+   "method": "수의계약",
+   "method_reason": "G2B를 통한 입찰 재공고 접수마감결과 1개업체만 참가하여 지방자치단체를 당사로 하는 계약에 관한 법률 시행령 제26조(재공고 입찰과 수의계약)에 근거하여 입찰에 참가하여 제안서 평가에서 적합 판정을 받은 업체",
+   "order_month": "2026-12",
+   "date": "2026-12-15",
+   "amount": "345,000",
+   "usage": "교복",
+   "spec": "사양서 디자인 참조",
+   "quantity": "1 벌",
+   "note": "2027학년도 신입생의 신청에 의하여 구매 물량이 확정됨",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": false,
+   "school_level": "고",
+   "school_category": "고등학교",
+   "last_imported_at": "2026-12-17 07:22",
+   "first_imported_at": "2026-12-17 07:22"
+  },
   {
    "id": "s2b_plan:BJ2026121403664",
    "source": "plan",
@@ -34,7 +88,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-15 02:48",
+   "last_imported_at": "2026-12-17 07:22",
    "first_imported_at": "2026-12-15 02:48"
   },
   {
@@ -61,7 +115,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-15 02:48",
+   "last_imported_at": "2026-12-17 07:22",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
@@ -88,7 +142,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-15 02:48",
+   "last_imported_at": "2026-12-17 07:22",
    "first_imported_at": "2026-12-11 09:12"
   },
   {
