@@ -33,13 +33,15 @@ DAILY_CALL_BUDGET = 800  # 서비스당 개발계정 한도 1,000회/일보다 �
 # 실제 응답으로 확정한 경로/파라미터 (2026-09-24).
 #  - 계약정보: 검색조건 오퍼레이션(PPSSrch)이 없어 전체를 받아 로컬에서 교육기관을 거른다. inqryDiv=1 은 등록일시 기준.
 #  - 입찰공고: PPSSrch 가 dminsttNm(수요기관명 부분일치) 서버 필터를 지원. inqryDiv=1 은 공고게시일시 기준.
-#  - 낙찰: PPSSrch. inqryDiv=2 가 개찰일시 기준(1은 등록일시라 건수가 거의 없음).
-#    2026-12-18부터 dminsttNm을 주면 "07 입력범위값 초과"로 거절해서, 전체를 받아 로컬에서 교육기관을 거른다.
+#  - 낙찰: PPSSrch가 아닌 목록 조회의 inqryDiv=1(등록일시 기준)로 전체를 받아 로컬에서 교육기관을 거른다.
+#    개찰일 기준(PPSSrch inqryDiv=2)으로 하루 한 번 받으면 개찰 뒤 며칠~한 달 지나 등록되는 낙찰이 빠진다 (2026-12-18 확인).
+#    PPSSrch는 2026-12-18부터 dminsttNm을 주면 "07 입력범위값 초과"로 거절하기도 한다.
 CATEGORIES = {"물품": "Thng", "용역": "Servc", "공사": "Cnstwk"}
 SOURCES = {
     "contract": {"label": "계약", "path": "ao/CntrctInfoService/getCntrctInfoList{cat}", "inqry_div": "1", "server_filter": False},
     "bid": {"label": "입찰공고", "path": "ad/BidPublicInfoService/getBidPblancListInfo{cat}PPSSrch", "inqry_div": "1", "server_filter": True},
-    "award": {"label": "낙찰", "path": "as/ScsbidInfoService/getScsbidListSttus{cat}PPSSrch", "inqry_div": "2", "server_filter": False},
+    "award": {"label": "낙찰", "path": "as/ScsbidInfoService/getScsbidListSttus{cat}", "inqry_div": "1", "server_filter": False,
+              "ledger": "award_reg"},
     # 발주계획: inqryDiv=1(게시일시) + 발주 연월 범위(orderBgnYm~orderEndYm)가 필수. PPSSrch는 같은 날도 건수가 적게 나와(2026-10-29 확인) 쓰지 않는다.
     #   서버 필터 없이 하루치를 받아 로컬에서 교육기관을 거른다.
     "plan": {"label": "발주계획", "path": "ao/OrderPlanSttusService/getOrderPlanSttusList{cat}", "inqry_div": "1", "server_filter": False},
@@ -568,7 +570,10 @@ def select_records(raw_items, source, category, all_edu=False, day=None):
             public = True
         else:
             if not is_edu_institution(item.get("dminsttNm"), item.get("ntceInsttNm")):
-                continue
+                # 낙찰은 전체를 받으므로 늦게 등록된 지자체·공공 학습 사업도 여기서 같이 건진다 (award_pub은 최근 개찰분만 본다).
+                if source != "award" or category not in PUBLIC_CATEGORIES or not is_public_edu(item.get("bidNtceNm"), item.get("dminsttNm"), item.get("ntceInsttNm")):
+                    continue
+                public = True
         record = enrich(normalizer(item), category)
         if public:
             record["public_org"] = True
@@ -825,7 +830,8 @@ def save_html(data):
 # ---------------------------------------------------------------------------
 
 def ledger_kind(source):
-    return "g2b:" + source
+    # 낙찰은 개찰일 기준으로 받던 때의 기록(g2b:award)과 섞이지 않게 등록일 기준 기록을 따로 남긴다.
+    return "g2b:" + SOURCES[source].get("ledger", source)
 
 
 # 계약은 물품·용역만 받는다. 공사 계약은 교육기관 건이 많지만(하루 수백 건) 에듀테크 키워드에 걸린 적이 없고,

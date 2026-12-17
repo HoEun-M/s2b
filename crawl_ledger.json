@@ -10478,6 +10478,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260924",
+      "to": "20260924",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 1",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20260925",
       "to": "20260925",
@@ -10511,6 +10523,18 @@
       "mode": "api",
       "note": "raw 5 edu 3",
       "finished_at": "2026-10-29 17:17"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260925",
+      "to": "20260925",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "공사",
@@ -10550,6 +10574,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260926",
+      "to": "20260926",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 2 edu 0",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20260927",
       "to": "20260927",
@@ -10583,6 +10619,18 @@
       "mode": "api",
       "note": "raw 30 edu 0",
       "finished_at": "2026-10-29 17:18"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260927",
+      "to": "20260927",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "공사",
@@ -10622,6 +10670,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260928",
+      "to": "20260928",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 384 edu 42",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20260929",
       "to": "20260929",
@@ -10655,6 +10715,18 @@
       "mode": "api",
       "note": "raw 348 edu 33",
       "finished_at": "2026-10-29 17:18"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260929",
+      "to": "20260929",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 381 edu 34",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "공사",
@@ -10694,6 +10766,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20260930",
+      "to": "20260930",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 336 edu 48",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261001",
       "to": "20261001",
@@ -10727,6 +10811,18 @@
       "mode": "api",
       "note": "raw 322 edu 26",
       "finished_at": "2026-10-29 17:19"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261001",
+      "to": "20261001",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 394 edu 50",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "공사",
@@ -10766,6 +10862,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261002",
+      "to": "20261002",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 382 edu 39",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261003",
       "to": "20261003",
@@ -10799,6 +10907,18 @@
       "mode": "api",
       "note": "raw 13 edu 3",
       "finished_at": "2026-10-29 17:19"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261003",
+      "to": "20261003",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 0",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "공사",
@@ -10838,6 +10958,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261004",
+      "to": "20261004",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 9 edu 0",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261005",
       "to": "20261005",
@@ -10871,6 +11003,18 @@
       "mode": "api",
       "note": "raw 24 edu 1",
       "finished_at": "2026-10-29 17:20"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261005",
+      "to": "20261005",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 10 edu 0",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "공사",
@@ -10910,6 +11054,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261006",
+      "to": "20261006",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 406 edu 49",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261007",
       "to": "20261007",
@@ -10943,6 +11099,18 @@
       "mode": "api",
       "note": "raw 340 edu 39",
       "finished_at": "2026-10-29 17:21"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261007",
+      "to": "20261007",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 476 edu 47",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "공사",
@@ -10982,6 +11150,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261008",
+      "to": "20261008",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 337 edu 44",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261009",
       "to": "20261009",
@@ -11015,6 +11195,18 @@
       "mode": "api",
       "note": "raw 26 edu 2",
       "finished_at": "2026-10-29 17:21"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261009",
+      "to": "20261009",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 13 edu 2",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "공사",
@@ -11054,6 +11246,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261010",
+      "to": "20261010",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 14 edu 0",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261011",
       "to": "20261011",
@@ -11087,6 +11291,18 @@
       "mode": "api",
       "note": "raw 14 edu 0",
       "finished_at": "2026-10-29 17:22"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261011",
+      "to": "20261011",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 10 edu 1",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "공사",
@@ -11126,6 +11342,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261012",
+      "to": "20261012",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 375 edu 45",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261013",
       "to": "20261013",
@@ -11159,6 +11387,18 @@
       "mode": "api",
       "note": "raw 310 edu 38",
       "finished_at": "2026-10-29 17:22"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261013",
+      "to": "20261013",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 433 edu 43",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "공사",
@@ -11198,6 +11438,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261014",
+      "to": "20261014",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 436 edu 56",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261015",
       "to": "20261015",
@@ -11231,6 +11483,18 @@
       "mode": "api",
       "note": "raw 391 edu 69",
       "finished_at": "2026-10-29 17:23"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261015",
+      "to": "20261015",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 466 edu 43",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "공사",
@@ -11270,6 +11534,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261016",
+      "to": "20261016",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 402 edu 36",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261017",
       "to": "20261017",
@@ -11303,6 +11579,18 @@
       "mode": "api",
       "note": "raw 224 edu 224",
       "finished_at": "2026-11-03 15:13"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261017",
+      "to": "20261017",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 12 edu 0",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11342,6 +11630,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261018",
+      "to": "20261018",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 11 edu 1",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261019",
       "to": "20261019",
@@ -11375,6 +11675,18 @@
       "mode": "api",
       "note": "raw 275 edu 275",
       "finished_at": "2026-11-03 15:15"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261019",
+      "to": "20261019",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 422 edu 49",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11414,6 +11726,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261020",
+      "to": "20261020",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 503 edu 67",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261021",
       "to": "20261021",
@@ -11447,6 +11771,18 @@
       "mode": "api",
       "note": "raw 259 edu 259",
       "finished_at": "2026-11-03 15:18"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261021",
+      "to": "20261021",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 371 edu 48",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11486,6 +11822,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261022",
+      "to": "20261022",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 448 edu 44",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261023",
       "to": "20261023",
@@ -11519,6 +11867,18 @@
       "mode": "api",
       "note": "raw 244 edu 244",
       "finished_at": "2026-11-03 15:22"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261023",
+      "to": "20261023",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 450 edu 35",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11558,6 +11918,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261024",
+      "to": "20261024",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 19 edu 1",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261025",
       "to": "20261025",
@@ -11591,6 +11963,18 @@
       "mode": "api",
       "note": "raw 197 edu 197",
       "finished_at": "2026-11-03 15:23"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261025",
+      "to": "20261025",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 32 edu 2",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11630,6 +12014,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261026",
+      "to": "20261026",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 407 edu 61",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261027",
       "to": "20261027",
@@ -11663,6 +12059,18 @@
       "mode": "api",
       "note": "raw 202 edu 202",
       "finished_at": "2026-11-03 15:26"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261027",
+      "to": "20261027",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 524 edu 69",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "공사",
@@ -11702,6 +12110,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261028",
+      "to": "20261028",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 536 edu 68",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261029",
       "to": "20261029",
@@ -11735,6 +12155,18 @@
       "mode": "api",
       "note": "raw 322 edu 49",
       "finished_at": "2026-11-03 15:29"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261029",
+      "to": "20261029",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 457 edu 61",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "공사",
@@ -11774,6 +12206,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261030",
+      "to": "20261030",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 383 edu 49",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261031",
       "to": "20261031",
@@ -11807,6 +12251,18 @@
       "mode": "api",
       "note": "raw 0 edu 0",
       "finished_at": "2026-11-03 15:32"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261031",
+      "to": "20261031",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "공사",
@@ -11846,6 +12302,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261101",
+      "to": "20261101",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 15 edu 0",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261102",
       "to": "20261102",
@@ -11879,6 +12347,18 @@
       "mode": "api",
       "note": "raw 365 edu 83",
       "finished_at": "2026-11-09 11:46"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261102",
+      "to": "20261102",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 432 edu 61",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "공사",
@@ -11918,6 +12398,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261103",
+      "to": "20261103",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 504 edu 66",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261104",
       "to": "20261104",
@@ -11951,6 +12443,18 @@
       "mode": "api",
       "note": "raw 434 edu 102",
       "finished_at": "2026-11-09 11:49"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261104",
+      "to": "20261104",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 487 edu 63",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "공사",
@@ -11990,6 +12494,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261105",
+      "to": "20261105",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 467 edu 66",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261106",
       "to": "20261106",
@@ -12023,6 +12539,18 @@
       "mode": "api",
       "note": "raw 263 edu 46",
       "finished_at": "2026-11-09 11:53"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261106",
+      "to": "20261106",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 424 edu 57",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "공사",
@@ -12062,6 +12590,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261107",
+      "to": "20261107",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 17 edu 2",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261108",
       "to": "20261108",
@@ -12095,6 +12635,18 @@
       "mode": "api",
       "note": "raw 24 edu 4",
       "finished_at": "2026-11-09 11:54"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261108",
+      "to": "20261108",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 9 edu 1",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "공사",
@@ -12134,6 +12686,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261109",
+      "to": "20261109",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 416 edu 75",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261110",
       "to": "20261110",
@@ -12167,6 +12731,18 @@
       "mode": "api",
       "note": "raw 421 edu 116",
       "finished_at": "2026-11-11 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261110",
+      "to": "20261110",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 520 edu 103",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "공사",
@@ -12206,6 +12782,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261111",
+      "to": "20261111",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 449 edu 91",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261112",
       "to": "20261112",
@@ -12239,6 +12827,18 @@
       "mode": "api",
       "note": "raw 378 edu 107",
       "finished_at": "2026-11-13 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261112",
+      "to": "20261112",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 441 edu 95",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "공사",
@@ -12278,6 +12878,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261113",
+      "to": "20261113",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 393 edu 59",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261114",
       "to": "20261114",
@@ -12311,6 +12923,18 @@
       "mode": "api",
       "note": "raw 65 edu 32",
       "finished_at": "2026-11-15 02:00"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261114",
+      "to": "20261114",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 18 edu 2",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "공사",
@@ -12350,6 +12974,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261115",
+      "to": "20261115",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 15 edu 3",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261116",
       "to": "20261116",
@@ -12383,6 +13019,18 @@
       "mode": "api",
       "note": "raw 480 edu 147",
       "finished_at": "2026-11-17 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261116",
+      "to": "20261116",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 437 edu 86",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "공사",
@@ -12422,6 +13070,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261117",
+      "to": "20261117",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 509 edu 102",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261118",
       "to": "20261118",
@@ -12455,6 +13115,18 @@
       "mode": "api",
       "note": "raw 438 edu 183",
       "finished_at": "2026-11-19 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261118",
+      "to": "20261118",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 529 edu 100",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "공사",
@@ -12494,6 +13166,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261119",
+      "to": "20261119",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 486 edu 77",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261120",
       "to": "20261120",
@@ -12527,6 +13211,18 @@
       "mode": "api",
       "note": "raw 383 edu 139",
       "finished_at": "2026-11-21 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261120",
+      "to": "20261120",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 488 edu 97",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "공사",
@@ -12566,6 +13262,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261121",
+      "to": "20261121",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 58 edu 4",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261122",
       "to": "20261122",
@@ -12599,6 +13307,18 @@
       "mode": "api",
       "note": "raw 52 edu 28",
       "finished_at": "2026-11-23 02:00"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261122",
+      "to": "20261122",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 16 edu 8",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "공사",
@@ -12638,6 +13358,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261123",
+      "to": "20261123",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 473 edu 122",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261124",
       "to": "20261124",
@@ -12671,6 +13403,18 @@
       "mode": "api",
       "note": "raw 471 edu 167",
       "finished_at": "2026-11-26 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261124",
+      "to": "20261124",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 506 edu 139",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "공사",
@@ -12710,6 +13454,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261125",
+      "to": "20261125",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 469 edu 132",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261126",
       "to": "20261126",
@@ -12743,6 +13499,18 @@
       "mode": "api",
       "note": "raw 467 edu 184",
       "finished_at": "2026-11-27 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261126",
+      "to": "20261126",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 438 edu 109",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "공사",
@@ -12782,6 +13550,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261127",
+      "to": "20261127",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 444 edu 103",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261128",
       "to": "20261128",
@@ -12815,6 +13595,18 @@
       "mode": "api",
       "note": "raw 103 edu 37",
       "finished_at": "2026-11-29 02:00"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261128",
+      "to": "20261128",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 42 edu 17",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "공사",
@@ -12854,6 +13646,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261129",
+      "to": "20261129",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 49 edu 18",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261130",
       "to": "20261130",
@@ -12887,6 +13691,18 @@
       "mode": "api",
       "note": "raw 590 edu 281",
       "finished_at": "2026-12-01 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261130",
+      "to": "20261130",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 496 edu 160",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "공사",
@@ -12926,6 +13742,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261201",
+      "to": "20261201",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 546 edu 175",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261202",
       "to": "20261202",
@@ -12959,6 +13787,18 @@
       "mode": "api",
       "note": "raw 619 edu 281",
       "finished_at": "2026-12-03 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261202",
+      "to": "20261202",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 474 edu 211",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "공사",
@@ -12998,6 +13838,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261203",
+      "to": "20261203",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 526 edu 227",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261204",
       "to": "20261204",
@@ -13031,6 +13883,18 @@
       "mode": "api",
       "note": "raw 546 edu 260",
       "finished_at": "2026-12-05 02:02"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261204",
+      "to": "20261204",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 455 edu 146",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "공사",
@@ -13070,6 +13934,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261205",
+      "to": "20261205",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 49 edu 26",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261206",
       "to": "20261206",
@@ -13103,6 +13979,18 @@
       "mode": "api",
       "note": "raw 112 edu 81",
       "finished_at": "2026-12-07 02:00"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261206",
+      "to": "20261206",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 56 edu 27",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "공사",
@@ -13142,6 +14030,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261207",
+      "to": "20261207",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 579 edu 278",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261208",
       "to": "20261208",
@@ -13175,6 +14075,18 @@
       "mode": "api",
       "note": "raw 556 edu 247",
       "finished_at": "2026-12-09 02:02"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261208",
+      "to": "20261208",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 651 edu 251",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "공사",
@@ -13214,6 +14126,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261209",
+      "to": "20261209",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 651 edu 283",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261210",
       "to": "20261210",
@@ -13247,6 +14171,18 @@
       "mode": "api",
       "note": "raw 536 edu 189",
       "finished_at": "2026-12-11 02:03"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261210",
+      "to": "20261210",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 598 edu 270",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "공사",
@@ -13286,6 +14222,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261211",
+      "to": "20261211",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 611 edu 281",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261212",
       "to": "20261212",
@@ -13319,6 +14267,18 @@
       "mode": "api",
       "note": "raw 64 edu 17",
       "finished_at": "2026-12-13 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261212",
+      "to": "20261212",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 107 edu 82",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "공사",
@@ -13358,6 +14318,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 56 edu 34",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261214",
       "to": "20261214",
@@ -13391,6 +14363,18 @@
       "mode": "api",
       "note": "raw 464 edu 130",
       "finished_at": "2026-12-15 02:09"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261214",
+      "to": "20261214",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 771 edu 417",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "공사",
@@ -13430,6 +14414,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261215",
+      "to": "20261215",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 797 edu 413",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:award",
       "from": "20261216",
       "to": "20261216",
@@ -13466,6 +14462,18 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 765 edu 370",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:bid",
       "from": "20261217",
       "to": "20261217",
@@ -13499,6 +14507,18 @@
       "mode": "api",
       "note": "raw 160 edu 43",
       "finished_at": "2026-12-18 07:07"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 738 edu 351",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "교과보충",
@@ -34826,6 +35846,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260924",
+      "to": "20260924",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1 edu 0",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20260925",
       "to": "20260925",
@@ -34871,6 +35903,18 @@
       "mode": "api",
       "note": "raw 12 edu 0",
       "finished_at": "2026-11-04 10:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260925",
+      "to": "20260925",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "물품",
@@ -34922,6 +35966,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260926",
+      "to": "20260926",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20260927",
       "to": "20260927",
@@ -34967,6 +36023,18 @@
       "mode": "api",
       "note": "raw 45 edu 1",
       "finished_at": "2026-11-04 10:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260927",
+      "to": "20260927",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "물품",
@@ -35018,6 +36086,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260928",
+      "to": "20260928",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 864 edu 97",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20260929",
       "to": "20260929",
@@ -35063,6 +36143,18 @@
       "mode": "api",
       "note": "raw 3619 edu 914",
       "finished_at": "2026-11-04 10:05"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260929",
+      "to": "20260929",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 299 edu 60",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "물품",
@@ -35114,6 +36206,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20260930",
+      "to": "20260930",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 305 edu 55",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261001",
       "to": "20261001",
@@ -35159,6 +36263,18 @@
       "mode": "api",
       "note": "raw 3440 edu 615",
       "finished_at": "2026-11-04 10:08"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261001",
+      "to": "20261001",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 223 edu 54",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "물품",
@@ -35234,6 +36350,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261002",
+      "to": "20261002",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 250 edu 75",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261003",
       "to": "20261003",
@@ -35279,6 +36407,18 @@
       "mode": "api",
       "note": "raw 60 edu 11",
       "finished_at": "2026-11-04 10:09"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261003",
+      "to": "20261003",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 2 edu 0",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "물품",
@@ -35330,6 +36470,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261004",
+      "to": "20261004",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1 edu 0",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261005",
       "to": "20261005",
@@ -35375,6 +36527,18 @@
       "mode": "api",
       "note": "raw 77 edu 7",
       "finished_at": "2026-11-04 10:09"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261005",
+      "to": "20261005",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 5 edu 1",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "물품",
@@ -35426,6 +36590,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261006",
+      "to": "20261006",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 328 edu 77",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261007",
       "to": "20261007",
@@ -35471,6 +36647,18 @@
       "mode": "api",
       "note": "raw 2999 edu 556",
       "finished_at": "2026-11-04 10:11"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261007",
+      "to": "20261007",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 314 edu 78",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "물품",
@@ -35522,6 +36710,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261008",
+      "to": "20261008",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 279 edu 50",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261009",
       "to": "20261009",
@@ -35567,6 +36767,18 @@
       "mode": "api",
       "note": "raw 97 edu 8",
       "finished_at": "2026-11-04 10:12"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261009",
+      "to": "20261009",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 0",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "물품",
@@ -35618,6 +36830,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261010",
+      "to": "20261010",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 1",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261011",
       "to": "20261011",
@@ -35663,6 +36887,18 @@
       "mode": "api",
       "note": "raw 40 edu 1",
       "finished_at": "2026-11-04 10:13"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261011",
+      "to": "20261011",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 3 edu 0",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "물품",
@@ -35714,6 +36950,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261012",
+      "to": "20261012",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 308 edu 76",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261013",
       "to": "20261013",
@@ -35759,6 +37007,18 @@
       "mode": "api",
       "note": "raw 2976 edu 559",
       "finished_at": "2026-11-04 10:14"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261013",
+      "to": "20261013",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 274 edu 67",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "물품",
@@ -35810,6 +37070,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261014",
+      "to": "20261014",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 313 edu 75",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261015",
       "to": "20261015",
@@ -35855,6 +37127,18 @@
       "mode": "api",
       "note": "raw 3032 edu 540",
       "finished_at": "2026-11-04 10:16"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261015",
+      "to": "20261015",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 261 edu 62",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "물품",
@@ -35906,6 +37190,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261016",
+      "to": "20261016",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 244 edu 83",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261017",
       "to": "20261017",
@@ -35951,6 +37247,18 @@
       "mode": "api",
       "note": "raw 76 edu 5",
       "finished_at": "2026-11-04 10:17"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261017",
+      "to": "20261017",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 10 edu 2",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36002,6 +37310,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261018",
+      "to": "20261018",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261019",
       "to": "20261019",
@@ -36047,6 +37367,18 @@
       "mode": "api",
       "note": "raw 3208 edu 482",
       "finished_at": "2026-11-04 10:18"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261019",
+      "to": "20261019",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 341 edu 99",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36098,6 +37430,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261020",
+      "to": "20261020",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 389 edu 132",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261021",
       "to": "20261021",
@@ -36143,6 +37487,18 @@
       "mode": "api",
       "note": "raw 3299 edu 632",
       "finished_at": "2026-11-04 10:20"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261021",
+      "to": "20261021",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 422 edu 164",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36194,6 +37550,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261022",
+      "to": "20261022",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 387 edu 154",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261023",
       "to": "20261023",
@@ -36239,6 +37607,18 @@
       "mode": "api",
       "note": "raw 2766 edu 625",
       "finished_at": "2026-11-04 10:21"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261023",
+      "to": "20261023",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 397 edu 166",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36290,6 +37670,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261024",
+      "to": "20261024",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 8 edu 2",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261025",
       "to": "20261025",
@@ -36335,6 +37727,18 @@
       "mode": "api",
       "note": "raw 71 edu 10",
       "finished_at": "2026-11-04 10:22"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261025",
+      "to": "20261025",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 1",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36386,6 +37790,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261026",
+      "to": "20261026",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 373 edu 124",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261027",
       "to": "20261027",
@@ -36431,6 +37847,18 @@
       "mode": "api",
       "note": "raw 4213 edu 849",
       "finished_at": "2026-11-04 10:23"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261027",
+      "to": "20261027",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 394 edu 134",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "물품",
@@ -36482,6 +37910,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261028",
+      "to": "20261028",
+      "status": "complete",
+      "pages": 2,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1316 edu 63",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261029",
       "to": "20261029",
@@ -36527,6 +37967,18 @@
       "mode": "api",
       "note": "raw 3622 edu 691",
       "finished_at": "2026-11-04 10:25"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261029",
+      "to": "20261029",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 358 edu 78",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "물품",
@@ -36578,6 +38030,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261030",
+      "to": "20261030",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 251 edu 80",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261031",
       "to": "20261031",
@@ -36626,6 +38090,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261031",
+      "to": "20261031",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261101",
       "to": "20261101",
@@ -36671,6 +38147,18 @@
       "mode": "api",
       "note": "raw 11 edu 0",
       "finished_at": "2026-11-09 11:44"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261101",
+      "to": "20261101",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 2 edu 0",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "물품",
@@ -36770,6 +38258,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261102",
+      "to": "20261102",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 258 edu 40",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261103",
       "to": "20261103",
@@ -36815,6 +38315,18 @@
       "mode": "api",
       "note": "raw 366 edu 49",
       "finished_at": "2026-11-09 11:48"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261103",
+      "to": "20261103",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 288 edu 54",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "물품",
@@ -36887,6 +38399,18 @@
       "mode": "api",
       "note": "raw 348 edu 54",
       "finished_at": "2026-11-09 11:49"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261104",
+      "to": "20261104",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 251 edu 46",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "물품",
@@ -36986,6 +38510,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261105",
+      "to": "20261105",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 325 edu 57",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261105",
       "to": "20261111",
@@ -37055,6 +38591,18 @@
       "mode": "api",
       "note": "raw 296 edu 46",
       "finished_at": "2026-11-09 11:53"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261106",
+      "to": "20261106",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 237 edu 45",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "물품",
@@ -37130,6 +38678,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261107",
+      "to": "20261107",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 6 edu 2",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261107",
       "to": "20261113",
@@ -37199,6 +38759,18 @@
       "mode": "api",
       "note": "raw 10 edu 2",
       "finished_at": "2026-11-09 11:54"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261108",
+      "to": "20261108",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 0",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "물품",
@@ -37274,6 +38846,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261109",
+      "to": "20261109",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 290 edu 40",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261109",
       "to": "20261115",
@@ -37343,6 +38927,18 @@
       "mode": "api",
       "note": "raw 351 edu 62",
       "finished_at": "2026-11-11 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261110",
+      "to": "20261110",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 273 edu 51",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "물품",
@@ -37418,6 +39014,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261111",
+      "to": "20261111",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 329 edu 46",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261111",
       "to": "20261117",
@@ -37487,6 +39095,18 @@
       "mode": "api",
       "note": "raw 379 edu 86",
       "finished_at": "2026-11-13 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261112",
+      "to": "20261112",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 320 edu 47",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "물품",
@@ -37562,6 +39182,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261113",
+      "to": "20261113",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 257 edu 54",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261113",
       "to": "20261119",
@@ -37631,6 +39263,18 @@
       "mode": "api",
       "note": "raw 16 edu 7",
       "finished_at": "2026-11-15 02:00"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261114",
+      "to": "20261114",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "물품",
@@ -37706,6 +39350,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261115",
+      "to": "20261115",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 11 edu 0",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261115",
       "to": "20261121",
@@ -37775,6 +39431,18 @@
       "mode": "api",
       "note": "raw 459 edu 125",
       "finished_at": "2026-11-17 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261116",
+      "to": "20261116",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 298 edu 51",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "물품",
@@ -37850,6 +39518,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261117",
+      "to": "20261117",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 327 edu 67",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261117",
       "to": "20261123",
@@ -37922,6 +39602,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261118",
+      "to": "20261118",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 347 edu 83",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261119",
       "to": "20261119",
@@ -37967,6 +39659,18 @@
       "mode": "api",
       "note": "raw 361 edu 78",
       "finished_at": "2026-11-20 09:09"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261119",
+      "to": "20261119",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 328 edu 73",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "물품",
@@ -38042,6 +39746,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261120",
+      "to": "20261120",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 360 edu 126",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261120",
       "to": "20261126",
@@ -38111,6 +39827,18 @@
       "mode": "api",
       "note": "raw 27 edu 11",
       "finished_at": "2026-11-22 02:00"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261121",
+      "to": "20261121",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 1 edu 0",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "물품",
@@ -38186,6 +39914,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261122",
+      "to": "20261122",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261122",
       "to": "20261128",
@@ -38255,6 +39995,18 @@
       "mode": "api",
       "note": "raw 399 edu 90",
       "finished_at": "2026-11-24 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261123",
+      "to": "20261123",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 442 edu 152",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "물품",
@@ -38330,6 +40082,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261124",
+      "to": "20261124",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 428 edu 172",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261124",
       "to": "20261130",
@@ -38402,6 +40166,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261125",
+      "to": "20261125",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 422 edu 134",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261126",
       "to": "20261126",
@@ -38447,6 +40223,18 @@
       "mode": "api",
       "note": "raw 366 edu 45",
       "finished_at": "2026-11-27 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261126",
+      "to": "20261126",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 912 edu 73",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "물품",
@@ -38498,6 +40286,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261127",
+      "to": "20261127",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 406 edu 80",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261128",
       "to": "20261128",
@@ -38543,6 +40343,18 @@
       "mode": "api",
       "note": "raw 30 edu 5",
       "finished_at": "2026-11-29 02:00"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261128",
+      "to": "20261128",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "물품",
@@ -38594,6 +40406,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261129",
+      "to": "20261129",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 17 edu 2",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261130",
       "to": "20261130",
@@ -38639,6 +40463,18 @@
       "mode": "api",
       "note": "raw 362 edu 57",
       "finished_at": "2026-12-01 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261130",
+      "to": "20261130",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 331 edu 68",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "물품",
@@ -38711,6 +40547,18 @@
       "mode": "api",
       "note": "raw 0 edu 0",
       "finished_at": "2026-12-02 02:02"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261201",
+      "to": "20261201",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 364 edu 57",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "물품",
@@ -38906,6 +40754,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261202",
+      "to": "20261202",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 340 edu 64",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261202",
       "to": "20261208",
@@ -38978,6 +40838,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261203",
+      "to": "20261203",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 297 edu 55",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261204",
       "to": "20261204",
@@ -39023,6 +40895,18 @@
       "mode": "api",
       "note": "raw 410 edu 53",
       "finished_at": "2026-12-05 02:02"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261204",
+      "to": "20261204",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 347 edu 46",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "물품",
@@ -39098,6 +40982,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261205",
+      "to": "20261205",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 1",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261205",
       "to": "20261211",
@@ -39167,6 +41063,18 @@
       "mode": "api",
       "note": "raw 38 edu 6",
       "finished_at": "2026-12-07 02:00"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261206",
+      "to": "20261206",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 12 edu 2",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "물품",
@@ -39242,6 +41150,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261207",
+      "to": "20261207",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 409 edu 64",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261207",
       "to": "20261213",
@@ -39311,6 +41231,18 @@
       "mode": "api",
       "note": "raw 374 edu 37",
       "finished_at": "2026-12-09 02:02"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261208",
+      "to": "20261208",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 389 edu 79",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "물품",
@@ -39386,6 +41318,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261209",
+      "to": "20261209",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 351 edu 63",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261209",
       "to": "20261215",
@@ -39455,6 +41399,18 @@
       "mode": "api",
       "note": "raw 304 edu 61",
       "finished_at": "2026-12-11 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261210",
+      "to": "20261210",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 348 edu 64",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "물품",
@@ -39530,6 +41486,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261211",
+      "to": "20261211",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 344 edu 73",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid_pub",
       "from": "20261211",
       "to": "20261217",
@@ -39602,6 +41570,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261212",
+      "to": "20261212",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 14 edu 5",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261213",
       "to": "20261213",
@@ -39647,6 +41627,18 @@
       "mode": "api",
       "note": "raw 13 edu 0",
       "finished_at": "2026-12-14 02:59"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 8 edu 0",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "물품",
@@ -39698,6 +41690,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261214",
+      "to": "20261214",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 406 edu 63",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:bid",
       "from": "20261215",
       "to": "20261215",
@@ -39743,6 +41747,18 @@
       "mode": "api",
       "note": "raw 299 edu 46",
       "finished_at": "2026-12-17 16:06"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261215",
+      "to": "20261215",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 422 edu 96",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "물품",
@@ -39794,6 +41810,18 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 428 edu 103",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261217",
       "to": "20261217",
@@ -39839,6 +41867,18 @@
       "mode": "api",
       "note": "raw 108 edu 24",
       "finished_at": "2026-12-18 07:07"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 373 edu 92",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "미래엔",
@@ -61802,6 +63842,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260924",
+      "to": "20260924",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 4 edu 3",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20260925",
       "to": "20260925",
@@ -61847,6 +63899,18 @@
       "mode": "api",
       "note": "raw 63 edu 0",
       "finished_at": "2026-11-04 10:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260925",
+      "to": "20260925",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "용역",
@@ -61898,6 +63962,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260926",
+      "to": "20260926",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 11 edu 0",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20260927",
       "to": "20260927",
@@ -61943,6 +64019,18 @@
       "mode": "api",
       "note": "raw 228 edu 15",
       "finished_at": "2026-11-04 10:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260927",
+      "to": "20260927",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 6 edu 0",
+      "finished_at": "2026-12-18 07:11"
     },
     {
       "search_term": "용역",
@@ -61994,6 +64082,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260928",
+      "to": "20260928",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 355 edu 51",
+      "finished_at": "2026-12-18 07:11"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20260929",
       "to": "20260929",
@@ -62039,6 +64139,18 @@
       "mode": "api",
       "note": "raw 7539 edu 1728",
       "finished_at": "2026-11-04 10:05"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260929",
+      "to": "20260929",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 346 edu 41",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "용역",
@@ -62090,6 +64202,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20260930",
+      "to": "20260930",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 347 edu 49",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261001",
       "to": "20261001",
@@ -62135,6 +64259,18 @@
       "mode": "api",
       "note": "raw 8489 edu 1735",
       "finished_at": "2026-11-04 10:08"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261001",
+      "to": "20261001",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 334 edu 38",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "용역",
@@ -62210,6 +64346,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261002",
+      "to": "20261002",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 331 edu 41",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261003",
       "to": "20261003",
@@ -62255,6 +64403,18 @@
       "mode": "api",
       "note": "raw 302 edu 34",
       "finished_at": "2026-11-04 10:09"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261003",
+      "to": "20261003",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 3 edu 0",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "용역",
@@ -62306,6 +64466,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261004",
+      "to": "20261004",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261005",
       "to": "20261005",
@@ -62351,6 +64523,18 @@
       "mode": "api",
       "note": "raw 1208 edu 24",
       "finished_at": "2026-11-04 10:09"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261005",
+      "to": "20261005",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 11 edu 1",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "용역",
@@ -62402,6 +64586,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261006",
+      "to": "20261006",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 375 edu 53",
+      "finished_at": "2026-12-18 07:12"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261007",
       "to": "20261007",
@@ -62447,6 +64643,18 @@
       "mode": "api",
       "note": "raw 7762 edu 1836",
       "finished_at": "2026-11-04 10:11"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261007",
+      "to": "20261007",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 381 edu 39",
+      "finished_at": "2026-12-18 07:12"
     },
     {
       "search_term": "용역",
@@ -62498,6 +64706,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261008",
+      "to": "20261008",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 318 edu 38",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261009",
       "to": "20261009",
@@ -62543,6 +64763,18 @@
       "mode": "api",
       "note": "raw 417 edu 45",
       "finished_at": "2026-11-04 10:12"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261009",
+      "to": "20261009",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 0",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "용역",
@@ -62594,6 +64826,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261010",
+      "to": "20261010",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 6 edu 0",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261011",
       "to": "20261011",
@@ -62639,6 +64883,18 @@
       "mode": "api",
       "note": "raw 298 edu 17",
       "finished_at": "2026-11-04 10:13"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261011",
+      "to": "20261011",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 4 edu 0",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "용역",
@@ -62690,6 +64946,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261012",
+      "to": "20261012",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 363 edu 51",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261013",
       "to": "20261013",
@@ -62735,6 +65003,18 @@
       "mode": "api",
       "note": "raw 7160 edu 1826",
       "finished_at": "2026-11-04 10:14"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261013",
+      "to": "20261013",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 390 edu 47",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "용역",
@@ -62786,6 +65066,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261014",
+      "to": "20261014",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 329 edu 43",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261015",
       "to": "20261015",
@@ -62831,6 +65123,18 @@
       "mode": "api",
       "note": "raw 6884 edu 1605",
       "finished_at": "2026-11-04 10:16"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261015",
+      "to": "20261015",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 351 edu 43",
+      "finished_at": "2026-12-18 07:13"
     },
     {
       "search_term": "용역",
@@ -62882,6 +65186,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261016",
+      "to": "20261016",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 283 edu 38",
+      "finished_at": "2026-12-18 07:13"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261017",
       "to": "20261017",
@@ -62927,6 +65243,18 @@
       "mode": "api",
       "note": "raw 210 edu 29",
       "finished_at": "2026-11-04 10:17"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261017",
+      "to": "20261017",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 12 edu 3",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -62978,6 +65306,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261018",
+      "to": "20261018",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 9 edu 1",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261019",
       "to": "20261019",
@@ -63023,6 +65363,18 @@
       "mode": "api",
       "note": "raw 7231 edu 1821",
       "finished_at": "2026-11-04 10:18"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261019",
+      "to": "20261019",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 363 edu 52",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -63074,6 +65426,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261020",
+      "to": "20261020",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 393 edu 45",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261021",
       "to": "20261021",
@@ -63119,6 +65483,18 @@
       "mode": "api",
       "note": "raw 6796 edu 1697",
       "finished_at": "2026-11-04 10:20"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261021",
+      "to": "20261021",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 339 edu 43",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -63170,6 +65546,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261022",
+      "to": "20261022",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 358 edu 36",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261023",
       "to": "20261023",
@@ -63215,6 +65603,18 @@
       "mode": "api",
       "note": "raw 6020 edu 1293",
       "finished_at": "2026-11-04 10:21"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261023",
+      "to": "20261023",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 300 edu 47",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -63266,6 +65666,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261024",
+      "to": "20261024",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 13 edu 4",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261025",
       "to": "20261025",
@@ -63311,6 +65723,18 @@
       "mode": "api",
       "note": "raw 333 edu 22",
       "finished_at": "2026-11-04 10:22"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261025",
+      "to": "20261025",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 5 edu 0",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -63362,6 +65786,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261026",
+      "to": "20261026",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 320 edu 39",
+      "finished_at": "2026-12-18 07:14"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261027",
       "to": "20261027",
@@ -63407,6 +65843,18 @@
       "mode": "api",
       "note": "raw 7080 edu 1590",
       "finished_at": "2026-11-04 10:23"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261027",
+      "to": "20261027",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 359 edu 31",
+      "finished_at": "2026-12-18 07:14"
     },
     {
       "search_term": "용역",
@@ -63458,6 +65906,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261028",
+      "to": "20261028",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 319 edu 29",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261029",
       "to": "20261029",
@@ -63503,6 +65963,18 @@
       "mode": "api",
       "note": "raw 6738 edu 1466",
       "finished_at": "2026-11-04 10:25"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261029",
+      "to": "20261029",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 318 edu 32",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "용역",
@@ -63554,6 +66026,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261030",
+      "to": "20261030",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 345 edu 31",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261031",
       "to": "20261031",
@@ -63602,6 +66086,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261031",
+      "to": "20261031",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 0 edu 0",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261101",
       "to": "20261101",
@@ -63647,6 +66143,18 @@
       "mode": "api",
       "note": "raw 9 edu 0",
       "finished_at": "2026-11-09 11:44"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261101",
+      "to": "20261101",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 15 edu 0",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "용역",
@@ -63746,6 +66254,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261102",
+      "to": "20261102",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 313 edu 39",
+      "finished_at": "2026-12-18 07:15"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261103",
       "to": "20261103",
@@ -63791,6 +66311,18 @@
       "mode": "api",
       "note": "raw 447 edu 42",
       "finished_at": "2026-11-09 11:48"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261103",
+      "to": "20261103",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 324 edu 40",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "용역",
@@ -63863,6 +66395,18 @@
       "mode": "api",
       "note": "raw 470 edu 38",
       "finished_at": "2026-11-09 11:49"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261104",
+      "to": "20261104",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 341 edu 32",
+      "finished_at": "2026-12-18 07:15"
     },
     {
       "search_term": "용역",
@@ -63962,6 +66506,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261105",
+      "to": "20261105",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 354 edu 27",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261105",
       "to": "20261111",
@@ -64031,6 +66587,18 @@
       "mode": "api",
       "note": "raw 431 edu 45",
       "finished_at": "2026-11-09 11:53"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261106",
+      "to": "20261106",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 296 edu 35",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "용역",
@@ -64106,6 +66674,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261107",
+      "to": "20261107",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 2",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261107",
       "to": "20261113",
@@ -64175,6 +66755,18 @@
       "mode": "api",
       "note": "raw 24 edu 9",
       "finished_at": "2026-11-09 11:54"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261108",
+      "to": "20261108",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 13 edu 1",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "용역",
@@ -64250,6 +66842,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261109",
+      "to": "20261109",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 364 edu 39",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261109",
       "to": "20261115",
@@ -64319,6 +66923,18 @@
       "mode": "api",
       "note": "raw 518 edu 67",
       "finished_at": "2026-11-11 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261110",
+      "to": "20261110",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 357 edu 50",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "용역",
@@ -64394,6 +67010,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261111",
+      "to": "20261111",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 342 edu 43",
+      "finished_at": "2026-12-18 07:16"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261111",
       "to": "20261117",
@@ -64463,6 +67091,18 @@
       "mode": "api",
       "note": "raw 569 edu 64",
       "finished_at": "2026-11-13 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261112",
+      "to": "20261112",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 364 edu 32",
+      "finished_at": "2026-12-18 07:16"
     },
     {
       "search_term": "용역",
@@ -64538,6 +67178,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261113",
+      "to": "20261113",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 290 edu 23",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261113",
       "to": "20261119",
@@ -64607,6 +67259,18 @@
       "mode": "api",
       "note": "raw 33 edu 5",
       "finished_at": "2026-11-15 02:00"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261114",
+      "to": "20261114",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 7 edu 0",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "용역",
@@ -64682,6 +67346,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261115",
+      "to": "20261115",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 11 edu 1",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261115",
       "to": "20261121",
@@ -64751,6 +67427,18 @@
       "mode": "api",
       "note": "raw 630 edu 98",
       "finished_at": "2026-11-17 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261116",
+      "to": "20261116",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 305 edu 35",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "용역",
@@ -64826,6 +67514,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261117",
+      "to": "20261117",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 328 edu 34",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261117",
       "to": "20261123",
@@ -64898,6 +67598,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261118",
+      "to": "20261118",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 340 edu 45",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261119",
       "to": "20261119",
@@ -64943,6 +67655,18 @@
       "mode": "api",
       "note": "raw 558 edu 50",
       "finished_at": "2026-11-20 09:09"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261119",
+      "to": "20261119",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 328 edu 21",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "용역",
@@ -65018,6 +67742,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261120",
+      "to": "20261120",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 311 edu 29",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261120",
       "to": "20261126",
@@ -65087,6 +67823,18 @@
       "mode": "api",
       "note": "raw 47 edu 9",
       "finished_at": "2026-11-22 02:00"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261121",
+      "to": "20261121",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 8 edu 4",
+      "finished_at": "2026-12-18 07:17"
     },
     {
       "search_term": "용역",
@@ -65162,6 +67910,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261122",
+      "to": "20261122",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 28 edu 17",
+      "finished_at": "2026-12-18 07:17"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261122",
       "to": "20261128",
@@ -65231,6 +67991,18 @@
       "mode": "api",
       "note": "raw 634 edu 71",
       "finished_at": "2026-11-24 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261123",
+      "to": "20261123",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 395 edu 53",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "용역",
@@ -65306,6 +68078,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261124",
+      "to": "20261124",
+      "status": "complete",
+      "pages": 1,
+      "records": 3,
+      "mode": "api",
+      "note": "raw 410 edu 60",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261124",
       "to": "20261130",
@@ -65378,6 +68162,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261125",
+      "to": "20261125",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 318 edu 38",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261126",
       "to": "20261126",
@@ -65423,6 +68219,18 @@
       "mode": "api",
       "note": "raw 671 edu 44",
       "finished_at": "2026-11-27 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261126",
+      "to": "20261126",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 398 edu 49",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "용역",
@@ -65474,6 +68282,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261127",
+      "to": "20261127",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 312 edu 42",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261128",
       "to": "20261128",
@@ -65519,6 +68339,18 @@
       "mode": "api",
       "note": "raw 331 edu 20",
       "finished_at": "2026-11-29 02:00"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261128",
+      "to": "20261128",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 21 edu 12",
+      "finished_at": "2026-12-18 07:18"
     },
     {
       "search_term": "용역",
@@ -65570,6 +68402,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261129",
+      "to": "20261129",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 13 edu 0",
+      "finished_at": "2026-12-18 07:18"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261130",
       "to": "20261130",
@@ -65615,6 +68459,18 @@
       "mode": "api",
       "note": "raw 659 edu 80",
       "finished_at": "2026-12-01 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261130",
+      "to": "20261130",
+      "status": "complete",
+      "pages": 1,
+      "records": 5,
+      "mode": "api",
+      "note": "raw 402 edu 78",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "용역",
@@ -65687,6 +68543,18 @@
       "mode": "api",
       "note": "raw 3 edu 0",
       "finished_at": "2026-12-02 02:02"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261201",
+      "to": "20261201",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 454 edu 43",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "용역",
@@ -65882,6 +68750,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261202",
+      "to": "20261202",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 427 edu 61",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261202",
       "to": "20261208",
@@ -65954,6 +68834,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261203",
+      "to": "20261203",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "api",
+      "note": "raw 525 edu 92",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261204",
       "to": "20261204",
@@ -65999,6 +68891,18 @@
       "mode": "api",
       "note": "raw 621 edu 76",
       "finished_at": "2026-12-05 02:02"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261204",
+      "to": "20261204",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 461 edu 64",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "용역",
@@ -66074,6 +68978,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261205",
+      "to": "20261205",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 33 edu 13",
+      "finished_at": "2026-12-18 07:19"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261205",
       "to": "20261211",
@@ -66143,6 +69059,18 @@
       "mode": "api",
       "note": "raw 52 edu 7",
       "finished_at": "2026-12-07 02:00"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261206",
+      "to": "20261206",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 56 edu 24",
+      "finished_at": "2026-12-18 07:19"
     },
     {
       "search_term": "용역",
@@ -66218,6 +69146,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261207",
+      "to": "20261207",
+      "status": "complete",
+      "pages": 1,
+      "records": 6,
+      "mode": "api",
+      "note": "raw 588 edu 126",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261207",
       "to": "20261213",
@@ -66287,6 +69227,18 @@
       "mode": "api",
       "note": "raw 676 edu 95",
       "finished_at": "2026-12-09 02:02"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261208",
+      "to": "20261208",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 586 edu 98",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "용역",
@@ -66362,6 +69314,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261209",
+      "to": "20261209",
+      "status": "complete",
+      "pages": 1,
+      "records": 6,
+      "mode": "api",
+      "note": "raw 608 edu 115",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261209",
       "to": "20261215",
@@ -66431,6 +69395,18 @@
       "mode": "api",
       "note": "raw 663 edu 120",
       "finished_at": "2026-12-11 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261210",
+      "to": "20261210",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 598 edu 80",
+      "finished_at": "2026-12-18 07:20"
     },
     {
       "search_term": "용역",
@@ -66506,6 +69482,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261211",
+      "to": "20261211",
+      "status": "complete",
+      "pages": 1,
+      "records": 5,
+      "mode": "api",
+      "note": "raw 549 edu 84",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid_pub",
       "from": "20261211",
       "to": "20261217",
@@ -66578,6 +69566,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261212",
+      "to": "20261212",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 70 edu 28",
+      "finished_at": "2026-12-18 07:20"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261213",
       "to": "20261213",
@@ -66623,6 +69623,18 @@
       "mode": "api",
       "note": "raw 0 edu 0",
       "finished_at": "2026-12-14 08:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261213",
+      "to": "20261213",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 81 edu 12",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "용역",
@@ -66674,6 +69686,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261214",
+      "to": "20261214",
+      "status": "complete",
+      "pages": 1,
+      "records": 3,
+      "mode": "api",
+      "note": "raw 779 edu 134",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:bid",
       "from": "20261215",
       "to": "20261215",
@@ -66719,6 +69743,18 @@
       "mode": "api",
       "note": "raw 11220 edu 2093",
       "finished_at": "2026-12-17 16:06"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261215",
+      "to": "20261215",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "api",
+      "note": "raw 744 edu 122",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "용역",
@@ -66770,6 +69806,18 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 3,
+      "mode": "api",
+      "note": "raw 799 edu 134",
+      "finished_at": "2026-12-18 07:21"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261217",
       "to": "20261217",
@@ -66815,6 +69863,18 @@
       "mode": "api",
       "note": "raw 199 edu 39",
       "finished_at": "2026-12-18 07:07"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 5,
+      "mode": "api",
+      "note": "raw 761 edu 135",
+      "finished_at": "2026-12-18 07:21"
     },
     {
       "search_term": "원아워",
@@ -81733,5 +84793,5 @@
       "finished_at": "2026-12-18 02:17"
     }
   ],
-  "updated_at": "2026-12-18 07:07"
+  "updated_at": "2026-12-18 07:21"
 }

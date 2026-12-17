@@ -1,13 +1,13 @@
 {
- "exported_at": "2026-12-18 07:07",
+ "exported_at": "2026-12-18 07:21",
  "meta": {
-  "lastImportedAt": "2026-12-18 07:07",
-  "lastSearchPeriod": "20261211~20261217",
-  "total": 1408,
+  "lastImportedAt": "2026-12-18 07:21",
+  "lastSearchPeriod": "20260924~20261217",
+  "total": 1453,
   "bySource": {
    "contract": 554,
    "bid": 382,
-   "award": 108,
+   "award": 153,
    "plan": 364
   }
  },
@@ -426,9 +426,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-18 07:07",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-18 07:07",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01911349-000",
@@ -993,9 +993,9 @@
      "total": "67.522"
     }
    ],
-   "last_imported_at": "2026-12-18 07:07",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-18 07:07",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01910821-000",
@@ -1115,9 +1115,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-18 07:07",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-18 07:07",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01910646-000",
@@ -1275,9 +1275,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-18 07:07",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-18 07:07",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01908702-002",
@@ -1852,6 +1852,82 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01818315-002-0",
+   "source": "award",
+   "name": "2027학년도 울산양정초 늘봄학교(초등방과후 도담도담) 프로그램 운영 위탁기관 선정",
+   "institution": "울산광역시강북교육청 울산양정초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 헤럴드융합교육연구소",
+   "counterpart_bizno": "6108624948",
+   "amount": "158,978,400",
+   "date": "2026-12-16",
+   "registered_at": "2026-12-16 14:51:00",
+   "method": "",
+   "bid_rate": "95.803",
+   "participants": "4",
+   "notice_no": "R26BK01818315",
+   "notice_ord": "002",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "울산",
+   "school_name": "울산양정초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 헤럴드융합교육연구소",
+     "bizno": "6108624948",
+     "amount": "158,978,400",
+     "rate": "95.803",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 처용스쿨",
+     "bizno": "6208155763",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "경상방과후지원센터",
+     "bizno": "6202283277",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 미래지식산업연구소",
+     "bizno": "6528600542",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
+   "import_count": 1
+  },
+  {
    "id": "plan:R26DD20974506",
    "source": "plan",
    "name": "2027학년도 인천도림초등학교 늘봄학교(방과후·맞춤형) 프로그램 운영 용역 2단계(규격·가격동시) 입찰공고",
@@ -2200,9 +2276,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-17 04:20",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-17 04:20",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01908386-000",
@@ -3432,9 +3508,81 @@
    "school_level": "초",
    "school_category": "초등학교",
    "is_negotiated": false,
-   "last_imported_at": "2026-12-16 03:53",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-16 03:53",
-   "import_count": 1
+   "import_count": 2,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 키움스쿨",
+     "bizno": "1108702908",
+     "amount": "228,178,000",
+     "rate": "98.184",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 휴먼에듀",
+     "bizno": "1968600213",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 에듀파트너",
+     "bizno": "3308101025",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 밝은생각",
+     "bizno": "8058802769",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 글로벌리더스",
+     "bizno": "5628700760",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "인천방과후사회적협동조합",
+     "bizno": "2338200682",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 스마트에듀랩",
+     "bizno": "1408193669",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ]
   },
   {
    "id": "bid:R26BK01904600-000",
@@ -3720,9 +3868,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-16 03:53",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-16 03:53",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01905006-000",
@@ -3919,9 +4067,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-16 03:53",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-16 03:53",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20972687",
@@ -4486,6 +4634,122 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01821013-000-0",
+   "source": "award",
+   "name": "2027학년도 대구대실초등학교 늘봄학교 프로그램 위탁운영 용역[ 2단계(규격 ·가격 동시) ] 입찰 공고",
+   "institution": "대구광역시교육청 대구광역시달성교육지원청 대구대실초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 대경새론교육",
+   "counterpart_bizno": "5038616631",
+   "amount": "286,000,000",
+   "date": "2026-12-14",
+   "registered_at": "2026-12-15 10:10:22",
+   "method": "",
+   "bid_rate": "89.245",
+   "participants": "8",
+   "notice_no": "R26BK01821013",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "대구",
+   "school_name": "대구대실초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 대경새론교육",
+     "bizno": "5038616631",
+     "amount": "286,000,000",
+     "rate": "89.245",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "(주)에듀파인",
+     "bizno": "5028173390",
+     "amount": "286,240,000",
+     "rate": "89.32",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "재단법인 대구행복한학교재단",
+     "bizno": "5048214491",
+     "amount": "312,937,000",
+     "rate": "97.65",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 글로벌교육",
+     "bizno": "5048191467",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 베스트교육",
+     "bizno": "2428703029",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 에듀파트너",
+     "bizno": "8128100663",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "플러스에듀",
+     "bizno": "8193301721",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 두들잉",
+     "bizno": "7188701829",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
+   "import_count": 1
+  },
+  {
    "id": "bid:R26BK01903739-000",
    "source": "bid",
    "name": "2027년 전북AI 평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수 위탁용역",
@@ -4867,9 +5131,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-15 02:09",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-15 02:09",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01900610-000",
@@ -5068,9 +5332,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-15 02:09",
+   "last_imported_at": "2026-12-18 07:21",
    "first_imported_at": "2026-12-15 02:09",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01897934-000",
@@ -5492,9 +5756,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-12 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20969488",
@@ -6691,9 +6955,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-12 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20969127",
@@ -6941,9 +7205,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-12 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01809003-000-0",
@@ -7007,9 +7271,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-12 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01896991-000",
@@ -7097,9 +7361,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-12 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-12 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20968980",
@@ -8164,6 +8428,138 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01788286-000-0",
+   "source": "award",
+   "name": "2027학년도 대구복현초등학교 늘봄학교 프로그램 운영 용역 2단계[규격·가격 동시] 입찰 공고",
+   "institution": "대구광역시서부교육청 대구복현초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 대교에듀캠프",
+   "counterpart_bizno": "1198198281",
+   "amount": "341,768,000",
+   "date": "2026-12-09",
+   "registered_at": "2026-12-11 11:13:11",
+   "method": "",
+   "bid_rate": "92.622",
+   "participants": "2",
+   "notice_no": "R26BK01788286",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "대구",
+   "school_name": "대구복현초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 대교에듀캠프",
+     "bizno": "1198198281",
+     "amount": "341,768,000",
+     "rate": "92.622",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)에듀파인",
+     "bizno": "5028173390",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:20",
+   "first_imported_at": "2026-12-18 07:20",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01818629-000-0",
+   "source": "award",
+   "name": "2027학년도 양지초등학교 늘봄학교 프로그램 운영 용역[2단계(규격·가격 동시)입찰 공고]",
+   "institution": "울산광역시강북교육청 양지초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 처용스쿨",
+   "counterpart_bizno": "6208155763",
+   "amount": "218,021,760",
+   "date": "2026-12-09",
+   "registered_at": "2026-12-09 17:21:34",
+   "method": "",
+   "bid_rate": "91.014",
+   "participants": "4",
+   "notice_no": "R26BK01818629",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "울산",
+   "school_name": "양지초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 처용스쿨",
+     "bizno": "6208155763",
+     "amount": "218,021,760",
+     "rate": "91.014",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 미래지식산업연구소",
+     "bizno": "6528600542",
+     "amount": "225,926,000",
+     "rate": "94.314",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "(주)대교에듀캠프울산",
+     "bizno": "2698700629",
+     "amount": "225,926,000",
+     "rate": "94.314",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "경상방과후지원센터",
+     "bizno": "6202283277",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:20",
+   "first_imported_at": "2026-12-18 07:20",
+   "import_count": 1
+  },
+  {
    "id": "award:R26BK01885159-000-0",
    "source": "award",
    "name": "2027년 한국어교수학습샘터 운영 및 유지관리(수의시담)",
@@ -8207,9 +8603,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-16 04:22",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-11 02:04",
-   "import_count": 6
+   "import_count": 7
   },
   {
    "id": "plan:R26DD20965928",
@@ -8399,9 +8795,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-11 02:02",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-11 02:02",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20965747",
@@ -8625,9 +9021,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-11 02:02",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-11 02:02",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01780402-000-0",
@@ -8701,9 +9097,9 @@
      "total": "73.2918"
     }
    ],
-   "last_imported_at": "2026-12-11 02:02",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-11 02:02",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20965310",
@@ -9063,6 +9459,678 @@
    "is_negotiated": false,
    "last_imported_at": "2026-12-11 02:02",
    "first_imported_at": "2026-12-11 02:02",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01872046-000-0",
+   "source": "award",
+   "name": "고운고등학교(세종시) 피지컬AI거점학교 교실 구축 소액수의 전자견적제출 안내공고",
+   "institution": "세종특별자치시교육청 고운고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사이지인테리어",
+   "counterpart_bizno": "3078124260",
+   "amount": "101,297,510",
+   "date": "2026-12-08",
+   "registered_at": "2026-12-16 15:46:38",
+   "method": "",
+   "bid_rate": "90.318",
+   "participants": "58",
+   "notice_no": "R26BK01872046",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "공사",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "세종",
+   "school_name": "고운고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사이지인테리어",
+     "bizno": "3078124260",
+     "amount": "101,297,510",
+     "rate": "90.318",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "노블레스디자인",
+     "bizno": "4103091821",
+     "amount": "101,316,830",
+     "rate": "90.335",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 이산",
+     "bizno": "3078148618",
+     "amount": "101,339,660",
+     "rate": "90.355",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 담다",
+     "bizno": "4448102978",
+     "amount": "101,353,540",
+     "rate": "90.367",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "5",
+     "name": "주식회사지원건설",
+     "bizno": "2828801690",
+     "amount": "101,483,300",
+     "rate": "90.483",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "6",
+     "name": "주식회사 아키네이처",
+     "bizno": "7638102317",
+     "amount": "101,552,390",
+     "rate": "90.545",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "7",
+     "name": "케이에스씨건설 주식회사",
+     "bizno": "3078148675",
+     "amount": "101,702,850",
+     "rate": "90.679",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "8",
+     "name": "에스씨건설 주식회사",
+     "bizno": "3428800649",
+     "amount": "101,707,900",
+     "rate": "90.683",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "9",
+     "name": "주식회사 신화",
+     "bizno": "4348703405",
+     "amount": "101,717,090",
+     "rate": "90.692",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "10",
+     "name": "주식회사 상진산업건설",
+     "bizno": "4178139298",
+     "amount": "101,721,800",
+     "rate": "90.696",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "11",
+     "name": "주식회사 아미",
+     "bizno": "8618602616",
+     "amount": "101,814,188",
+     "rate": "90.778",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "12",
+     "name": "대교산업개발(주)",
+     "bizno": "3148171290",
+     "amount": "101,868,290",
+     "rate": "90.826",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "13",
+     "name": "주식회사 지오 인테리어",
+     "bizno": "5308600107",
+     "amount": "101,941,418",
+     "rate": "90.892",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "14",
+     "name": "주식회사 지아이건설산업",
+     "bizno": "4188145487",
+     "amount": "101,972,000",
+     "rate": "90.919",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "15",
+     "name": "주식회사 한창",
+     "bizno": "3078131193",
+     "amount": "102,214,890",
+     "rate": "91.135",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "16",
+     "name": "세운종합건설 주식회사",
+     "bizno": "3098104765",
+     "amount": "102,231,990",
+     "rate": "91.151",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "17",
+     "name": "주식회사 데스파스",
+     "bizno": "2298703778",
+     "amount": "102,249,388",
+     "rate": "91.166",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "18",
+     "name": "주식회사 서현",
+     "bizno": "7028701300",
+     "amount": "102,293,040",
+     "rate": "91.205",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "19",
+     "name": "주식회사해솔건설",
+     "bizno": "5848803070",
+     "amount": "102,339,700",
+     "rate": "91.247",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "20",
+     "name": "합자회사 세종건축",
+     "bizno": "6178117666",
+     "amount": "102,530,600",
+     "rate": "91.417",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 재후",
+     "bizno": "3228701477",
+     "amount": "99,666,340",
+     "rate": "88.863",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 하우스토리",
+     "bizno": "3078146885",
+     "amount": "99,793,120",
+     "rate": "88.976",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "해강건설주식회사",
+     "bizno": "8408700428",
+     "amount": "99,995,575",
+     "rate": "89.157",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "나우엔지니어링 주식회사",
+     "bizno": "6098168432",
+     "amount": "100,015,549",
+     "rate": "89.174",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 준건설",
+     "bizno": "3128680309",
+     "amount": "100,026,411",
+     "rate": "89.184",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "시소우건축디자인연구소",
+     "bizno": "3052209835",
+     "amount": "100,056,780",
+     "rate": "89.211",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "피에이엘건축디자인",
+     "bizno": "5851901327",
+     "amount": "100,093,500",
+     "rate": "89.244",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 청아건설",
+     "bizno": "5028622426",
+     "amount": "100,257,942",
+     "rate": "89.391",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 씨에스건설",
+     "bizno": "3498602377",
+     "amount": "100,421,000",
+     "rate": "89.536",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사아림",
+     "bizno": "2738601300",
+     "amount": "100,527,200",
+     "rate": "89.631",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 세종이엔텍",
+     "bizno": "2138159275",
+     "amount": "100,545,800",
+     "rate": "89.647",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "다짐디자인 주식회사",
+     "bizno": "2268154086",
+     "amount": "100,547,205",
+     "rate": "89.649",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 대광이엔지",
+     "bizno": "1658600072",
+     "amount": "100,563,200",
+     "rate": "89.663",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)영우",
+     "bizno": "3088116991",
+     "amount": "100,631,160",
+     "rate": "89.723",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 산마들",
+     "bizno": "4548100434",
+     "amount": "100,649,000",
+     "rate": "89.739",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "리드원건설(주)",
+     "bizno": "1918603501",
+     "amount": "100,714,760",
+     "rate": "89.798",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)경도엔지니어링",
+     "bizno": "3058190269",
+     "amount": "100,738,000",
+     "rate": "89.819",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 새인",
+     "bizno": "8848100464",
+     "amount": "100,742,000",
+     "rate": "89.822",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 에이스건축",
+     "bizno": "8118702748",
+     "amount": "100,754,300",
+     "rate": "89.833",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 정원커머스",
+     "bizno": "3038141947",
+     "amount": "100,762,000",
+     "rate": "89.84",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사공간아트리움",
+     "bizno": "6868601243",
+     "amount": "100,845,320",
+     "rate": "89.914",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 소망건축인테리어",
+     "bizno": "7258802968",
+     "amount": "100,850,650",
+     "rate": "89.919",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 건솔",
+     "bizno": "3088139015",
+     "amount": "100,855,175",
+     "rate": "89.923",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 한화하우징",
+     "bizno": "5458703229",
+     "amount": "100,861,378",
+     "rate": "89.929",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 연디자인",
+     "bizno": "2868102256",
+     "amount": "100,932,016",
+     "rate": "89.992",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 맵스비홀드",
+     "bizno": "1558702347",
+     "amount": "101,058,342",
+     "rate": "90.104",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 다임하우징",
+     "bizno": "6448100702",
+     "amount": "101,062,770",
+     "rate": "90.108",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 리크디",
+     "bizno": "7908602328",
+     "amount": "101,094,150",
+     "rate": "90.136",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "디자인다름(주)",
+     "bizno": "4688102824",
+     "amount": "101,109,330",
+     "rate": "90.15",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "큰빛건설 주식회사",
+     "bizno": "5998800814",
+     "amount": "101,141,200",
+     "rate": "90.178",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 와이",
+     "bizno": "3268702084",
+     "amount": "101,166,000",
+     "rate": "90.2",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 사월",
+     "bizno": "7068101014",
+     "amount": "101,197,450",
+     "rate": "90.228",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 디오",
+     "bizno": "7748801689",
+     "amount": "101,207,700",
+     "rate": "90.237",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)라온디자인",
+     "bizno": "4868600907",
+     "amount": "101,220,000",
+     "rate": "90.248",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 아키랩",
+     "bizno": "2638802403",
+     "amount": "101,265,936",
+     "rate": "90.289",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)에이에이디자인웍스",
+     "bizno": "5278103821",
+     "amount": "101,268,219",
+     "rate": "90.291",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "아뜰리에지음 주식회사",
+     "bizno": "4198802215",
+     "amount": "101,274,830",
+     "rate": "90.297",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 바이오필릭디자인",
+     "bizno": "5278103627",
+     "amount": "116,173,495",
+     "rate": "103.581",
+     "note": "예가초과",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01847269-000-0",
+   "source": "award",
+   "name": "2027년 다꽃늘봄 군산(온동네마음‧돌봄교육센터) 프로그램 운영 위탁 용역",
+   "institution": "전북특별자치도교육청 전북특별자치도군산교육지원청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "늘푸름교육협동조합",
+   "counterpart_bizno": "1898703164",
+   "amount": "55,073,000",
+   "date": "2026-12-08",
+   "registered_at": "2026-12-16 11:53:04",
+   "method": "",
+   "bid_rate": "99.092",
+   "participants": "2",
+   "notice_no": "R26BK01847269",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "전북특별자치도교육청 전북특별자치도군산교육지원청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "늘푸름교육협동조합",
+     "bizno": "1898703164",
+     "amount": "55,073,000",
+     "rate": "99.092",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "프로보에듀",
+     "bizno": "8711300038",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
    "import_count": 1
   },
   {
@@ -9563,6 +10631,72 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01803397-000-0",
+   "source": "award",
+   "name": "2027학년도 용아초 늘봄 맞춤형 및 방과후 프로그램 위탁 용역",
+   "institution": "충청북도교육청 충청북도청주교육지원청 용아초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "디아이에듀",
+   "counterpart_bizno": "3179047919",
+   "amount": "374,496,000",
+   "date": "2026-12-07",
+   "registered_at": "2026-12-08 11:43:14",
+   "method": "",
+   "bid_rate": "97.41",
+   "participants": "3",
+   "notice_no": "R26BK01803397",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "충북",
+   "school_name": "용아초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "디아이에듀",
+     "bizno": "3179047919",
+     "amount": "374,496,000",
+     "rate": "97.41",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 아름교육",
+     "bizno": "3018616919",
+     "amount": "375,664,000",
+     "rate": "97.713",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 채움플러스",
+     "bizno": "3018628088",
+     "amount": "377,000,000",
+     "rate": "98.061",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:20",
+   "first_imported_at": "2026-12-18 07:20",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02497685",
    "contract_no": "R26TA02497685",
    "change_order": "00",
@@ -9785,9 +10919,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-08 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-08 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01884003-000",
@@ -10007,9 +11141,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-08 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-08 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01821341-000-0",
@@ -10063,9 +11197,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-08 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-08 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20961443",
@@ -10259,9 +11393,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-08 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-08 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01816783-000-0",
@@ -10315,9 +11449,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-08 02:01",
+   "last_imported_at": "2026-12-18 07:20",
    "first_imported_at": "2026-12-08 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "contract:R26TA01742747",
@@ -10418,6 +11552,102 @@
    "is_negotiated": false,
    "last_imported_at": "2026-12-08 02:01",
    "first_imported_at": "2026-12-08 02:01",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01809097-000-0",
+   "source": "award",
+   "name": "2027. 전주 올봄학교 늘봄 프로그램 위탁 운영",
+   "institution": "전북특별자치도교육청 전북특별자치도전주교육지원청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 대교에듀캠프",
+   "counterpart_bizno": "1198198281",
+   "amount": "668,212,000",
+   "date": "2026-12-04",
+   "registered_at": "2026-12-14 09:49:18",
+   "method": "",
+   "bid_rate": "85.017",
+   "participants": "6",
+   "notice_no": "R26BK01809097",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "전북특별자치도교육청 전북특별자치도전주교육지원청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 대교에듀캠프",
+     "bizno": "1198198281",
+     "amount": "668,212,000",
+     "rate": "85.017",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 애니설리반학교",
+     "bizno": "4028198714",
+     "amount": "672,654,540",
+     "rate": "85.583",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "하이코두 주식회사",
+     "bizno": "2798600745",
+     "amount": "693,427,680",
+     "rate": "88.226",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "전북교육경제사회적협동조합",
+     "bizno": "3738200184",
+     "amount": "715,245,100",
+     "rate": "91.001",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "JBE전북교육",
+     "bizno": "4022217484",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "드림에듀 유한회사",
+     "bizno": "3228801057",
+     "amount": "",
+     "rate": "",
+     "note": "금액표기착오",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
    "import_count": 1
   },
   {
@@ -10804,9 +12034,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-05 02:02",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-05 02:02",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01815126-000-0",
@@ -10860,9 +12090,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-05 02:02",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-05 02:02",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01879662-000",
@@ -11188,9 +12418,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-04 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-04 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "award:R26BK01805598-000-0",
@@ -11244,9 +12474,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-04 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-04 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20956515",
@@ -11780,9 +13010,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-03 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-03 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01870483-000",
@@ -11987,6 +13217,72 @@
    "last_imported_at": "2026-12-18 02:01",
    "first_imported_at": "2026-12-15 02:09",
    "import_count": 2
+  },
+  {
+   "id": "award:R26BK01759226-000-1",
+   "source": "award",
+   "name": "2026년 전북특별자치도교육청 AI 기반  교육플랫폼 특화서비스 구축 용역",
+   "institution": "전북특별자치도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 클라비",
+   "counterpart_bizno": "5868802378",
+   "amount": "686,000,000",
+   "date": "2026-12-01",
+   "registered_at": "2026-12-09 08:20:05",
+   "method": "",
+   "bid_rate": "",
+   "participants": "3",
+   "notice_no": "R26BK01759226",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "전북특별자치도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 클라비",
+     "bizno": "5868802378",
+     "amount": "686,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "90",
+     "total": "98.1633"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 에이엑스",
+     "bizno": "7428101534",
+     "amount": "661,500,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87",
+     "total": "95.4656"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 프리윌린",
+     "bizno": "8348600713",
+     "amount": "560,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.475",
+     "total": "93.475"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:20",
+   "first_imported_at": "2026-12-18 07:20",
+   "import_count": 1
   },
   {
    "id": "bid:R26BK01870618-000",
@@ -12565,6 +13861,63 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01819847-000-0",
+   "source": "award",
+   "name": "기초학력 전문교원의 성과 분석 및 운영 매뉴얼 개발",
+   "institution": "교육부",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "한국교원대학교산학협력단",
+   "counterpart_bizno": "3018214140",
+   "amount": "30,000,000",
+   "date": "2026-11-30",
+   "registered_at": "2026-12-17 16:20:30",
+   "method": "",
+   "bid_rate": "",
+   "participants": "2",
+   "notice_no": "R26BK01819847",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "기초학력"
+   ],
+   "excluded": false,
+   "region": "",
+   "school_name": "교육부",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "한국교원대학교산학협력단",
+     "bizno": "3018214140",
+     "amount": "30,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "76",
+     "total": "95.7627"
+    },
+    {
+     "rank": "2",
+     "name": "전북대학교산학협력단",
+     "bizno": "4028215272",
+     "amount": "29,644,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "69",
+     "total": "89"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:21",
+   "first_imported_at": "2026-12-18 07:21",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA01724486",
    "contract_no": "R26TA01724486",
    "change_order": "01",
@@ -12598,6 +13951,83 @@
    "last_imported_at": "2026-12-11 02:02",
    "first_imported_at": "2026-09-27 15:51",
    "import_count": 2
+  },
+  {
+   "id": "award:R26BK01807110-000-0",
+   "source": "award",
+   "name": "2027년 온라인 국어문화학교 학습관리시스템 운영 및 유지관리",
+   "institution": "문화체육관광부 국립국어원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 애니에듀",
+   "counterpart_bizno": "1198646167",
+   "amount": "58,800,000",
+   "date": "2026-11-30",
+   "registered_at": "2026-12-01 17:20:53",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01807110",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "국어"
+   ],
+   "excluded": false,
+   "region": "",
+   "school_name": "문화체육관광부 국립국어원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 애니에듀",
+     "bizno": "1198646167",
+     "amount": "58,800,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "84",
+     "total": "92.9796"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 에스엔비플러스",
+     "bizno": "4468600215",
+     "amount": "59,400,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "82.2",
+     "total": "91.0889"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 에듀엠지티",
+     "bizno": "2148862296",
+     "amount": "52,800,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "77.4",
+     "total": "87.4"
+    },
+    {
+     "rank": "",
+     "name": "(주)부용",
+     "bizno": "6078176125",
+     "amount": "60,000,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "56.6",
+     "total": "65.4"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02475809",
@@ -12667,6 +14097,52 @@
    "last_imported_at": "2026-12-01 02:01",
    "first_imported_at": "2026-12-01 02:01",
    "import_count": 2
+  },
+  {
+   "id": "award:R26BK01852237-001-1",
+   "source": "award",
+   "name": "순천청암고 에듀테크시스템 구축 물품 공기질측정기 구입",
+   "institution": "전남광주통합특별시교육청 순천청암고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "이노디지털 주식회사",
+   "counterpart_bizno": "3418701084",
+   "amount": "990,000",
+   "date": "2026-11-30",
+   "registered_at": "2026-11-30 17:22:05",
+   "method": "",
+   "bid_rate": "",
+   "participants": "1",
+   "notice_no": "R26BK01852237",
+   "notice_ord": "001",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "물품",
+   "keywords": [
+    "에듀테크"
+   ],
+   "excluded": false,
+   "region": "전남",
+   "school_name": "순천청암고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "이노디지털 주식회사",
+     "bizno": "3418701084",
+     "amount": "990,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
+   "import_count": 1
   },
   {
    "id": "bid:R26BK01865134-000",
@@ -12854,9 +14330,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-01 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-01 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01865071-000",
@@ -13024,9 +14500,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-01 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-01 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20950433",
@@ -13147,9 +14623,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-01 02:01",
+   "last_imported_at": "2026-12-18 07:19",
    "first_imported_at": "2026-12-01 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "contract:R26TA02478711",
@@ -13220,6 +14696,128 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-30 02:00",
    "first_imported_at": "2026-11-30 02:00",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01848889-000-0",
+   "source": "award",
+   "name": "2026. 경남 에듀테크 시연·설명회 위탁 용역",
+   "institution": "경상남도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 플랜디",
+   "counterpart_bizno": "6098146480",
+   "amount": "48,510,000",
+   "date": "2026-11-27",
+   "registered_at": "2026-11-30 11:15:23",
+   "method": "",
+   "bid_rate": "89.263",
+   "participants": "4",
+   "notice_no": "R26BK01848889",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "에듀테크"
+   ],
+   "excluded": false,
+   "region": "경남",
+   "school_name": "경상남도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 리컴퍼니",
+     "bizno": "3398600241",
+     "amount": "48,053,050",
+     "rate": "88.422",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 플랜디",
+     "bizno": "6098146480",
+     "amount": "48,510,000",
+     "rate": "89.263",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 이디아",
+     "bizno": "6088604838",
+     "amount": "52,800,000",
+     "rate": "97.157",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 엠에스글로벌",
+     "bizno": "6088605424",
+     "amount": "54,021,660",
+     "rate": "99.405",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01859995-000-0",
+   "source": "award",
+   "name": "「특수교육 AI 디지털 교육자료 현장 활용 역량강화 연수 및 성과공유회」 위탁 용역",
+   "institution": "대전광역시교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 프로퍼커뮤니케이션",
+   "counterpart_bizno": "8828601439",
+   "amount": "100,000,000",
+   "date": "2026-11-27",
+   "registered_at": "2026-11-30 10:55:15",
+   "method": "",
+   "bid_rate": "97.257",
+   "participants": "1",
+   "notice_no": "R26BK01859995",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "대전",
+   "school_name": "대전광역시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 프로퍼커뮤니케이션",
+     "bizno": "8828601439",
+     "amount": "100,000,000",
+     "rate": "97.257",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
    "import_count": 1
   },
   {
@@ -14203,6 +15801,62 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01796271-000-0",
+   "source": "award",
+   "name": "Google Cloud 기반 AI·클라우드 인프라 구축 및 교육 통합 사업 운영 용역 입찰 공고 [협상에 의한 계약]",
+   "institution": "전남광주통합특별시교육청 동일미래과학고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 아이코어이앤씨",
+   "counterpart_bizno": "1428128238",
+   "amount": "148,500,000",
+   "date": "2026-11-25",
+   "registered_at": "2026-12-03 13:09:24",
+   "method": "",
+   "bid_rate": "",
+   "participants": "2",
+   "notice_no": "R26BK01796271",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전남",
+   "school_name": "동일미래과학고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 아이코어이앤씨",
+     "bizno": "1428128238",
+     "amount": "148,500,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "74.7",
+     "total": "94.7"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 원네스",
+     "bizno": "1038703646",
+     "amount": "150,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "63.4",
+     "total": "83.2"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02471272",
    "contract_no": "R26TA02471272",
    "change_order": "00",
@@ -14593,9 +16247,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-26 02:03",
+   "last_imported_at": "2026-12-18 07:18",
    "first_imported_at": "2026-11-26 02:01",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "plan:R26DD20944564",
@@ -15797,9 +17451,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-26 02:03",
+   "last_imported_at": "2026-12-18 07:18",
    "first_imported_at": "2026-11-26 02:01",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "bid:R26BK01854512-000",
@@ -15901,6 +17555,218 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-26 02:03",
    "first_imported_at": "2026-11-26 02:03",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01800774-000-0",
+   "source": "award",
+   "name": "2026 AI·디지털 기반 교육혁신 유공 교원 글로벌 역량 강화 연수 위탁 용역",
+   "institution": "경기도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)브이아이피관광여행사",
+   "counterpart_bizno": "1068136595",
+   "amount": "997,910,000",
+   "date": "2026-11-24",
+   "registered_at": "2026-12-02 15:39:02",
+   "method": "",
+   "bid_rate": "",
+   "participants": "5",
+   "notice_no": "R26BK01800774",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "경기",
+   "school_name": "경기도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)브이아이피관광여행사",
+     "bizno": "1068136595",
+     "amount": "997,910,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "82",
+     "total": "91.9192"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 나는베짱이",
+     "bizno": "4798600011",
+     "amount": "1,003,020,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "78",
+     "total": "87.8686"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 한진투어",
+     "bizno": "4028181848",
+     "amount": "1,003,020,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "77.8",
+     "total": "87.6686"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 더다산",
+     "bizno": "1018606714",
+     "amount": "1,003,896,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "76.6",
+     "total": "86.46"
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 아리코퍼레이션",
+     "bizno": "4848603043",
+     "amount": "989,844,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "70.6",
+     "total": "80.6"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01839040-000-0",
+   "source": "award",
+   "name": "제2기 늘봄지원실장 대상 현장답사형 함께배움자리 운영 용역",
+   "institution": "충청남도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "남산관광여행사(자)",
+   "counterpart_bizno": "3128127177",
+   "amount": "48,880,000",
+   "date": "2026-11-24",
+   "registered_at": "2026-11-26 08:45:15",
+   "method": "",
+   "bid_rate": "89.201",
+   "participants": "9",
+   "notice_no": "R26BK01839040",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "충남",
+   "school_name": "충청남도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "남산관광여행사(자)",
+     "bizno": "3128127177",
+     "amount": "48,880,000",
+     "rate": "89.201",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "(주)글로벌에듀",
+     "bizno": "7968700738",
+     "amount": "48,960,000",
+     "rate": "89.347",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 하나에듀글로벌",
+     "bizno": "1568600781",
+     "amount": "48,997,100",
+     "rate": "89.415",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "클레버런에듀케이션 주식회사",
+     "bizno": "7298103733",
+     "amount": "49,028,950",
+     "rate": "89.473",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 상상",
+     "bizno": "2168120046",
+     "amount": "49,265,600",
+     "rate": "89.905",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "6",
+     "name": "브이아이피라운지",
+     "bizno": "6590702250",
+     "amount": "49,326,700",
+     "rate": "90.017",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "7",
+     "name": "주식회사 창의지식개발원",
+     "bizno": "1068705129",
+     "amount": "49,516,115",
+     "rate": "90.362",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "8",
+     "name": "주식회사 엔에스인터내셔날",
+     "bizno": "1068693908",
+     "amount": "52,000,000",
+     "rate": "94.895",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)대성해외관광",
+     "bizno": "3078134977",
+     "amount": "",
+     "rate": "",
+     "note": "전자입찰취소신청",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
    "import_count": 1
   },
   {
@@ -16344,6 +18210,139 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-26 02:01",
    "first_imported_at": "2026-11-26 02:01",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01809757-000-0",
+   "source": "award",
+   "name": "2026 AI·디지털 기반 교육혁신 연수 통합 운영 용역",
+   "institution": "서울특별시교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 아이코어이앤씨",
+   "counterpart_bizno": "1428128238",
+   "amount": "192,600,000",
+   "date": "2026-11-23",
+   "registered_at": "2026-12-07 16:26:04",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01809757",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "서울",
+   "school_name": "서울특별시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 아이코어이앤씨",
+     "bizno": "1428128238",
+     "amount": "192,600,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "81.5",
+     "total": "90.7942"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 팀모노리스",
+     "bizno": "6438602226",
+     "amount": "180,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "79.6",
+     "total": "89.5448"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 메타키움",
+     "bizno": "7818701147",
+     "amount": "183,974,150",
+     "rate": "",
+     "note": "정상",
+     "tech": "77.8333",
+     "total": "87.5632"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 에이엑스",
+     "bizno": "7428101534",
+     "amount": "179,005,865",
+     "rate": "",
+     "note": "정상",
+     "tech": "73.05",
+     "total": "83.05"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:20",
+   "first_imported_at": "2026-12-18 07:20",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01795417-000-0",
+   "source": "award",
+   "name": "2026 AI·디지털 기반 교수학습 역량강화 글로벌 직무연수(본연수) 위탁 용역",
+   "institution": "서울특별시교육청 서울특별시교육연수원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 더다산",
+   "counterpart_bizno": "1018606714",
+   "amount": "790,500,000",
+   "date": "2026-11-23",
+   "registered_at": "2026-12-03 10:17:28",
+   "method": "",
+   "bid_rate": "99.8",
+   "participants": "2",
+   "notice_no": "R26BK01795417",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "수학",
+    "AI"
+   ],
+   "excluded": false,
+   "region": "서울",
+   "school_name": "서울특별시교육청 서울특별시교육연수원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 더다산",
+     "bizno": "1018606714",
+     "amount": "790,500,000",
+     "rate": "99.8",
+     "note": "정상",
+     "tech": "78.8667",
+     "total": "88.8344"
+    },
+    {
+     "rank": "2",
+     "name": "(주)챌린져투어",
+     "bizno": "3178109908",
+     "amount": "787,950,000",
+     "rate": "99.478",
+     "note": "정상",
+     "tech": "72.6667",
+     "total": "82.6667"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
    "import_count": 1
   },
   {
@@ -16983,6 +18982,92 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01793018-000-1",
+   "source": "award",
+   "name": "「특수교육 AI·디지털 교육자료 플랫폼(중학) 구축」개발 감리용역",
+   "institution": "대전광역시교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 악티보",
+   "counterpart_bizno": "5868102156",
+   "amount": "115,420,800",
+   "date": "2026-11-19",
+   "registered_at": "2026-11-25 16:47:30",
+   "method": "",
+   "bid_rate": "",
+   "participants": "5",
+   "notice_no": "R26BK01793018",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "대전",
+   "school_name": "대전광역시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 악티보",
+     "bizno": "5868102156",
+     "amount": "115,420,800",
+     "rate": "",
+     "note": "정상",
+     "tech": "87",
+     "total": "97"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 케이씨에이",
+     "bizno": "1148188624",
+     "amount": "115,420,800",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.8333",
+     "total": "96.8333"
+    },
+    {
+     "rank": "3",
+     "name": "정보기술감리원 주식회사",
+     "bizno": "6318800326",
+     "amount": "115,500,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.6333",
+     "total": "96.6264"
+    },
+    {
+     "rank": "4",
+     "name": "(주)에이스솔루션",
+     "bizno": "2118712280",
+     "amount": "115,420,800",
+     "rate": "",
+     "note": "정상",
+     "tech": "84.2667",
+     "total": "94.2667"
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 에스유지",
+     "bizno": "6068190522",
+     "amount": "115,420,800",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.95",
+     "total": "93.95"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
+   "import_count": 1
+  },
+  {
    "id": "bid:R26BK01840801-000",
    "source": "bid",
    "name": "서울개일초등학교 AI 융합형 교육실 구축 수의계약 견적서 제출 안내 공고",
@@ -17450,6 +19535,62 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01802851-000-0",
+   "source": "award",
+   "name": "2026 하반기 강원아이로(AI-ro) 및 AIEP 활용 교원·업무담당자 역량강화 연수 위탁 용역",
+   "institution": "강원특별자치도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 케이에스씨",
+   "counterpart_bizno": "2248154436",
+   "amount": "152,475,000",
+   "date": "2026-11-18",
+   "registered_at": "2026-11-26 13:51:40",
+   "method": "",
+   "bid_rate": "",
+   "participants": "2",
+   "notice_no": "R26BK01802851",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "강원",
+   "school_name": "강원특별자치도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 케이에스씨",
+     "bizno": "2248154436",
+     "amount": "152,475,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "73.5",
+     "total": "83.5"
+    },
+    {
+     "rank": "2",
+     "name": "비에스엔에이아이",
+     "bizno": "8826600790",
+     "amount": "155,685,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "70.1",
+     "total": "79.8938"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02443021",
    "contract_no": "R26TA02443021",
    "change_order": "00",
@@ -17784,6 +19925,232 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-19 02:01",
    "first_imported_at": "2026-11-19 02:01",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01819690-000-1",
+   "source": "award",
+   "name": "2026학년도 가림고등학교 AI·디지털 첨단과학탐구 도구(과학물품) 구입 소액수의 견적제출 안내 공고",
+   "institution": "가림고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "척척과학센터",
+   "counterpart_bizno": "7762400137",
+   "amount": "64,451,740",
+   "date": "2026-11-17",
+   "registered_at": "2026-12-02 13:18:27",
+   "method": "",
+   "bid_rate": "88.653",
+   "participants": "19",
+   "notice_no": "R26BK01819690",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "물품",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "",
+   "school_name": "가림고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "제이앤컴퍼니",
+     "bizno": "8930801386",
+     "amount": "63,991,000",
+     "rate": "88.019",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "한일",
+     "bizno": "4052302181",
+     "amount": "64,062,716",
+     "rate": "88.118",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "유누 컴퍼니",
+     "bizno": "2872501915",
+     "amount": "64,131,110",
+     "rate": "88.212",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "삼도",
+     "bizno": "8125900833",
+     "amount": "64,175,206",
+     "rate": "88.273",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "5",
+     "name": "모아상사",
+     "bizno": "3091861646",
+     "amount": "64,288,091",
+     "rate": "88.428",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "6",
+     "name": "오성",
+     "bizno": "2803701009",
+     "amount": "64,401,374",
+     "rate": "88.584",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "7",
+     "name": "척척과학센터",
+     "bizno": "7762400137",
+     "amount": "64,451,740",
+     "rate": "88.653",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "8",
+     "name": "대성리테일",
+     "bizno": "1214561310",
+     "amount": "64,506,700",
+     "rate": "88.729",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "9",
+     "name": "주식회사 극동 아이.씨.엠",
+     "bizno": "1318152607",
+     "amount": "64,515,057",
+     "rate": "88.74",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "10",
+     "name": "에이스건설산업",
+     "bizno": "7810302068",
+     "amount": "64,634,510",
+     "rate": "88.904",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "11",
+     "name": "대한켐랩",
+     "bizno": "1370736226",
+     "amount": "64,712,142",
+     "rate": "89.011",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "12",
+     "name": "씨엔에이건축사사무소",
+     "bizno": "1221744475",
+     "amount": "64,973,831",
+     "rate": "89.371",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "13",
+     "name": "자연교육사",
+     "bizno": "2346300326",
+     "amount": "67,356,180",
+     "rate": "92.648",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "14",
+     "name": "비온루트",
+     "bizno": "4130284684",
+     "amount": "68,856,000",
+     "rate": "94.711",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "15",
+     "name": "인천기술",
+     "bizno": "8350803073",
+     "amount": "71,480,000",
+     "rate": "98.32",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "더원컴퍼니",
+     "bizno": "7394000782",
+     "amount": "63,811,690",
+     "rate": "87.773",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 오성테크",
+     "bizno": "1458102877",
+     "amount": "63,838,917",
+     "rate": "87.81",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 퀄넥스",
+     "bizno": "7118103784",
+     "amount": "63,950,621",
+     "rate": "87.964",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 헤이치 인 헤이치(H in H)",
+     "bizno": "6598802147",
+     "amount": "73,000,000",
+     "rate": "100.411",
+     "note": "예가초과",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:19",
+   "first_imported_at": "2026-12-18 07:19",
    "import_count": 1
   },
   {
@@ -18159,6 +20526,84 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01796890-000-1",
+   "source": "award",
+   "name": "AI 맞춤형 교수학습 플랫폼 고도화 사업 위탁감리",
+   "institution": "한국지능정보사회진흥원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)한국정보기술단",
+   "counterpart_bizno": "2148621331",
+   "amount": "399,984,000",
+   "date": "2026-11-16",
+   "registered_at": "2026-11-27 09:13:40",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01796890",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "수학",
+    "AI"
+   ],
+   "excluded": false,
+   "region": "",
+   "school_name": "한국지능정보사회진흥원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)한국정보기술단",
+     "bizno": "2148621331",
+     "amount": "399,984,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.445",
+     "total": "96.445"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 케이씨에이",
+     "bizno": "1148188624",
+     "amount": "399,983,800",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.325",
+     "total": "96.325"
+    },
+    {
+     "rank": "3",
+     "name": "(주)씨에이에스",
+     "bizno": "1168137757",
+     "amount": "399,984,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.145",
+     "total": "96.145"
+    },
+    {
+     "rank": "4",
+     "name": "(주)엔에이치아이",
+     "bizno": "1148715778",
+     "amount": "399,983,792",
+     "rate": "",
+     "note": "정상",
+     "tech": "82.98",
+     "total": "92.98"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02431352",
    "contract_no": "R26TA02431352",
    "change_order": "00",
@@ -18246,9 +20691,9 @@
      "total": "82.1134"
     }
    ],
-   "last_imported_at": "2026-11-17 02:01",
+   "last_imported_at": "2026-12-18 07:17",
    "first_imported_at": "2026-11-17 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01832762-000",
@@ -18360,9 +20805,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-17 02:01",
+   "last_imported_at": "2026-12-18 07:17",
    "first_imported_at": "2026-11-17 02:01",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20930692",
@@ -18562,6 +21007,71 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-17 02:01",
    "first_imported_at": "2026-11-17 02:01",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01766202-000-0",
+   "source": "award",
+   "name": "초록우산 온라인 학습 플랫폼 서비스 제공",
+   "institution": "사회복지법인어린이재단",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 유밥",
+   "counterpart_bizno": "2148855742",
+   "amount": "33,000,000",
+   "date": "2026-11-13",
+   "registered_at": "2026-11-24 17:35:25",
+   "method": "",
+   "bid_rate": "",
+   "participants": "3",
+   "notice_no": "R26BK01766202",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [],
+   "excluded": false,
+   "region": "",
+   "school_name": "사회복지법인어린이재단",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 유밥",
+     "bizno": "2148855742",
+     "amount": "33,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "71.8333",
+     "total": "91.1666"
+    },
+    {
+     "rank": "2",
+     "name": "(주)휴넷",
+     "bizno": "2148638356",
+     "amount": "31,900,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "62.6667",
+     "total": "82.6667"
+    },
+    {
+     "rank": "3",
+     "name": "(주)현대경제연구원",
+     "bizno": "1028139251",
+     "amount": "34,100,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "62",
+     "total": "80.7097"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
    "import_count": 1
   },
   {
@@ -18765,6 +21275,62 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-14 02:01",
    "first_imported_at": "2026-11-14 02:01",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01790291-000-0",
+   "source": "award",
+   "name": "합덕제철고등학교 AI 활용 특허 교육 연수 위탁 용역 계약(규격가격동시) 입찰 공고",
+   "institution": "충청남도교육청 합덕제철고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 넥스트스텝",
+   "counterpart_bizno": "5578603244",
+   "amount": "30,000,000",
+   "date": "2026-11-12",
+   "registered_at": "2026-11-13 14:47:50",
+   "method": "",
+   "bid_rate": "95.32",
+   "participants": "2",
+   "notice_no": "R26BK01790291",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "충남",
+   "school_name": "합덕제철고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 넥스트스텝",
+     "bizno": "5578603244",
+     "amount": "30,000,000",
+     "rate": "95.32",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사교육회사호연지기",
+     "bizno": "5168703158",
+     "amount": "31,200,000",
+     "rate": "99.133",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:17",
+   "first_imported_at": "2026-12-18 07:17",
    "import_count": 1
   },
   {
@@ -19365,6 +21931,92 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01789569-000-1",
+   "source": "award",
+   "name": "학생 맞춤형 에듀테크 서비스 플랫폼 연동 용역",
+   "institution": "제주특별자치도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "아이헤이트플라잉버그스 주식회사",
+   "counterpart_bizno": "1018669359",
+   "amount": "180,000,000",
+   "date": "2026-11-11",
+   "registered_at": "2026-11-20 13:47:33",
+   "method": "",
+   "bid_rate": "",
+   "participants": "5",
+   "notice_no": "R26BK01789569",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "에듀테크"
+   ],
+   "excluded": false,
+   "region": "제주",
+   "school_name": "제주특별자치도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "아이헤이트플라잉버그스 주식회사",
+     "bizno": "1018669359",
+     "amount": "180,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87.25",
+     "total": "96.1389"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 프리윌린",
+     "bizno": "8348600713",
+     "amount": "160,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "85.1167",
+     "total": "95.1167"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 커넥트에듀",
+     "bizno": "1018651510",
+     "amount": "192,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "84.4733",
+     "total": "92.8066"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 버블콘",
+     "bizno": "2888701240",
+     "amount": "189,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.7833",
+     "total": "92.2489"
+    },
+    {
+     "rank": "5",
+     "name": "테크빌교육(주)",
+     "bizno": "2208605258",
+     "amount": "200,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.75",
+     "total": "91.75"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:17",
+   "first_imported_at": "2026-12-18 07:17",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02411725",
    "contract_no": "R26TA02411725",
    "change_order": "00",
@@ -19699,6 +22351,92 @@
    "last_imported_at": "2026-11-14 02:01",
    "first_imported_at": "2026-11-11 02:01",
    "import_count": 2
+  },
+  {
+   "id": "award:R26BK01768236-000-0",
+   "source": "award",
+   "name": "2026년 AI·디지털 기반 교육혁신 국외연수 대행 용역",
+   "institution": "경상북도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "세중투어몰",
+   "counterpart_bizno": "5080355960",
+   "amount": "161,650,000",
+   "date": "2026-11-10",
+   "registered_at": "2026-11-11 09:18:04",
+   "method": "",
+   "bid_rate": "95.937",
+   "participants": "5",
+   "notice_no": "R26BK01768236",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "경북",
+   "school_name": "경상북도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "세중투어몰",
+     "bizno": "5080355960",
+     "amount": "161,650,000",
+     "rate": "95.937",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 더이음",
+     "bizno": "3148667447",
+     "amount": "161,800,000",
+     "rate": "96.026",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 예스투어",
+     "bizno": "2068707091",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 고려여행사",
+     "bizno": "5088101104",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)영신관광",
+     "bizno": "5078100325",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:16",
+   "first_imported_at": "2026-12-18 07:16",
+   "import_count": 1
   },
   {
    "id": "bid:R26BK01821592-000",
@@ -20677,9 +23415,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-16 02:01",
+   "last_imported_at": "2026-12-18 07:16",
    "first_imported_at": "2026-11-10 02:02",
-   "import_count": 7
+   "import_count": 8
   },
   {
    "id": "plan:R26DD20922600",
@@ -21182,6 +23920,82 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01763412-000-0",
+   "source": "award",
+   "name": "2027학년도 포항중앙초등학교 늘봄학교 프로그램 운영 용역 2단계(규격·가격 동시) 입찰 공고",
+   "institution": "경상북도포항교육청 포항중앙초등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "꿈더하기교육",
+   "counterpart_bizno": "4444200267",
+   "amount": "319,596,200",
+   "date": "2026-11-05",
+   "registered_at": "2026-11-13 10:18:58",
+   "method": "",
+   "bid_rate": "96.186",
+   "participants": "4",
+   "notice_no": "R26BK01763412",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "늘봄"
+   ],
+   "excluded": false,
+   "region": "경북",
+   "school_name": "포항중앙초등학교",
+   "school_level": "초",
+   "school_category": "초등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "꿈더하기교육",
+     "bizno": "4444200267",
+     "amount": "319,596,200",
+     "rate": "96.186",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "꿈모아교육사회적협동조합",
+     "bizno": "8038200574",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "행복꿈터 협동조합",
+     "bizno": "8208702738",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "창의교육",
+     "bizno": "5060382684",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:17",
+   "first_imported_at": "2026-12-18 07:17",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02396300",
    "contract_no": "R26TA02396300",
    "change_order": "00",
@@ -21257,9 +24071,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-12 02:02",
+   "last_imported_at": "2026-12-18 07:16",
    "first_imported_at": "2026-11-09 11:55",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "contract:R26TA02392257",
@@ -21701,6 +24515,63 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01767120-000-0",
+   "source": "award",
+   "name": "2026. AI 빅데이터 플랫폼[아이모두] 교수학습 지원 협업 플랫폼 사용권 구매 용역",
+   "institution": "전남광주통합특별시교육청 전남광주통합특별시교육청전남창의융합교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "테크빌교육(주)",
+   "counterpart_bizno": "2208605258",
+   "amount": "98,000,000",
+   "date": "2026-11-04",
+   "registered_at": "2026-11-11 13:20:24",
+   "method": "",
+   "bid_rate": "",
+   "participants": "2",
+   "notice_no": "R26BK01767120",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "수학",
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전남",
+   "school_name": "전남광주통합특별시교육청 전남광주통합특별시교육청전남창의융합교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "테크빌교육(주)",
+     "bizno": "2208605258",
+     "amount": "98,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.1",
+     "total": "93.1"
+    },
+    {
+     "rank": "",
+     "name": "즐거운학교 주식회사",
+     "bizno": "7088703058",
+     "amount": "99,000,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "4.8",
+     "total": "14.699"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:16",
+   "first_imported_at": "2026-12-18 07:16",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02380234",
    "contract_no": "R26TA02380234",
    "change_order": "00",
@@ -21807,9 +24678,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-09 11:49",
+   "last_imported_at": "2026-12-18 07:16",
    "first_imported_at": "2026-11-09 11:44",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "contract:R26TA01738221",
@@ -22474,6 +25345,82 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01784910-000-0",
+   "source": "award",
+   "name": "2026년 AI 기반 교육플랫폼 평가 학습지원 통합시스템 구축 용역",
+   "institution": "전북특별자치도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)엔에스데블",
+   "counterpart_bizno": "3148629725",
+   "amount": "494,000,000",
+   "date": "2026-11-03",
+   "registered_at": "2026-11-16 14:16:07",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01784910",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "전북특별자치도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)엔에스데블",
+     "bizno": "3148629725",
+     "amount": "494,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "86.1",
+     "total": "94.1972"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 프리윌린",
+     "bizno": "8348600713",
+     "amount": "400,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "81.6667",
+     "total": "91.6667"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 네오랩컨버전스",
+     "bizno": "2148837948",
+     "amount": "400,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "76.9333",
+     "total": "86.9333"
+    },
+    {
+     "rank": "",
+     "name": "주식회사 팀모노리스",
+     "bizno": "6438602226",
+     "amount": "405,000,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "72.4167",
+     "total": "82.2932"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:17",
+   "first_imported_at": "2026-12-18 07:17",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02387054",
    "contract_no": "R26TA02387054",
    "change_order": "00",
@@ -22595,9 +25542,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-09 11:48",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-09 11:44",
-   "import_count": 3
+   "import_count": 4
   },
   {
    "id": "award:R26BK01805469-000-0",
@@ -22641,9 +25588,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-09 11:48",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-09 11:48",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01800774-000",
@@ -23052,6 +25999,71 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01755153-000-0",
+   "source": "award",
+   "name": "부평구청소년성문화센터  체험관 공간 조성 및 교육콘텐츠 제작·설치",
+   "institution": "(재)인천광역시부평구문화재단",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 가보샵",
+   "counterpart_bizno": "1208683712",
+   "amount": "98,000,000",
+   "date": "2026-11-02",
+   "registered_at": "2026-11-24 15:44:25",
+   "method": "",
+   "bid_rate": "",
+   "participants": "3",
+   "notice_no": "R26BK01755153",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [],
+   "excluded": true,
+   "region": "인천",
+   "school_name": "(재)인천광역시부평구문화재단",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "",
+     "name": "주식회사 지플랜",
+     "bizno": "1018677276",
+     "amount": "97,500,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "19",
+     "total": "28.6072"
+    },
+    {
+     "rank": "",
+     "name": "주식회사 가보샵",
+     "bizno": "1208683712",
+     "amount": "98,000,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "19",
+     "total": "28.5582"
+    },
+    {
+     "rank": "",
+     "name": "오시드디자인",
+     "bizno": "2114981034",
+     "amount": "93,670,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "16",
+     "total": "26"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02377091",
    "contract_no": "R26TA02377091",
    "change_order": "00",
@@ -23138,9 +26150,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-09 11:46",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-03 15:15",
-   "import_count": 17
+   "import_count": 18
   },
   {
    "id": "plan:R26DD20914607",
@@ -23506,6 +26518,64 @@
    "import_count": 1
   },
   {
+   "id": "award:R26BK01753412-000-1",
+   "source": "award",
+   "name": "AI 맞춤형 교수학습 플랫폼 고도화",
+   "institution": "한국지능정보사회진흥원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 아이티센엔텍",
+   "counterpart_bizno": "2028132975",
+   "amount": "7,199,299,990",
+   "date": "2026-10-29",
+   "registered_at": "2026-11-17 22:18:01",
+   "method": "",
+   "bid_rate": "",
+   "participants": "2",
+   "notice_no": "R26BK01753412",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "수학",
+    "AI"
+   ],
+   "excluded": false,
+   "region": "",
+   "school_name": "한국지능정보사회진흥원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 아이티센엔텍",
+     "bizno": "2028132975",
+     "amount": "7,199,299,990",
+     "rate": "",
+     "note": "정상",
+     "tech": "90",
+     "total": "99.0009"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 데이타트렌드",
+     "bizno": "4638101723",
+     "amount": "6,480,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "84.0825",
+     "total": "94.0825"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:17",
+   "first_imported_at": "2026-12-18 07:17",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02372106",
    "contract_no": "R26TA02372106",
    "change_order": "00",
@@ -23617,9 +26687,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-03 15:29",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-03 15:29",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "plan:R26DD20912378",
@@ -23651,6 +26721,143 @@
    "is_negotiated": false,
    "last_imported_at": "2026-11-03 15:29",
    "first_imported_at": "2026-11-03 15:29",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01789397-000-1",
+   "source": "award",
+   "name": "진주미래인재학습지원센터 영어체험실 설치 구매",
+   "institution": "경상남도 진주시",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 씨앤티정보기술",
+   "counterpart_bizno": "4288601991",
+   "amount": "80,713,170",
+   "date": "2026-10-29",
+   "registered_at": "2026-10-29 17:48:28",
+   "method": "",
+   "bid_rate": "88.203",
+   "participants": "10",
+   "notice_no": "R26BK01789397",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "물품",
+   "keywords": [
+    "영어"
+   ],
+   "excluded": true,
+   "region": "경남",
+   "school_name": "경상남도 진주시",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "public_org": true,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 씨앤티정보기술",
+     "bizno": "4288601991",
+     "amount": "80,713,170",
+     "rate": "88.203",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "거광이엔티",
+     "bizno": "6131961668",
+     "amount": "83,094,360",
+     "rate": "90.805",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 소프트윙스",
+     "bizno": "5958701906",
+     "amount": "85,046,320",
+     "rate": "92.938",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "4",
+     "name": "광보통신 주식회사",
+     "bizno": "1368800888",
+     "amount": "86,348,650",
+     "rate": "94.361",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "한길정보기술",
+     "bizno": "6131119771",
+     "amount": "79,668,600",
+     "rate": "87.061",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 대림네트",
+     "bizno": "6818701454",
+     "amount": "79,700,250",
+     "rate": "87.096",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 네오비트",
+     "bizno": "6138132398",
+     "amount": "79,730,990",
+     "rate": "87.13",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "에스네트웍스 주식회사",
+     "bizno": "6138159228",
+     "amount": "79,788,000",
+     "rate": "87.192",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 코아넷",
+     "bizno": "8648702403",
+     "amount": "79,849,900",
+     "rate": "87.26",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 대륭시스템즈",
+     "bizno": "5518700019",
+     "amount": "79,989,120",
+     "rate": "87.412",
+     "note": "낙찰하한선 미달",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:15",
+   "first_imported_at": "2026-12-18 07:15",
    "import_count": 1
   },
   {
@@ -23705,9 +26912,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-03 15:25",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-03 15:12",
-   "import_count": 11
+   "import_count": 12
   },
   {
    "id": "contract:R26TA02369470",
@@ -23847,6 +27054,102 @@
    "last_imported_at": "2026-11-04 10:25",
    "first_imported_at": "2026-11-03 15:28",
    "import_count": 4
+  },
+  {
+   "id": "award:R26BK01722145-000-0",
+   "source": "award",
+   "name": "2026년 AI디지털기반 수업혁신 역량강화 교원 해외연수 위탁용역",
+   "institution": "전북특별자치도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)전주방송",
+   "counterpart_bizno": "4188114591",
+   "amount": "224,000,000",
+   "date": "2026-10-28",
+   "registered_at": "2026-11-24 09:25:05",
+   "method": "",
+   "bid_rate": "",
+   "participants": "6",
+   "notice_no": "R26BK01722145",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "전북특별자치도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)전주방송",
+     "bizno": "4188114591",
+     "amount": "224,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "81",
+     "total": "89.6969"
+    },
+    {
+     "rank": "2",
+     "name": "(유)국제여행사",
+     "bizno": "4028143470",
+     "amount": "224,700,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "76",
+     "total": "84.6698"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 한진투어",
+     "bizno": "4028181848",
+     "amount": "214,674,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "74.4",
+     "total": "83.4747"
+    },
+    {
+     "rank": "4",
+     "name": "유한회사 스카이항공",
+     "bizno": "4028157504",
+     "amount": "225,600,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "74.6",
+     "total": "83.2352"
+    },
+    {
+     "rank": "5",
+     "name": "(유)대부관광여행사",
+     "bizno": "4048101118",
+     "amount": "222,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "73.6",
+     "total": "82.3752"
+    },
+    {
+     "rank": "6",
+     "name": "주식회사 동양해외관광",
+     "bizno": "2058142171",
+     "amount": "194,810,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "67.8",
+     "total": "77.8"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:18",
+   "first_imported_at": "2026-12-18 07:18",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02361596",
@@ -25222,9 +28525,9 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-11-03 15:26",
+   "last_imported_at": "2026-12-18 07:15",
    "first_imported_at": "2026-11-03 15:18",
-   "import_count": 7
+   "import_count": 8
   },
   {
    "id": "bid:R26BK01793018-000",
@@ -26288,6 +29591,72 @@
    "import_count": 4
   },
   {
+   "id": "award:R26BK01738294-000-0",
+   "source": "award",
+   "name": "[긴급]2026년 AI융합교육원 교원역량강화 직무연수 위탁 용역",
+   "institution": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "더나은내일교육연구소 주식회사",
+   "counterpart_bizno": "2598702902",
+   "amount": "133,916,200",
+   "date": "2026-10-14",
+   "registered_at": "2026-10-15 17:18:31",
+   "method": "",
+   "bid_rate": "87.528",
+   "participants": "3",
+   "notice_no": "R26BK01738294",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "인천",
+   "school_name": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "더나은내일교육연구소 주식회사",
+     "bizno": "2598702902",
+     "amount": "133,916,200",
+     "rate": "87.528",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "한국미디어교육 주식회사",
+     "bizno": "1168170154",
+     "amount": "134,800,000",
+     "rate": "88.106",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 청청프로젝트연구소",
+     "bizno": "6368600216",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02312086",
    "contract_no": "R26TA02312086",
    "change_order": "00",
@@ -26860,9 +30229,9 @@
      "total": "84.83"
     }
    ],
-   "last_imported_at": "2026-11-03 16:27",
+   "last_imported_at": "2026-12-18 07:14",
    "first_imported_at": "2026-11-03 16:27",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "contract:R26TA02281155",
@@ -27035,6 +30404,152 @@
    "import_count": 4
   },
   {
+   "id": "award:R26BK01719524-000-1",
+   "source": "award",
+   "name": "[긴급]2026년 AI 교육 지원센터 프로그램 위탁 운영 용역 사업",
+   "institution": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 더한교육",
+   "counterpart_bizno": "1768800339",
+   "amount": "202,095,000",
+   "date": "2026-10-06",
+   "registered_at": "2026-10-13 10:10:27",
+   "method": "",
+   "bid_rate": "",
+   "participants": "11",
+   "notice_no": "R26BK01719524",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "인천",
+   "school_name": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 더한교육",
+     "bizno": "1768800339",
+     "amount": "202,095,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87.2333",
+     "total": "96.4222"
+    },
+    {
+     "rank": "2",
+     "name": "사단법인 컴퓨팅교사협회",
+     "bizno": "1058222590",
+     "amount": "213,300,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87.4333",
+     "total": "96.1395"
+    },
+    {
+     "rank": "3",
+     "name": "(사)한국능률협회",
+     "bizno": "1058201810",
+     "amount": "224,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87.0333",
+     "total": "95.3236"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 에프엔제이",
+     "bizno": "8568600426",
+     "amount": "187,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "82.6",
+     "total": "92.5306"
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 프리윌",
+     "bizno": "1088701323",
+     "amount": "215,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "82.1333",
+     "total": "90.7706"
+    },
+    {
+     "rank": "6",
+     "name": "하이코두 주식회사",
+     "bizno": "2798600745",
+     "amount": "199,900,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "81.3667",
+     "total": "90.6565"
+    },
+    {
+     "rank": "7",
+     "name": "주식회사 상상력집단",
+     "bizno": "1708702633",
+     "amount": "185,702,850",
+     "rate": "",
+     "note": "정상",
+     "tech": "75.1667",
+     "total": "85.1667"
+    },
+    {
+     "rank": "8",
+     "name": "주식회사 케이에스씨",
+     "bizno": "2248154436",
+     "amount": "213,322,500",
+     "rate": "",
+     "note": "정상",
+     "tech": "75.8667",
+     "total": "84.572"
+    },
+    {
+     "rank": "9",
+     "name": "(주)알파에듀테크",
+     "bizno": "5158802037",
+     "amount": "211,077,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "72.5",
+     "total": "81.2979"
+    },
+    {
+     "rank": "",
+     "name": "사단법인 타이드인스티튜트",
+     "bizno": "1198207924",
+     "amount": "",
+     "rate": "",
+     "note": "상호대표자불일치",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "(주)퍼블릭에이아이",
+     "bizno": "7248101517",
+     "amount": "",
+     "rate": "",
+     "note": "전자입찰취소신청",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02288187",
    "contract_no": "R26TA02288187",
    "change_order": "00",
@@ -27103,6 +30618,62 @@
    "last_imported_at": "2026-11-04 10:11",
    "first_imported_at": "2026-10-29 15:57",
    "import_count": 4
+  },
+  {
+   "id": "award:R26BK01743848-000-0",
+   "source": "award",
+   "name": "「특수교육 AI·디지털 교육자료 현장 안착을 위한 활용 역량 강화」 연수 위탁 용역 재공고",
+   "institution": "경상남도교육청 경상남도교육청특수교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 엠에스이씨엠",
+   "counterpart_bizno": "1468802199",
+   "amount": "112,000,000",
+   "date": "2026-10-06",
+   "registered_at": "2026-10-07 10:00:30",
+   "method": "",
+   "bid_rate": "97.846",
+   "participants": "2",
+   "notice_no": "R26BK01743848",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "경남",
+   "school_name": "경상남도교육청 경상남도교육청특수교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 엠에스이씨엠",
+     "bizno": "1468802199",
+     "amount": "112,000,000",
+     "rate": "97.846",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 굿인",
+     "bizno": "3788102744",
+     "amount": "113,500,000",
+     "rate": "99.156",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:12",
+   "first_imported_at": "2026-12-18 07:12",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02283703",
@@ -27209,6 +30780,72 @@
    "import_count": 4
   },
   {
+   "id": "award:R26BK01729269-000-0",
+   "source": "award",
+   "name": "2026 군산기계공업고등학교 해외영어어학연수 위탁용역",
+   "institution": "전북특별자치도교육청 군산기계공업고등학교",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 에베네져 인터내셔널",
+   "counterpart_bizno": "3148645050",
+   "amount": "55,211,400",
+   "date": "2026-10-06",
+   "registered_at": "2026-10-06 09:58:07",
+   "method": "",
+   "bid_rate": "98.367",
+   "participants": "3",
+   "notice_no": "R26BK01729269",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "영어"
+   ],
+   "excluded": false,
+   "region": "전북",
+   "school_name": "군산기계공업고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 에베네져 인터내셔널",
+     "bizno": "3148645050",
+     "amount": "55,211,400",
+     "rate": "98.367",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 더 애듀플러스",
+     "bizno": "1268684612",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    },
+    {
+     "rank": "",
+     "name": "주식회사 여행연구소",
+     "bizno": "7138603261",
+     "amount": "",
+     "rate": "",
+     "note": "규격서평가부적격",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:12",
+   "first_imported_at": "2026-12-18 07:12",
+   "import_count": 1
+  },
+  {
    "id": "award:R26BK01753843-000-1",
    "source": "award",
    "name": "SW·AI교육거점센터 VR e-스포츠 시스템 구매 1인 견적제출 안내",
@@ -27236,9 +30873,9 @@
    "school_level": "기타",
    "school_category": "기타기관",
    "is_negotiated": false,
-   "last_imported_at": "2026-10-29 16:53",
+   "last_imported_at": "2026-12-18 07:12",
    "first_imported_at": "2026-10-29 15:53",
-   "import_count": 3,
+   "import_count": 4,
    "bidders": [
     {
      "rank": "1",
@@ -27250,7 +30887,85 @@
      "tech": "",
      "total": ""
     }
-   ]
+   ],
+   "notice_ord": "000",
+   "bid_clsfc_no": "1"
+  },
+  {
+   "id": "award:R26BK01712423-000-0",
+   "source": "award",
+   "name": "2026년 전남광주통합특별시교육청 AI광주미래교육박람회 대행용역 제한경쟁 입찰공고(협상에 의한 계약)",
+   "institution": "전남광주통합특별시교육청 광주청사",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 어드민",
+   "counterpart_bizno": "2488602773",
+   "amount": "221,130,000",
+   "date": "2026-10-02",
+   "registered_at": "2026-10-16 14:39:58",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01712423",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전남",
+   "school_name": "전남광주통합특별시교육청 광주청사",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 어드민",
+     "bizno": "2488602773",
+     "amount": "221,130,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "79.35",
+     "total": "88.659"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 가우디자인컴퍼니",
+     "bizno": "4108647415",
+     "amount": "205,850,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "74.1",
+     "total": "84.1"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 유니그룹",
+     "bizno": "3778703096",
+     "amount": "220,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "69.95",
+     "total": "79.3068"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 대성커뮤니케이션",
+     "bizno": "8558802653",
+     "amount": "219,840,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "69.9",
+     "total": "79.2636"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02281187",
@@ -27285,6 +31000,158 @@
    "last_imported_at": "2026-11-04 10:13",
    "first_imported_at": "2026-11-04 10:09",
    "import_count": 2
+  },
+  {
+   "id": "award:R26BK01706020-000-1",
+   "source": "award",
+   "name": "특수교육 AI·디지털 교육자료 콘텐츠 개발 용역",
+   "institution": "대구광역시교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 에누마코리아",
+   "counterpart_bizno": "8838600976",
+   "amount": "1,011,120,000",
+   "date": "2026-10-02",
+   "registered_at": "2026-10-12 09:26:44",
+   "method": "",
+   "bid_rate": "",
+   "participants": "5",
+   "notice_no": "R26BK01706020",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "대구",
+   "school_name": "대구광역시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 에누마코리아",
+     "bizno": "8838600976",
+     "amount": "1,011,120,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.31",
+     "total": "93.2615"
+    },
+    {
+     "rank": "2",
+     "name": "(주)시그마와이즈",
+     "bizno": "1208178285",
+     "amount": "1,020,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "79.99",
+     "total": "89.8548"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 페어엑스",
+     "bizno": "3408101866",
+     "amount": "1,063,700,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "79.47",
+     "total": "88.9295"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 상록에스",
+     "bizno": "2158197498",
+     "amount": "1,069,099,400",
+     "rate": "",
+     "note": "정상",
+     "tech": "79.33",
+     "total": "88.7418"
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 드림아이디어소프트",
+     "bizno": "1158600908",
+     "amount": "1,006,211,200",
+     "rate": "",
+     "note": "정상",
+     "tech": "77.4375",
+     "total": "87.4375"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
+  },
+  {
+   "id": "award:R26BK01719926-000-0",
+   "source": "award",
+   "name": "[긴급] 2026년 광주아이온(AI-ON) 운영 기능개선 및 유지관리 사업",
+   "institution": "전남광주통합특별시교육청 전남광주통합특별시교육청AI교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 버블콘",
+   "counterpart_bizno": "2888701240",
+   "amount": "838,999,000",
+   "date": "2026-10-02",
+   "registered_at": "2026-10-08 10:39:55",
+   "method": "",
+   "bid_rate": "",
+   "participants": "3",
+   "notice_no": "R26BK01719926",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "전남",
+   "school_name": "전남광주통합특별시교육청 전남광주통합특별시교육청AI교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 버블콘",
+     "bizno": "2888701240",
+     "amount": "838,999,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "80.6",
+     "total": "89.6322"
+    },
+    {
+     "rank": "",
+     "name": "트래시스 (주)",
+     "bizno": "5388801948",
+     "amount": "757,800,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "71",
+     "total": "81"
+    },
+    {
+     "rank": "",
+     "name": "(주)엔에스데블",
+     "bizno": "3148629725",
+     "amount": "845,000,000",
+     "rate": "",
+     "note": "협상평가부적격자",
+     "tech": "19.4",
+     "total": "28.368"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02276339",
@@ -27740,6 +31607,52 @@
    "unty_contract_no": "R26TE18522369"
   },
   {
+   "id": "award:R26BK01747450-000-0",
+   "source": "award",
+   "name": "2026 도전! 영어인증 한마당 운영 용역",
+   "institution": "경상북도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "무지개컴퍼니 주식회사",
+   "counterpart_bizno": "5048168646",
+   "amount": "66,000,000",
+   "date": "2026-09-29",
+   "registered_at": "2026-09-29 15:32:28",
+   "method": "",
+   "bid_rate": "94.285",
+   "participants": "1",
+   "notice_no": "R26BK01747450",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "영어"
+   ],
+   "excluded": false,
+   "region": "경북",
+   "school_name": "경상북도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "무지개컴퍼니 주식회사",
+     "bizno": "5048168646",
+     "amount": "66,000,000",
+     "rate": "94.285",
+     "note": "정상",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:12",
+   "first_imported_at": "2026-12-18 07:12",
+   "import_count": 1
+  },
+  {
    "id": "contract:R26TA02269945",
    "contract_no": "R26TA02269945",
    "change_order": "00",
@@ -27914,6 +31827,72 @@
    "last_imported_at": "2026-11-04 10:04",
    "first_imported_at": "2026-09-30 12:56",
    "import_count": 4
+  },
+  {
+   "id": "award:R26BK01713267-000-0",
+   "source": "award",
+   "name": "2026. AIㆍ디지털 기반 교육혁신 수업 박람회 운영 위탁 용역",
+   "institution": "충청북도교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "주식회사 씨씨엔터컴",
+   "counterpart_bizno": "3018625494",
+   "amount": "130,000,000",
+   "date": "2026-09-23",
+   "registered_at": "2026-10-14 19:56:17",
+   "method": "",
+   "bid_rate": "",
+   "participants": "3",
+   "notice_no": "R26BK01713267",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "충북",
+   "school_name": "충청북도교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "주식회사 씨씨엔터컴",
+     "bizno": "3018625494",
+     "amount": "130,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.3571",
+     "total": "93.3571"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 프롬에이스",
+     "bizno": "2448600133",
+     "amount": "135,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "81.0714",
+     "total": "90.701"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 놀이",
+     "bizno": "6598802166",
+     "amount": "138,900,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "72.8571",
+     "total": "82.2164"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
   },
   {
    "id": "contract:R26TA02256998",
@@ -28296,6 +32275,102 @@
    "import_count": 2
   },
   {
+   "id": "award:R26BK01702723-000-1",
+   "source": "award",
+   "name": "인천 AI 서.논술형 평가지원시스템 구축 사업",
+   "institution": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)엔에스데블",
+   "counterpart_bizno": "3148629725",
+   "amount": "480,000,000",
+   "date": "2026-09-21",
+   "registered_at": "2026-10-12 10:18:22",
+   "method": "",
+   "bid_rate": "",
+   "participants": "6",
+   "notice_no": "R26BK01702723",
+   "notice_ord": "000",
+   "bid_clsfc_no": "1",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "인천",
+   "school_name": "인천광역시교육청 인천광역시교육청AI융합교육원",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)엔에스데블",
+     "bizno": "3148629725",
+     "amount": "480,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "87.95",
+     "total": "96.3875"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 네오랩컨버전스",
+     "bizno": "2148837948",
+     "amount": "500,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "84.9",
+     "total": "93"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 프롬프트타운",
+     "bizno": "5268103003",
+     "amount": "438,400,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "83.5667",
+     "total": "92.8048"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 미래월드",
+     "bizno": "8598101754",
+     "amount": "405,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "80.0667",
+     "total": "90.0667"
+    },
+    {
+     "rank": "5",
+     "name": "주식회사 큐비틱",
+     "bizno": "4758703255",
+     "amount": "500,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "80.2667",
+     "total": "88.3667"
+    },
+    {
+     "rank": "",
+     "name": "주식회사 에이아이데이타",
+     "bizno": "4998802623",
+     "amount": "",
+     "rate": "",
+     "note": "전자입찰취소신청",
+     "tech": "",
+     "total": ""
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:13",
+   "first_imported_at": "2026-12-18 07:13",
+   "import_count": 1
+  },
+  {
    "id": "plan:R26DD20877295",
    "source": "plan",
    "name": "2026학년도 2학기 남부 유초등 교(원)장 및 교(원)감 AI 디지털 교육혁신 역량강화 연수 용역",
@@ -28486,6 +32561,82 @@
    ]
   },
   {
+   "id": "award:R26BK01705850-000-0",
+   "source": "award",
+   "name": "(긴급)AI 서·논술형 평가지원시스템 솔루션 도입 및 운영",
+   "institution": "부산광역시교육청",
+   "contract_institution": "",
+   "jurisdiction": "",
+   "counterpart": "(주)엔에스데블",
+   "counterpart_bizno": "3148629725",
+   "amount": "480,000,000",
+   "date": "2026-09-17",
+   "registered_at": "2026-10-01 09:25:04",
+   "method": "",
+   "bid_rate": "",
+   "participants": "4",
+   "notice_no": "R26BK01705850",
+   "notice_ord": "000",
+   "bid_clsfc_no": "0",
+   "link": "",
+   "classification": "",
+   "category": "용역",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "부산",
+   "school_name": "부산광역시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": false,
+   "bidders": [
+    {
+     "rank": "1",
+     "name": "(주)엔에스데블",
+     "bizno": "3148629725",
+     "amount": "480,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "85.6",
+     "total": "94.0729"
+    },
+    {
+     "rank": "2",
+     "name": "주식회사 에이아이데이타",
+     "bizno": "4998802623",
+     "amount": "406,700,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "80.4",
+     "total": "90.4"
+    },
+    {
+     "rank": "3",
+     "name": "주식회사 프롬프트타운",
+     "bizno": "5268103003",
+     "amount": "439,775,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "78.8",
+     "total": "88.0479"
+    },
+    {
+     "rank": "4",
+     "name": "주식회사 네오랩컨버전스",
+     "bizno": "2148837948",
+     "amount": "490,000,000",
+     "rate": "",
+     "note": "정상",
+     "tech": "76.5",
+     "total": "84.8"
+    }
+   ],
+   "last_imported_at": "2026-12-18 07:12",
+   "first_imported_at": "2026-12-18 07:12",
+   "import_count": 1
+  },
+  {
    "id": "plan:R26DD20875017",
    "source": "plan",
    "name": "학교 AI 비상벨 시스템 도입",
@@ -28577,9 +32728,9 @@
    "school_level": "기타",
    "school_category": "기타기관",
    "is_negotiated": false,
-   "last_imported_at": "2026-10-29 16:53",
+   "last_imported_at": "2026-12-18 07:12",
    "first_imported_at": "2026-09-30 12:44",
-   "import_count": 9,
+   "import_count": 10,
    "bidders": [
     {
      "rank": "1",
@@ -28921,7 +33072,9 @@
      "tech": "",
      "total": ""
     }
-   ]
+   ],
+   "notice_ord": "000",
+   "bid_clsfc_no": "1"
   },
   {
    "id": "contract:R26TA02239113",
@@ -29225,9 +33378,9 @@
      "total": "0"
     }
    ],
-   "last_imported_at": "2026-11-03 16:26",
+   "last_imported_at": "2026-12-18 07:11",
    "first_imported_at": "2026-11-03 16:24",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "award:R26BK01641610-000-0",
@@ -29312,9 +33465,9 @@
      "total": "87.4167"
     }
    ],
-   "last_imported_at": "2026-11-03 16:26",
+   "last_imported_at": "2026-12-18 07:11",
    "first_imported_at": "2026-11-03 16:24",
-   "import_count": 2
+   "import_count": 3
   },
   {
    "id": "contract:R26TA02230680",
@@ -30254,9 +34407,9 @@
      "total": "72.0878"
     }
    ],
-   "last_imported_at": "2026-11-03 16:26",
+   "last_imported_at": "2026-12-18 07:12",
    "first_imported_at": "2026-11-03 16:26",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "contract:R26TA02206019",
