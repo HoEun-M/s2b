@@ -103,7 +103,7 @@ S2B 검색은 계약명 부분 문자열 검색이라 `수학` 한 번이면 `�
 | --- | --- | --- | --- |
 | 계약 | `ao/CntrctInfoService/getCntrctInfoList{Thng,Servc,Cnstwk}` | 등록일시(`inqryDiv=1`) | 서버 필터 없음 → 전체(하루 물품 약 2,700·용역 5,400·공사 4,500건)를 999건씩 받아 로컬에서 교육기관(`cntrctInsttJrsdctnDivNm=교육기관` 또는 기관명) 선별 |
 | 입찰공고 | `ad/BidPublicInfoService/getBidPblancListInfo{…}PPSSrch` | 공고게시일시(`inqryDiv=1`) | `dminsttNm=교육청` 서버 필터 (하루 약 200건) |
-| 낙찰 | `as/ScsbidInfoService/getScsbidListSttus{…}PPSSrch` | 개찰일시(`inqryDiv=2`) | `dminsttNm=교육청` 서버 필터 (하루 약 120건) |
+| 낙찰 | `as/ScsbidInfoService/getScsbidListSttus{…}PPSSrch` | 개찰일시(`inqryDiv=2`) | 전체를 받아 로컬에서 교육기관만 남김 (2026-12-18부터 API가 `dminsttNm`을 거절) |
 
 - 하루치 전체가 요청 약 20건. 원장에는 `kind=g2b:<source>`, `search_term=<업무구분>`으로 기록되며 완료된 날은 건너뜁니다(`--recrawl`로 무시).
 - 교육기관 건 중 학교장터와 같은 키워드/제외어에 걸리는 것만 저장합니다. 하루 3,500건 중 10~20건 수준으로 적은데, 에듀테크 소액 건은 대부분 학교장터로 가기 때문입니다. `--all-edu`를 주면 교육기관 건 전체를 저장합니다.

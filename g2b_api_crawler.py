@@ -33,12 +33,13 @@ DAILY_CALL_BUDGET = 800  # 서비스당 개발계정 한도 1,000회/일보다 �
 # 실제 응답으로 확정한 경로/파라미터 (2026-09-24).
 #  - 계약정보: 검색조건 오퍼레이션(PPSSrch)이 없어 전체를 받아 로컬에서 교육기관을 거른다. inqryDiv=1 은 등록일시 기준.
 #  - 입찰공고: PPSSrch 가 dminsttNm(수요기관명 부분일치) 서버 필터를 지원. inqryDiv=1 은 공고게시일시 기준.
-#  - 낙찰: PPSSrch + dminsttNm. inqryDiv=2 가 개찰일시 기준(1은 등록일시라 건수가 거의 없음).
+#  - 낙찰: PPSSrch. inqryDiv=2 가 개찰일시 기준(1은 등록일시라 건수가 거의 없음).
+#    2026-12-18부터 dminsttNm을 주면 "07 입력범위값 초과"로 거절해서, 전체를 받아 로컬에서 교육기관을 거른다.
 CATEGORIES = {"물품": "Thng", "용역": "Servc", "공사": "Cnstwk"}
 SOURCES = {
     "contract": {"label": "계약", "path": "ao/CntrctInfoService/getCntrctInfoList{cat}", "inqry_div": "1", "server_filter": False},
     "bid": {"label": "입찰공고", "path": "ad/BidPublicInfoService/getBidPblancListInfo{cat}PPSSrch", "inqry_div": "1", "server_filter": True},
-    "award": {"label": "낙찰", "path": "as/ScsbidInfoService/getScsbidListSttus{cat}PPSSrch", "inqry_div": "2", "server_filter": True},
+    "award": {"label": "낙찰", "path": "as/ScsbidInfoService/getScsbidListSttus{cat}PPSSrch", "inqry_div": "2", "server_filter": False},
     # 발주계획: inqryDiv=1(게시일시) + 발주 연월 범위(orderBgnYm~orderEndYm)가 필수. PPSSrch는 같은 날도 건수가 적게 나와(2026-10-29 확인) 쓰지 않는다.
     #   서버 필터 없이 하루치를 받아 로컬에서 교육기관을 거른다.
     "plan": {"label": "발주계획", "path": "ao/OrderPlanSttusService/getOrderPlanSttusList{cat}", "inqry_div": "1", "server_filter": False},
@@ -537,7 +538,7 @@ CONTRACT_MAX_BACKDATE_DAYS = 90
 
 
 def select_records(raw_items, source, category, all_edu=False, day=None):
-    # 교육기관 필터(계약은 로컬, 공고/낙찰은 서버 필터 + 로컬 재확인) -> 정규화 -> (계약) 오래된 계약일 제외 -> 키워드 필터
+    # 교육기관 필터(계약·낙찰은 로컬, 공고는 서버 필터 + 로컬 재확인) -> 정규화 -> (계약) 오래된 계약일 제외 -> 키워드 필터
     normalizer = NORMALIZERS[source]
     edu_records = []
     cutoff = ""

@@ -13478,18 +13478,6 @@
     },
     {
       "search_term": "공사",
-      "kind": "g2b:award",
-      "from": "20261217",
-      "to": "20261217",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "service 07 입력범위값 초과 에러",
-      "finished_at": "2026-12-18 02:01"
-    },
-    {
-      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261217",
       "to": "20261217",
@@ -13499,6 +13487,18 @@
       "mode": "api",
       "note": "raw 467 edu 193",
       "finished_at": "2026-12-18 02:01"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 160 edu 43",
+      "finished_at": "2026-12-18 07:07"
     },
     {
       "search_term": "교과보충",
@@ -39818,18 +39818,6 @@
     },
     {
       "search_term": "물품",
-      "kind": "g2b:award",
-      "from": "20261217",
-      "to": "20261217",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "service 07 입력범위값 초과 에러",
-      "finished_at": "2026-12-18 02:01"
-    },
-    {
-      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261217",
       "to": "20261217",
@@ -39839,6 +39827,18 @@
       "mode": "api",
       "note": "raw 218 edu 37",
       "finished_at": "2026-12-18 02:01"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 108 edu 24",
+      "finished_at": "2026-12-18 07:07"
     },
     {
       "search_term": "미래엔",
@@ -66794,18 +66794,6 @@
     },
     {
       "search_term": "용역",
-      "kind": "g2b:award",
-      "from": "20261217",
-      "to": "20261217",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "service 07 입력범위값 초과 에러",
-      "finished_at": "2026-12-18 02:01"
-    },
-    {
-      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261217",
       "to": "20261217",
@@ -66815,6 +66803,18 @@
       "mode": "api",
       "note": "raw 560 edu 104",
       "finished_at": "2026-12-18 02:01"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award",
+      "from": "20261217",
+      "to": "20261217",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "api",
+      "note": "raw 199 edu 39",
+      "finished_at": "2026-12-18 07:07"
     },
     {
       "search_term": "원아워",
@@ -81733,5 +81733,5 @@
       "finished_at": "2026-12-18 02:17"
     }
   ],
-  "updated_at": "2026-12-18 02:36"
+  "updated_at": "2026-12-18 07:07"
 }
