@@ -13382,18 +13382,6 @@
     },
     {
       "search_term": "공사",
-      "kind": "g2b:bid",
-      "from": "20261215",
-      "to": "20261215",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 02:52"
-    },
-    {
-      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261215",
       "to": "20261215",
@@ -13407,14 +13395,14 @@
     {
       "search_term": "공사",
       "kind": "g2b:bid",
-      "from": "20261216",
-      "to": "20261216",
-      "status": "error",
-      "pages": 0,
+      "from": "20261215",
+      "to": "20261215",
+      "status": "complete",
+      "pages": 1,
       "records": 0,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 04:20"
+      "note": "raw 226 edu 226",
+      "finished_at": "2026-12-17 16:06"
     },
     {
       "search_term": "공사",
@@ -13430,15 +13418,27 @@
     },
     {
       "search_term": "공사",
+      "kind": "g2b:bid",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 242 edu 242",
+      "finished_at": "2026-12-17 16:19"
+    },
+    {
+      "search_term": "공사",
       "kind": "g2b:plan",
       "from": "20261216",
       "to": "20261216",
-      "status": "error",
-      "pages": 0,
+      "status": "complete",
+      "pages": 4,
       "records": 0,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 04:21"
+      "note": "raw 402 edu 103",
+      "finished_at": "2026-12-17 16:19"
     },
     {
       "search_term": "교과보충",
@@ -39509,48 +39509,24 @@
       "kind": "g2b:contract",
       "from": "20261215",
       "to": "20261215",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
+      "status": "complete",
+      "pages": 5,
+      "records": 5,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out.",
-      "finished_at": "2026-12-17 02:52"
+      "note": "raw 4412 edu 882",
+      "finished_at": "2026-12-17 16:06"
     },
     {
       "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261215",
       "to": "20261215",
-      "status": "error",
-      "pages": 0,
+      "status": "complete",
+      "pages": 4,
       "records": 0,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 02:52"
-    },
-    {
-      "search_term": "물품",
-      "kind": "g2b:contract",
-      "from": "20261216",
-      "to": "20261216",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out.",
-      "finished_at": "2026-12-17 04:20"
-    },
-    {
-      "search_term": "물품",
-      "kind": "g2b:bid",
-      "from": "20261216",
-      "to": "20261216",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 04:20"
+      "note": "raw 299 edu 46",
+      "finished_at": "2026-12-17 16:06"
     },
     {
       "search_term": "물품",
@@ -39566,15 +39542,39 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:contract",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 5,
+      "records": 5,
+      "mode": "api",
+      "note": "raw 4323 edu 865",
+      "finished_at": "2026-12-17 16:19"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:bid",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 82 edu 82",
+      "finished_at": "2026-12-17 16:19"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:plan",
       "from": "20261216",
       "to": "20261216",
-      "status": "error",
-      "pages": 0,
+      "status": "complete",
+      "pages": 4,
       "records": 0,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 04:21"
+      "note": "raw 254 edu 45",
+      "finished_at": "2026-12-17 16:19"
     },
     {
       "search_term": "미래엔",
@@ -66293,36 +66293,12 @@
       "kind": "g2b:contract",
       "from": "20261215",
       "to": "20261215",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
+      "status": "complete",
+      "pages": 12,
+      "records": 1,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 02:52"
-    },
-    {
-      "search_term": "용역",
-      "kind": "g2b:contract",
-      "from": "20261216",
-      "to": "20261216",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ao/CntrctInfoService/getCntrctInfoListServc?inqryDiv=1&inqryBgnDt=202612160000&inqryEndDt=",
-      "finished_at": "2026-12-17 04:20"
-    },
-    {
-      "search_term": "용역",
-      "kind": "g2b:bid",
-      "from": "20261216",
-      "to": "20261216",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
-      "mode": "api",
-      "note": "요청이 계속 실패했습니다: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "finished_at": "2026-12-17 04:20"
+      "note": "raw 11220 edu 2093",
+      "finished_at": "2026-12-17 16:06"
     },
     {
       "search_term": "용역",
@@ -66338,15 +66314,39 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:contract",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 12,
+      "records": 4,
+      "mode": "api",
+      "note": "raw 11044 edu 2085",
+      "finished_at": "2026-12-17 16:19"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:bid",
+      "from": "20261216",
+      "to": "20261216",
+      "status": "complete",
+      "pages": 1,
+      "records": 12,
+      "mode": "api",
+      "note": "raw 193 edu 193",
+      "finished_at": "2026-12-17 16:19"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:plan",
       "from": "20261216",
       "to": "20261216",
-      "status": "error",
-      "pages": 0,
-      "records": 0,
+      "status": "complete",
+      "pages": 4,
+      "records": 14,
       "mode": "api",
-      "note": "요청이 계속 실패했습니다: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ao/OrderPlanSttusService/getOrderPlanSttusListServc?inqryDiv=1&inqryBgnDt=202612160000&inq",
-      "finished_at": "2026-12-17 04:21"
+      "note": "raw 566 edu 108",
+      "finished_at": "2026-12-17 16:19"
     },
     {
       "search_term": "원아워",
@@ -81073,5 +81073,5 @@
       "finished_at": "2026-12-17 06:44"
     }
   ],
-  "updated_at": "2026-12-17 07:18"
+  "updated_at": "2026-12-17 16:19"
 }
