@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-19 02:02",
+ "exported_at": "2026-12-20 02:01",
  "meta": {
-  "lastImportedAt": "2026-12-19 02:02",
-  "lastSearchPeriod": "20261212~20261218",
+  "lastImportedAt": "2026-12-20 02:01",
+  "lastSearchPeriod": "20261213~20261219",
   "total": 1441,
   "bySource": {
    "contract": 554,
@@ -4986,9 +4986,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-19 02:02",
+   "last_imported_at": "2026-12-20 02:01",
    "first_imported_at": "2026-12-16 04:22",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "bid:R26BK01904930-000",
