@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-20 02:01",
+ "exported_at": "2026-12-21 02:01",
  "meta": {
-  "lastImportedAt": "2026-12-20 02:01",
-  "lastSearchPeriod": "20261213~20261219",
+  "lastImportedAt": "2026-12-21 02:01",
+  "lastSearchPeriod": "20261214~20261220",
   "total": 1441,
   "bySource": {
    "contract": 554,
@@ -12,6 +12,41 @@
   }
  },
  "records": [
+  {
+   "id": "contract:R26TA02570096",
+   "contract_no": "R26TA02570096",
+   "change_order": "00",
+   "unty_contract_no": "R26TE21144124",
+   "source": "contract",
+   "name": "2026학년도 세화고등학교 AI·디지털도구활용 과학탐구 도구 구입",
+   "institution": "제주특별자치도교육청 세화고등학교",
+   "contract_institution": "제주특별자치도교육청 세화고등학교",
+   "jurisdiction": "교육기관",
+   "counterpart": "위드랩",
+   "counterpart_bizno": "6162835822",
+   "amount": "30,000,000",
+   "date": "2026-12-18",
+   "registered_at": "2026-12-20 11:58:54",
+   "method": "수의계약",
+   "basis": "추정가격 2천만원 초과 1억원 이하 물품·용역(여성기업, 장애인기업, 사회적기업, 사회적협동조합, 자활기업, 마을기업 계약)",
+   "law": "지방계약법 (제25조제1항5호바목)",
+   "notice_no": "",
+   "link": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02570096&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+   "classification": "",
+   "category": "물품",
+   "keywords": [
+    "AI"
+   ],
+   "excluded": false,
+   "region": "제주",
+   "school_name": "세화고등학교",
+   "school_level": "고",
+   "school_category": "고등학교",
+   "is_negotiated": true,
+   "last_imported_at": "2026-12-21 02:00",
+   "first_imported_at": "2026-12-19 02:01",
+   "import_count": 2
+  },
   {
    "id": "plan:R26DD20978237",
    "source": "plan",
@@ -653,41 +688,6 @@
      "total": ""
     }
    ],
-   "last_imported_at": "2026-12-19 02:01",
-   "first_imported_at": "2026-12-19 02:01",
-   "import_count": 1
-  },
-  {
-   "id": "contract:R26TA02570096",
-   "contract_no": "R26TA02570096",
-   "change_order": "00",
-   "unty_contract_no": "R26TE21097696",
-   "source": "contract",
-   "name": "2026학년도 세화고등학교 AI·디지털도구활용 과학탐구 도구 구입",
-   "institution": "제주특별자치도교육청 세화고등학교",
-   "contract_institution": "제주특별자치도교육청 세화고등학교",
-   "jurisdiction": "교육기관",
-   "counterpart": "위드랩",
-   "counterpart_bizno": "6162835822",
-   "amount": "30,000,000",
-   "date": "2026-12-18",
-   "registered_at": "2026-12-18 11:35:17",
-   "method": "수의계약",
-   "basis": "추정가격 2천만원 초과 1억원 이하 물품·용역(여성기업, 장애인기업, 사회적기업, 사회적협동조합, 자활기업, 마을기업 계약)",
-   "law": "지방계약법 (제25조제1항5호바목)",
-   "notice_no": "",
-   "link": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02570096&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
-   "classification": "",
-   "category": "물품",
-   "keywords": [
-    "AI"
-   ],
-   "excluded": false,
-   "region": "제주",
-   "school_name": "세화고등학교",
-   "school_level": "고",
-   "school_category": "고등학교",
-   "is_negotiated": true,
    "last_imported_at": "2026-12-19 02:01",
    "first_imported_at": "2026-12-19 02:01",
    "import_count": 1
@@ -4986,9 +4986,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-20 02:01",
+   "last_imported_at": "2026-12-21 02:01",
    "first_imported_at": "2026-12-16 04:22",
-   "import_count": 5
+   "import_count": 6
   },
   {
    "id": "bid:R26BK01904930-000",
