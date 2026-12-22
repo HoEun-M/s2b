@@ -1,15 +1,69 @@
 {
- "exported_at": "2026-12-22 02:38",
+ "exported_at": "2026-12-23 02:38",
  "meta": {
-  "lastImportedAt": "2026-12-22 02:38",
-  "lastSearchPeriod": "20261208~20261221",
-  "total": 176,
+  "lastImportedAt": "2026-12-23 02:38",
+  "lastSearchPeriod": "20261209~20261222",
+  "total": 178,
   "bySource": {
-   "plan": 157,
+   "plan": 159,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026122203670",
+   "source": "plan",
+   "seq": "2026122204687",
+   "plan_no": "BJ2026122203670",
+   "name": "실시간 온라인 수업용 가상 스튜디오 프로그램(영구 라이센스) 구입",
+   "institution": "서울온라인학교",
+   "location": "서울 성동구 왕십리로",
+   "region": "서울",
+   "category": "물품",
+   "method": "수의계약",
+   "method_reason": "2천만원 이하 물품 구입",
+   "order_month": "2026-12",
+   "date": "2026-12-22",
+   "amount": "14,850,000",
+   "usage": "",
+   "spec": "AntSet 가상 스튜디오 프로그램 세트",
+   "quantity": "3 세트",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": false,
+   "school_level": "기타",
+   "school_category": "기타학교",
+   "last_imported_at": "2026-12-23 02:38",
+   "first_imported_at": "2026-12-23 02:38"
+  },
+  {
+   "id": "s2b_plan:BJ2026122203669",
+   "source": "plan",
+   "seq": "2026122204686",
+   "plan_no": "BJ2026122203669",
+   "name": "2027년 낭산초 외 12교 오수처리시설 유지관리용역",
+   "institution": "전북특별자치도익산교육지원청",
+   "location": "전북 익산시 중앙로",
+   "region": "전북",
+   "category": "일반용역",
+   "method": "수의계약",
+   "method_reason": "지방계약법 시행령 제25조 제1항 제5호",
+   "order_month": "2026-12",
+   "date": "2026-12-22",
+   "amount": "40,530,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "last_imported_at": "2026-12-23 02:38",
+   "first_imported_at": "2026-12-23 02:38"
+  },
   {
    "id": "s2b_plan:BJ2026121703668",
    "source": "plan",
@@ -34,7 +88,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-22 02:38",
+   "last_imported_at": "2026-12-23 02:38",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -63,7 +117,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-22 02:38",
+   "last_imported_at": "2026-12-23 02:38",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -90,7 +144,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-22 02:38",
+   "last_imported_at": "2026-12-23 02:38",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -117,7 +171,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-22 02:38",
+   "last_imported_at": "2026-12-23 02:38",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -144,7 +198,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-22 02:38",
+   "last_imported_at": "2026-12-23 02:38",
    "first_imported_at": "2026-12-15 02:48"
   },
   {
