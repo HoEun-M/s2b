@@ -1,15 +1,42 @@
 {
- "exported_at": "2026-12-23 02:38",
+ "exported_at": "2026-12-24 02:39",
  "meta": {
-  "lastImportedAt": "2026-12-23 02:38",
-  "lastSearchPeriod": "20261209~20261222",
-  "total": 178,
+  "lastImportedAt": "2026-12-24 02:39",
+  "lastSearchPeriod": "20261210~20261223",
+  "total": 179,
   "bySource": {
-   "plan": 159,
+   "plan": 160,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026122303671",
+   "source": "plan",
+   "seq": "2026122304688",
+   "plan_no": "BJ2026122303671",
+   "name": "2026학년도 학교도서관 도서 구입 소액수의 견적 제출 안내 공고",
+   "institution": "대구보건고등학교",
+   "location": "대구 달서구 두류남길",
+   "region": "대구",
+   "category": "물품",
+   "method": "수의계약",
+   "method_reason": "추정가격 2천만원이하 물품구매계약",
+   "order_month": "2026-12",
+   "date": "2026-12-23",
+   "amount": "9,790,900",
+   "usage": "도서관 비치용",
+   "spec": "규격서 참조",
+   "quantity": "1 식",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "고",
+   "school_category": "고등학교",
+   "last_imported_at": "2026-12-24 02:39",
+   "first_imported_at": "2026-12-24 02:39"
+  },
   {
    "id": "s2b_plan:BJ2026122203670",
    "source": "plan",
@@ -34,7 +61,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -61,7 +88,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -88,7 +115,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -117,7 +144,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -144,7 +171,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -171,7 +198,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -198,7 +225,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-23 02:38",
+   "last_imported_at": "2026-12-24 02:39",
    "first_imported_at": "2026-12-15 02:48"
   },
   {
