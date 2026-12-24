@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-24 02:39",
+ "exported_at": "2026-12-25 02:39",
  "meta": {
-  "lastImportedAt": "2026-12-24 02:39",
-  "lastSearchPeriod": "20261210~20261223",
+  "lastImportedAt": "2026-12-25 02:39",
+  "lastSearchPeriod": "20261211~20261224",
   "total": 179,
   "bySource": {
    "plan": 160,
@@ -34,7 +34,7 @@
    "excluded": true,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-24 02:39"
   },
   {
@@ -61,7 +61,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -88,7 +88,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -115,7 +115,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -144,7 +144,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -171,7 +171,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -198,7 +198,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -225,7 +225,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-24 02:39",
+   "last_imported_at": "2026-12-25 02:39",
    "first_imported_at": "2026-12-15 02:48"
   },
   {
