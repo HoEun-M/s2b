@@ -1,8 +1,8 @@
 {
- "exported_at": "2026-12-25 02:03",
+ "exported_at": "2026-12-26 02:01",
  "meta": {
-  "lastImportedAt": "2026-12-25 02:03",
-  "lastSearchPeriod": "20261218~20261224",
+  "lastImportedAt": "2026-12-26 02:01",
+  "lastSearchPeriod": "20261219~20261225",
   "total": 1565,
   "bySource": {
    "contract": 565,
@@ -12,6 +12,41 @@
   }
  },
  "records": [
+  {
+   "id": "contract:R26TA02611331",
+   "contract_no": "R26TA02611331",
+   "change_order": "00",
+   "unty_contract_no": "R26TE21460023",
+   "source": "contract",
+   "name": "2026년 제12회 인천수학축전 및 제28회 인천과학대제전 인천아시아드주경기장 잔디 구입",
+   "institution": "인천광역시교육청",
+   "contract_institution": "인천광역시교육청",
+   "jurisdiction": "지방자치단체",
+   "counterpart": "케이디티(KDT)에듀테인먼트",
+   "counterpart_bizno": "3673800852",
+   "amount": "10,000,000",
+   "date": "2026-12-24",
+   "registered_at": "2026-12-25 17:07:44",
+   "method": "수의계약",
+   "basis": "추정가격 2천만원 이하 물품 또는 용역",
+   "law": "지방계약법 (제25조제1항5호나목)",
+   "notice_no": "",
+   "link": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02611331&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
+   "classification": "",
+   "category": "물품",
+   "keywords": [
+    "수학"
+   ],
+   "excluded": false,
+   "region": "인천",
+   "school_name": "인천광역시교육청",
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "is_negotiated": true,
+   "last_imported_at": "2026-12-26 02:00",
+   "first_imported_at": "2026-12-25 02:02",
+   "import_count": 2
+  },
   {
    "id": "contract:R26TA01829269",
    "contract_no": "R26TA01829269",
@@ -178,41 +213,6 @@
    "school_level": "초",
    "school_category": "초등학교",
    "is_negotiated": false,
-   "last_imported_at": "2026-12-25 02:02",
-   "first_imported_at": "2026-12-25 02:02",
-   "import_count": 1
-  },
-  {
-   "id": "contract:R26TA02611331",
-   "contract_no": "R26TA02611331",
-   "change_order": "00",
-   "unty_contract_no": "R26TE21393972",
-   "source": "contract",
-   "name": "2026년 제12회 인천수학축전 및 제28회 인천과학대제전 인천아시아드주경기장 잔디 구입",
-   "institution": "인천광역시교육청",
-   "contract_institution": "인천광역시교육청",
-   "jurisdiction": "지방자치단체",
-   "counterpart": "케이디티(KDT)에듀테인먼트",
-   "counterpart_bizno": "3673800852",
-   "amount": "10,000,000",
-   "date": "2026-12-24",
-   "registered_at": "2026-12-24 14:43:48",
-   "method": "수의계약",
-   "basis": "추정가격 2천만원 이하 물품 또는 용역",
-   "law": "지방계약법 (제25조제1항5호나목)",
-   "notice_no": "",
-   "link": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02611331&ctrtChgOrd=00&prcmBsneSeCd=조070001&srchName=ctrtCrst&openUrl=Y",
-   "classification": "",
-   "category": "물품",
-   "keywords": [
-    "수학"
-   ],
-   "excluded": false,
-   "region": "인천",
-   "school_name": "인천광역시교육청",
-   "school_level": "기타",
-   "school_category": "기타기관",
-   "is_negotiated": true,
    "last_imported_at": "2026-12-25 02:02",
    "first_imported_at": "2026-12-25 02:02",
    "import_count": 1
@@ -907,9 +907,9 @@
    "school_category": "기타기관",
    "is_negotiated": false,
    "public_org": true,
-   "last_imported_at": "2026-12-25 02:03",
+   "last_imported_at": "2026-12-26 02:01",
    "first_imported_at": "2026-12-25 02:03",
-   "import_count": 1
+   "import_count": 2
   },
   {
    "id": "bid:R26BK01923368-000",
@@ -4045,9 +4045,9 @@
    "school_category": "기타기관",
    "is_negotiated": true,
    "public_org": true,
-   "last_imported_at": "2026-12-25 02:03",
+   "last_imported_at": "2026-12-26 02:01",
    "first_imported_at": "2026-12-22 02:02",
-   "import_count": 4
+   "import_count": 5
   },
   {
    "id": "bid:R26BK01916561-000",
