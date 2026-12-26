@@ -1,15 +1,123 @@
 {
- "exported_at": "2026-12-26 02:37",
+ "exported_at": "2026-12-27 02:38",
  "meta": {
-  "lastImportedAt": "2026-12-26 02:37",
-  "lastSearchPeriod": "20261212~20261225",
-  "total": 179,
+  "lastImportedAt": "2026-12-27 02:38",
+  "lastSearchPeriod": "20261213~20261226",
+  "total": 183,
   "bySource": {
-   "plan": 160,
+   "plan": 164,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026122603675",
+   "source": "plan",
+   "seq": "2026122604692",
+   "plan_no": "BJ2026122603675",
+   "name": "2027년 소방 안전관리대행 용역",
+   "institution": "광장종합사회복지관",
+   "location": "서울 광진구 아차산로66길",
+   "region": "서울",
+   "category": "일반용역",
+   "method": "수의계약",
+   "method_reason": "「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제30조제1항제2호",
+   "order_month": "2026-12",
+   "date": "2026-12-26",
+   "amount": "2,376,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "last_imported_at": "2026-12-27 02:38",
+   "first_imported_at": "2026-12-27 02:38"
+  },
+  {
+   "id": "s2b_plan:BJ2026122603674",
+   "source": "plan",
+   "seq": "2026122604691",
+   "plan_no": "BJ2026122603674",
+   "name": "2027년 승강기 유지관리 용역",
+   "institution": "광장종합사회복지관",
+   "location": "서울 광진구 아차산로66길",
+   "region": "서울",
+   "category": "일반용역",
+   "method": "수의계약",
+   "method_reason": "「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제25조제1항제4호바목",
+   "order_month": "2026-12",
+   "date": "2026-12-26",
+   "amount": "2,904,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "last_imported_at": "2026-12-27 02:38",
+   "first_imported_at": "2026-12-27 02:38"
+  },
+  {
+   "id": "s2b_plan:BJ2026122603673",
+   "source": "plan",
+   "seq": "2026122604690",
+   "plan_no": "BJ2026122603673",
+   "name": "2027년 전기 안전관리대행 용역",
+   "institution": "광장종합사회복지관",
+   "location": "서울 광진구 아차산로66길",
+   "region": "서울",
+   "category": "일반용역",
+   "method": "수의계약",
+   "method_reason": "「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제30조제1항제2호",
+   "order_month": "2026-12",
+   "date": "2026-12-26",
+   "amount": "1,452,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "last_imported_at": "2026-12-27 02:38",
+   "first_imported_at": "2026-12-27 02:38"
+  },
+  {
+   "id": "s2b_plan:BJ2026122603672",
+   "source": "plan",
+   "seq": "2026122604689",
+   "plan_no": "BJ2026122603672",
+   "name": "2027년 냉난방기 세척 및 유지보수 용역",
+   "institution": "광장종합사회복지관",
+   "location": "서울 광진구 아차산로66길",
+   "region": "서울",
+   "category": "일반용역",
+   "method": "수의계약",
+   "method_reason": "「지방자치단체를 당사자로 하는 계약에 관한 법률 시행령」 제30조제1항제2호",
+   "order_month": "2026-12",
+   "date": "2026-12-26",
+   "amount": "3,228,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타기관",
+   "last_imported_at": "2026-12-27 02:38",
+   "first_imported_at": "2026-12-27 02:38"
+  },
   {
    "id": "s2b_plan:BJ2026122303671",
    "source": "plan",
@@ -34,7 +142,7 @@
    "excluded": true,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-24 02:39"
   },
   {
@@ -61,7 +169,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -88,7 +196,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -115,7 +223,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -144,7 +252,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -171,7 +279,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -198,7 +306,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -225,7 +333,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-26 02:37",
+   "last_imported_at": "2026-12-27 02:38",
    "first_imported_at": "2026-12-15 02:48"
   },
   {
