@@ -1,15 +1,42 @@
 {
- "exported_at": "2026-12-28 02:37",
+ "exported_at": "2026-12-29 02:39",
  "meta": {
-  "lastImportedAt": "2026-12-28 02:37",
-  "lastSearchPeriod": "20261214~20261227",
-  "total": 183,
+  "lastImportedAt": "2026-12-29 02:39",
+  "lastSearchPeriod": "20261215~20261228",
+  "total": 184,
   "bySource": {
-   "plan": 164,
+   "plan": 165,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026122803676",
+   "source": "plan",
+   "seq": "2026122804693",
+   "plan_no": "BJ2026122803676",
+   "name": "2026년 야구부 동계전지 훈련 숙식비",
+   "institution": "강원고등학교",
+   "location": "강원 춘천시 동면 장학길",
+   "region": "강원",
+   "category": "일반용역",
+   "method": "제한경쟁",
+   "method_reason": "",
+   "order_month": "2027-01",
+   "date": "2026-12-28",
+   "amount": "67,260,000",
+   "usage": "",
+   "spec": "",
+   "quantity": "",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [],
+   "excluded": false,
+   "school_level": "고",
+   "school_category": "고등학교",
+   "last_imported_at": "2026-12-29 02:39",
+   "first_imported_at": "2026-12-29 02:39"
+  },
   {
    "id": "s2b_plan:BJ2026122603675",
    "source": "plan",
@@ -34,7 +61,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -61,7 +88,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -88,7 +115,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -115,7 +142,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -142,7 +169,7 @@
    "excluded": true,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-24 02:39"
   },
   {
@@ -169,7 +196,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -196,7 +223,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -223,7 +250,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -252,7 +279,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -279,7 +306,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
@@ -306,7 +333,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-28 02:37",
+   "last_imported_at": "2026-12-29 02:39",
    "first_imported_at": "2026-12-17 07:22"
   },
   {
