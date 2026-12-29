@@ -24,11 +24,14 @@ KEYWORDS = [
     "에듀테크", "AI", "독해",
     "스쿨플랫", "매쓰플랫", "마타", "비상교육", "옥수수", "원아워", "지니아",
     "늘봄",
+    # 도서관·기관이 구독하는 학습 서비스 (2026-12-29 추가). 제품 이름 + 도서관 공고에 쓰는 일반 표현.
+    "밀크T", "밀크티", "리딩게이트", "Literacy Pro", "리터러시 프로", "EBS",
+    "전자도서관", "전자자료", "전자콘텐츠", "온라인강좌", "온라인 강좌", "온라인강의", "온라인 강의", "온라인콘텐츠", "온라인 콘텐츠",
 ]
 # S2B 검색은 계약명 부분 문자열 검색이라 상위어 한 번이면 하위어 결과가 전부 포함된다
 # (누적 데이터 검증: 토도수학 176/177, 토도영어 27/27건이 수학/영어 검색으로도 수집됨).
 # 아래는 키워드는 아니지만 여러 키워드를 한 번에 덮는 좁은 검색어. 매칭은 로컬에서 KEYWORDS로 판정한다.
-EXTRA_SEARCH_TERMS = ["천재", "토도"]
+EXTRA_SEARCH_TERMS = ["천재", "토도", "밀크", "리딩", "전자", "온라인"]
 EXCLUDE_WORDS = [
     "거치대", "건설", "경연대회", "공사", "공연", "공책",
     "교구", "교재", "급식", "기기", "기자재", "기숙사",
@@ -49,6 +52,10 @@ EXCLUDE_WORDS = [
     "청소기", "세탁기", "건조기", "공기청정기", "가습기", "식기세척기", "제습기", "전자레인지", "정수기", "음식물처리기",
     # (선풍기는 넣지 않는다: "챗GPT로 만드는 아두이노 인공지능 코딩 선풍기" 같은 코딩 교구가 함께 빠진다)
 ]
+# 도서관이 구독하는 전자자료 가운데 학습 서비스가 아닌 것: 전자책·오디오북·잡지·신문, 학술 자료, 영상(OTT·VOD)·음악·웹툰
+LIBRARY_NON_LEARNING_WORDS = ["전자책", "오디오북", "잡지", "학술", "저널", "데이터베이스", "DB", "신문", "간행물", "논문", "스칼라", "스콜라", "article",
+                              "국외", "해외", "OTT", "VOD", "웨이브", "스트리밍", "음악", "BGM", "웹툰", "보이스툰", "영화", "EBSCO"]
+ONLINE_LECTURE_PRODUCTION_WORDS = ["촬영", "스튜디오", "녹화", "개발", "장비", "강의용", "웹캠", "카메라", "화상기", "헤드셋", "연수"]
 # 특정 키워드로만 걸린 계약명에서 뺄 단어 (다른 키워드가 함께 매칭되면 그 키워드로 채택한다).
 KEYWORD_EXCLUDES = {
     "비상교육": ["교과서", "문제집", "수세미", "3M"],
@@ -56,6 +63,19 @@ KEYWORD_EXCLUDES = {
     "비상교육 옥수수": ["교과서", "문제집", "수세미", "3M"],
     "홈런": ["홈런볼"],
     "마타": ["오토마타", "마타스튜디오"],
+    # 도서관 전자자료 가운데 학습 서비스가 아닌 것(전자책·오디오북·전자잡지·학술 DB)과 전자도서관 시스템 관리 (2026-12-29)
+    "전자도서관": LIBRARY_NON_LEARNING_WORDS + ["시스템", "솔루션", "유지보수", "유지관리", "홈페이지", "장비", "서버"],
+    "전자자료": LIBRARY_NON_LEARNING_WORDS,
+    "전자콘텐츠": LIBRARY_NON_LEARNING_WORDS,
+    "온라인콘텐츠": LIBRARY_NON_LEARNING_WORDS,
+    "온라인 콘텐츠": LIBRARY_NON_LEARNING_WORDS,
+    # 온라인 강의를 사는 것이 아니라 찍는 것 (촬영 장비·스튜디오·콘텐츠 개발), 온라인강의용 웹캠·실물화상기, 교원 연수
+    "온라인강좌": ONLINE_LECTURE_PRODUCTION_WORDS,
+    "온라인 강좌": ONLINE_LECTURE_PRODUCTION_WORDS,
+    "온라인강의": ONLINE_LECTURE_PRODUCTION_WORDS,
+    "온라인 강의": ONLINE_LECTURE_PRODUCTION_WORDS,
+    # "리터러시 프로그램"(AI 리터러시 프로그램 운영 등)은 Literacy Pro가 아니다
+    "리터러시 프로": ["리터러시 프로그램"],
 }
 # 교육 시장과 무관해서 계약을 받지 않는 발주 기관 (기관명에 이 글자가 들어 있으면). 2026-11-24 목록 확인 후 추가.
 #   - 연구소·중앙부처·기타 기관: AI 서버·연구용 모델·내부 업무 시스템 계약
@@ -79,7 +99,12 @@ def is_excluded_institution(institution):
 # 이 단어가 계약명에 하나라도 있어야 해당 키워드로 인정한다 (옥수수차·옥수수콘 같은 식품 계약 차단).
 KEYWORD_REQUIRES = {
     "옥수수": ["비상", "프로그램", "에듀테크", "학습", "수학", "구독", "이용", "사용"],
+    # EBS는 교재(만점왕·수능특강) 계약이 대부분이다. 온라인 서비스(EBS play+, 프리미엄 이용권 등)를 사는 것만 받는다 (2026-12-29)
+    "EBS": ["play", "Play", "PLAY", "플레이", "구독", "이용권", "온라인", "프리미엄", "콘텐츠", "컨텐츠"],
+    # 밀크티는 음료(카누 밀크티 등)가 같이 걸린다. 학습 서비스로 보이는 말이 있어야 받는다 (2026-12-29)
+    "밀크티": ["천재", "학습", "초등", "중학", "구독", "이용권", "수강", "프로그램", "코스웨어", "AI"],
 }
+KEYWORD_EXCLUDES["EBS"] = ["뉴스", "EBSCO"]   # "EBS 뉴스콘텐츠 제공 계약", 학술 DB EBSCO
 
 BASE_URL = "https://www.s2b.kr"
 LIST_URL = BASE_URL + "/S2BNCustomer/tcmo001.do"
@@ -448,21 +473,67 @@ ALWAYS_EXCLUDE_RE = re.compile(
     r"|개인정보 ?영향 ?평가")
 
 
+# 도서관이 구독하는 학습 서비스 (2026-12-29). 제외어 "도서"·"도서관"은 도서 구입·도서관 시설 계약을 빼려고 둔 것인데,
+# "○○도서관 온라인 학습 콘텐츠(밀크T) 구독", "전자도서관 전자자료(온라인강좌) 구독 용역"까지 같이 빠진다.
+# 도서관 건으로 보이고(LIBRARY_CONTEXT_RE: 도서관, 또는 도서관·교육문화관이 쓰는 전자자료·온라인 콘텐츠) 학습 서비스 표현이 있으면 "도서관"과 "용역"은 제외어로 보지 않는다 (나머지 제외어는 그대로).
+# 강사·업체가 와서 하는 프로그램 운영(운영 용역·위탁·강사)은 그대로 제외한다.
+#   - 분명한 표현(제품 이름, 온라인 강좌·학습 콘텐츠·어학 등)은 그것만으로 인정하고,
+#   - 두루뭉술한 표현(전자자료·전자콘텐츠·온라인 콘텐츠·구독형, 영어 ○○ 프로그램·구독)은
+#     전자책·오디오북·잡지·학술 자료·OTT·음악(LIBRARY_NON_LEARNING_WORDS)이 아닐 때만 인정한다.
+LIBRARY_CONTEXT_RE = re.compile(r"도서관|전자 ?자료|전자 ?(콘텐츠|컨텐츠)|온라인 ?(콘텐츠|컨텐츠)")
+LIBRARY_OPERATED_RE = re.compile(r"운영 ?용역|위탁|강사")
+LIBRARY_LEARNING_RE = re.compile(
+    r"밀크 ?T|밀크티|리딩게이트|Reading ?Gate|리딩앤|스마트올|Literacy ?Pro|리터러시 ?프로(?!그램)|(?<![A-Za-z])EBS(?!CO)|홈런|코스웨어|에듀테크"
+    r"|온라인 ?(강좌|강의|학습|교육)|이러닝|e-?러닝|학습 ?(콘텐츠|컨텐츠|콘덴츠|서비스|프로그램|플랫폼)|어학", re.I)
+LIBRARY_GENERIC_RE = re.compile(
+    r"전자 ?자료|전자 ?(콘텐츠|컨텐츠)|온라인 ?(콘텐츠|컨텐츠)|구독형"
+    r"|(영어|리딩|문해력).{0,12}(프로그램|서비스|콘텐츠|컨텐츠|플랫폼|진단|구독|이용권)")
+LIBRARY_NON_LEARNING_RE = re.compile(
+    "|".join(re.escape(word) for word in LIBRARY_NON_LEARNING_WORDS if word != "DB") + r"|(?<![A-Za-z])DB(?![A-Za-z])", re.I)
+
+
+# 방과후학교·늘봄학교 프로그램을 강사·업체에 맡기는 운영 용역 (2026-12-29). 나라장터 입찰공고·발주계획·낙찰의 절반이 이것이라 받지 않는다.
+#   "2027학년도 ○○초 늘봄학교 프로그램 위탁운영 용역", "방과후학교 원어민영어교실 프로그램 위탁운영 용역",
+#   "늘봄학교(초등방과후 도담도담) 프로그램 운영 위탁기관 선정"
+# 코스웨어·온라인 학습·구독처럼 제품을 사는 것이 분명하면 남기고, 운영 물품·교구 구입도 남긴다.
+# 공고(나라장터 입찰공고·발주계획·낙찰, 학교장터 입찰공고·발주계획)에만 쓴다. 계약은 기존 계약 규칙(프로그램 운영 위탁 제외 등)이 따로 본다
+# — 계약에 쓰면 "늘봄 특화프로그램운영 아이스크림홈런 계약" 같은 코스웨어 구매가 같이 빠진다.
+AFTERSCHOOL_RE = re.compile(r"방과 ?후|늘봄")
+AFTERSCHOOL_OPERATE_RE = re.compile(r"용역|위탁|(업체|기관) ?선정|운영(?!.{0,12}(물품|용품|재료|교구|교재|자료|비품|기자재|구입|구매))")
+AFTERSCHOOL_KEEP_RE = re.compile(r"코스웨어|에듀테크|플랫폼|온라인|구독|이용권|라이선스|라이센스|소프트웨어|콘텐츠|컨텐츠")
+
+
+def is_afterschool_service(name):
+    text = name or ""
+    return bool(AFTERSCHOOL_RE.search(text) and AFTERSCHOOL_OPERATE_RE.search(text) and not AFTERSCHOOL_KEEP_RE.search(text))
+
+
+def is_library_learning(name):
+    text = name or ""
+    if LIBRARY_LEARNING_RE.search(text):
+        return True
+    return bool(LIBRARY_GENERIC_RE.search(text)) and not LIBRARY_NON_LEARNING_RE.search(text)
+
+
 def is_excluded_contract_name(contract_name):
     text = contract_name or ""
-    if any(exclude in text for exclude in EXCLUDE_WORDS):
+    exclude_text = text
+    if LIBRARY_CONTEXT_RE.search(text) and is_library_learning(text) and not LIBRARY_OPERATED_RE.search(text):
+        exclude_text = text.replace("도서관", " ").replace("용역", " ")
+    if any(exclude in exclude_text for exclude in EXCLUDE_WORDS):
         return True
     if ALWAYS_EXCLUDE_RE.search(text):
         return True
     matched = [keyword for keyword in KEYWORDS if keyword in text]
+    return bool(matched) and all(keyword_blocked(keyword, text) for keyword in matched)
 
-    def keyword_blocked(keyword):
-        if any(word in text for word in KEYWORD_EXCLUDES.get(keyword, ())):
-            return True
-        required = KEYWORD_REQUIRES.get(keyword)
-        return bool(required) and not any(word in text for word in required)
 
-    return bool(matched) and all(keyword_blocked(keyword) for keyword in matched)
+def keyword_blocked(keyword, text):
+    # 이 키워드로는 인정하지 않는 계약명인지 (KEYWORD_EXCLUDES의 낱말이 있거나 KEYWORD_REQUIRES의 낱말이 하나도 없다)
+    if any(word in text for word in KEYWORD_EXCLUDES.get(keyword, ())):
+        return True
+    required = KEYWORD_REQUIRES.get(keyword)
+    return bool(required) and not any(word in text for word in required)
 
 
 def parse_page(html_bytes):
@@ -547,7 +618,8 @@ def plan_search_terms(keywords):
 
 
 def tag_keywords(contract_name):
-    return [keyword for keyword in KEYWORDS if keyword in contract_name]
+    # 인정하지 않는 키워드(홈런볼의 "홈런", 음료 밀크티, "리터러시 프로그램"의 "리터러시 프로" 등)는 태그로 붙이지 않는다 (2026-12-29)
+    return [keyword for keyword in KEYWORDS if keyword in contract_name and not keyword_blocked(keyword, contract_name)]
 
 
 def filter_records(records, covers, backfill_terms=None):
@@ -1867,7 +1939,7 @@ VENDOR_COURSEWARE_AIDT_KEYWORDS = ("AIDT", "디지털 교육자료", "디지털�
 # ---------------------------------------------------------------------------
 PURCHASE_TYPES = [
     {"key": "aidt", "label": "AI디지털 교육자료 (AIDT)", "keywords": ["AIDT", "디지털 교육자료", "디지털교육자료", "AI디지털교과서", "AI 디지털 교과서", "발행사 AIDT"]},
-    {"key": "courseware", "label": "코스웨어", "keywords": ["코들", "Codle", "초코팝", "초코클래스", "달달", "옥수수", "홈런", "아이스크림홈런", "밀크티", "스마트올", "엘리하이", "자작자작", "클래스팅", "클래스팅 AI", "토도수학", "알공 수학", "똑똑수학탐험대", "토도한글", "러니", "레서", "매일국어T", "리드", "토도영어", "알공 영어", "쿠키영어", "리딩앤", "리딩게이트", "리딩오션", "원아워", "영어독후활동프로그램", "코드모스", "엘리스스쿨", "엘리스 LXP", "플랭", "플랭스쿨", "스쿨런", "두드림", "AI 코스웨어", "코스웨어", "지니아튜터", "매쓰홀릭", "매쓰홀릭T", "스쿨플랫", "매쓰플랫", "수학대왕", "기출탭탭", "일프로연산", "문제은행", "진단평가", "학력진단", "단원평가", "리드 인공지능 문해력 진단", "수학 학습 프로그램", "평가지원", "평가", "아이글", "AiGLE", "밀크T", "홀링", "Ai영어쌤", "2MEU", "온라인 학습콘텐츠"]},
+    {"key": "courseware", "label": "코스웨어", "keywords": ["코들", "Codle", "초코팝", "초코클래스", "달달", "옥수수", "홈런", "아이스크림홈런", "밀크티", "스마트올", "엘리하이", "자작자작", "클래스팅", "클래스팅 AI", "토도수학", "알공 수학", "똑똑수학탐험대", "토도한글", "러니", "레서", "매일국어T", "리드", "토도영어", "알공 영어", "쿠키영어", "리딩앤", "리딩게이트", "리딩오션", "원아워", "영어독후활동프로그램", "코드모스", "엘리스스쿨", "엘리스 LXP", "플랭", "플랭스쿨", "스쿨런", "두드림", "AI 코스웨어", "코스웨어", "지니아튜터", "매쓰홀릭", "매쓰홀릭T", "스쿨플랫", "매쓰플랫", "수학대왕", "기출탭탭", "일프로연산", "문제은행", "진단평가", "학력진단", "단원평가", "리드 인공지능 문해력 진단", "수학 학습 프로그램", "평가지원", "평가", "아이글", "AiGLE", "밀크T", "홀링", "Ai영어쌤", "2MEU", "온라인 학습콘텐츠", "Literacy Pro", "EBS play", "EBS 플레이", "EBS 프리미엄", "EBS 초등프리미엄", "EBS 중학프리미엄", "EBS 학교 단체", "EBS 단체", "온라인 강의", "온라인 강좌"]},
     {"key": "teacherAi", "label": "교사업무지원 AI", "keywords": ["마이클", "MyClass", "My Class", "이음AI", "이음 AI", "AI 구독", "AI구독", "인라인AI", "인라인 AI", "InlineAI", "Inline AI", "유튜브", "YouTube", "GPT", "지피티", "챗지피티", "클로드", "Claude", "제미나이", "Gemini", "캡컷", "CapCut", "진로진학상담", "수파베이스", "Supabase", "supabase", "커서", "Cursor", "Google AI Pro", "구글 AI", "Grok", "퍼플렉시티", "Perplexity", "구글원", "구글 원", "Google One", "마누스", "Manus", "하마룸", "헬피챗", "링크원"]},
     {"key": "tool", "label": "수업도구", "keywords": ["젠스파크", "Genspark", "학습지원", "Zoom", "줌", "Vrew", "vrew", "브루", "캔바", "Canva", "미리캔버스", "젭", "ZEP", "카훗", "Kahoot", "북크리에이터", "패들렛", "Padlet", "감마", "Gamma", "수노", "Suno", "뤼튼", "노션", "Notion", "띵커벨", "퀴즈앤", "클래스카드", "퀴즈렛", "다했니", "슬라이도", "망고보드", "투닝", "스픽", "Speak", "일레븐랩스", "ElevenLabs", "런웨이", "Runway", "미드저니", "Midjourney", "교우관계", "화상영어", "메타버스", "클링AI", "클링", "공학도구", "심스페이스", "마음일기", "AI대화", "감정사전", "마음관리", "라포라포", "냅킨AI", "냅킨 AI", "아트봉봉", "힉스필드", "히그스필드", "스카이워크", "Snorkl", "스노클"]},
     {"key": "hardware", "label": "하드웨어·디바이스", "keywords": ["태블릿", "태블릿PC", "태블릿 PC", "태블릿컴퓨터", "태블릿 컴퓨터", "테블릿", "테블릿PC", "테블릿 PC", "노트북", "전자칠판", "충전함", "실물화상기", "실물 화상기", "크롬북", "아이패드", "거치대", "갤럭시탭", "갤럭시 탭", "S10FE", "S11", "키보드", "마우스", "카메라", "웹캠", "모니터", "스마트기기", "디바이스", "비스포크", "무선청소기", "청소기", "AI제트", "청정스테이션", "텔레비전", "냉장고", "스피커", "스마트플러그"]},

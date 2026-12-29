@@ -56,7 +56,8 @@ SOURCES = {
 }
 SOURCE_ORDER = ("contract", "bid", "award", "plan")   # 저장되는 레코드 종류 (g2b.html 탭·집계)
 FETCH_ORDER = SOURCE_ORDER + ("bid_pub", "award_pub")   # 기본으로 받는 순서
-PUBLIC_NAME_KEYWORDS = ("학습", "이러닝", "에듀테크", "코스웨어", "교육콘텐츠", "기초학력")
+# "도서관"·"구독"·"온라인"은 도서관이 구독하는 학습 서비스를 찾으려고 넣었다 (2026-12-29). 세 낱말 합쳐 한 주에 150건쯤이라 호출은 낱말당 1회다.
+PUBLIC_NAME_KEYWORDS = ("학습", "이러닝", "에듀테크", "코스웨어", "교육콘텐츠", "기초학력", "도서관", "구독", "온라인")
 PUBLIC_CATEGORIES = ("물품", "용역")
 # 지자체·공공기관 공고 중 초중고 학습 사업만 남긴다. 공고명 검색 결과에는 AI 학습데이터·NCS 학습모듈·평생학습,
 # 공무원·직원 이러닝(인재개발원·연수원) 같은 성인 교육이 훨씬 많다.
@@ -68,6 +69,10 @@ PUBLIC_STUDENT_CONTEXT = re.compile(r"초등|중학|고등|초\s*[·ㆍ.,]\s*중
 PUBLIC_NOISE_PATTERN = re.compile(r"학습\s*데이터|학습용|NCS|평생\s*학습|모델\s*학습|머신\s*러닝|딥\s*러닝|직업\s*능력|체험\s*학습|현장\s*학습|"
                                   r"버스|박람회|축제|행사|숙식|공무원|직원|직무|법정|종사자|임직원|해외\s*연수|부스|시공|장병|석면|주차|시설\s*관리|복합기|공원|카메라|통역|원가|인증", re.I)
 PUBLIC_INSTITUTION_EXCLUDE = ("대학", "과학기술원", "산학협력단", "폴리텍", "평생", "인재개발원", "연수원", "공무원")
+# 지자체·공공 도서관이 구독하는 학습 서비스 (2026-12-29): "○○도서관 온라인 학습 콘텐츠 구독", "전자도서관 전자자료(온라인강좌) 구독".
+# 기관명이나 공고명에 도서관이 있고 학습 서비스 표현(local.is_library_learning)이 있으면 남긴다.
+# 도서관 시스템 유지보수·구축, 상호대차·청소 같은 운영 용역은 뺀다. 전자책·오디오북·전자잡지·학술 DB 구독은 is_library_learning이 거른다.
+PUBLIC_LIBRARY_NOISE = re.compile(r"유지\s*보수|유지\s*관리|시스템|솔루션|구축|상호\s*대차|청소|공사|설계|장비|기자재|리모델링|전시|제작|개발")
 
 
 def is_public_edu(name, *institutions):
@@ -80,6 +85,8 @@ def is_public_edu(name, *institutions):
     if local.ALWAYS_EXCLUDE_RE.search(text) or local.CONTRACT_EVENT_EXCLUDE_RE.search(text):
         return False
     if PUBLIC_EDU_STRONG.search(text):
+        return True
+    if "도서관" in text + " " + " ".join(str(i or "") for i in institutions) and local.is_library_learning(text) and not PUBLIC_LIBRARY_NOISE.search(text):
         return True
     return bool(PUBLIC_EDU_WEAK.search(text) and PUBLIC_STUDENT_CONTEXT.search(text))
 
@@ -592,6 +599,8 @@ def select_records(raw_items, source, category, all_edu=False, day=None):
     # 하드웨어 등 제외어(excluded)도 지자체·공공 건에는 쓰지 않는다 (예: 포천시 "학습돌봄 전용기기 구입" — 콘텐츠와 함께 사는 기기)
     kept = [record for record in edu_records if (record["keywords"] or record.get("public_org")) and (record.get("public_org") or not record["excluded"])]
     kept = [record for record in kept if not NOTICE_EXCLUDE_RE.search(record["name"])]
+    # 방과후학교·늘봄학교 프로그램 운영 용역은 받지 않는다 (입찰공고·발주계획·낙찰. 계약은 계약 규칙이 따로 본다) (2026-12-29)
+    kept = [record for record in kept if record.get("source") == "contract" or not local.is_afterschool_service(record["name"])]
     # 교육 시장과 무관한 기관(연구소·중앙부처 등)의 계약은 받지 않는다 (입찰공고·발주계획은 그대로)
     kept = [record for record in kept if not (record.get("source") == "contract" and local.is_excluded_institution(
         (record.get("institution") or "") + " " + (record.get("contract_institution") or "")))]
