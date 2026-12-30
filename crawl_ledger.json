@@ -1045,6 +1045,18 @@
       "finished_at": "2026-12-30 02:28"
     },
     {
+      "search_term": "1HOUR",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:28"
+    },
+    {
       "search_term": "AI",
       "kind": "normal",
       "from": "20260201",
@@ -2257,6 +2269,18 @@
       "finished_at": "2026-12-30 02:31"
     },
     {
+      "search_term": "AI",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 231,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:31"
+    },
+    {
       "search_term": "EBS",
       "kind": "normal",
       "from": "20260201",
@@ -2413,6 +2437,18 @@
       "finished_at": "2026-12-30 02:41"
     },
     {
+      "search_term": "EBS",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:42"
+    },
+    {
       "search_term": "Literacy Pro",
       "kind": "normal",
       "from": "20260201",
@@ -2567,6 +2603,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:39"
+    },
+    {
+      "search_term": "Literacy Pro",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:39"
     },
     {
       "search_term": "공사",
@@ -15553,6 +15601,42 @@
       "finished_at": "2026-12-30 02:03"
     },
     {
+      "search_term": "공사",
+      "kind": "g2b:bid",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 132 edu 132",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:award_reg",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 545 edu 167",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "공사",
+      "kind": "g2b:plan",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 4,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 545 edu 59",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
       "search_term": "교과보충",
       "kind": "normal",
       "from": "20260201",
@@ -16595,6 +16679,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:09"
+    },
+    {
+      "search_term": "교과보충",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:09"
     },
     {
       "search_term": "국어",
@@ -17797,6 +17893,18 @@
       "finished_at": "2026-12-30 02:05"
     },
     {
+      "search_term": "국어",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:05"
+    },
+    {
       "search_term": "기초학력",
       "kind": "normal",
       "from": "20260201",
@@ -18839,6 +18947,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:08"
+    },
+    {
+      "search_term": "기초학력",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:08"
     },
     {
       "search_term": "기출탭탭",
@@ -19885,6 +20005,18 @@
       "finished_at": "2026-12-30 02:20"
     },
     {
+      "search_term": "기출탭탭",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:20"
+    },
+    {
       "search_term": "늘봄",
       "kind": "normal",
       "from": "20261101",
@@ -20495,6 +20627,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:38"
+    },
+    {
+      "search_term": "늘봄",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 18,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:38"
     },
     {
       "search_term": "달달",
@@ -21539,6 +21683,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:15"
+    },
+    {
+      "search_term": "달달",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:15"
     },
     {
       "search_term": "독해",
@@ -22645,6 +22801,18 @@
       "finished_at": "2026-12-30 02:32"
     },
     {
+      "search_term": "독해",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:32"
+    },
+    {
       "search_term": "두드림",
       "kind": "normal",
       "from": "20260201",
@@ -23689,6 +23857,18 @@
       "finished_at": "2026-12-30 02:10"
     },
     {
+      "search_term": "두드림",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:10"
+    },
+    {
       "search_term": "리딩게이트",
       "kind": "normal",
       "from": "20260201",
@@ -23843,6 +24023,18 @@
       "mode": "requests-excel",
       "note": "via 리딩",
       "finished_at": "2026-12-30 02:22"
+    },
+    {
+      "search_term": "리딩게이트",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "via 리딩",
+      "finished_at": "2026-12-31 02:22"
     },
     {
       "search_term": "리딩앤",
@@ -24889,6 +25081,18 @@
       "finished_at": "2026-12-30 02:22"
     },
     {
+      "search_term": "리딩앤",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "via 리딩",
+      "finished_at": "2026-12-31 02:22"
+    },
+    {
       "search_term": "리터러시 프로",
       "kind": "normal",
       "from": "20260201",
@@ -25043,6 +25247,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:40"
+    },
+    {
+      "search_term": "리터러시 프로",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:40"
     },
     {
       "search_term": "마타",
@@ -26149,6 +26365,18 @@
       "finished_at": "2026-12-30 02:35"
     },
     {
+      "search_term": "마타",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:36"
+    },
+    {
       "search_term": "매쓰플랫",
       "kind": "normal",
       "from": "20260201",
@@ -27251,6 +27479,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:34"
+    },
+    {
+      "search_term": "매쓰플랫",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:34"
     },
     {
       "search_term": "물품",
@@ -45434,6 +45674,30 @@
     },
     {
       "search_term": "물품",
+      "kind": "g2b:bid_pub",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 9,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 27 edu 0",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_pub",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 9,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 17 edu 0",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "물품",
       "kind": "g2b:contract",
       "from": "20261225",
       "to": "20261225",
@@ -45671,6 +45935,54 @@
       "mode": "api",
       "note": "raw 207 edu 29",
       "finished_at": "2026-12-30 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:contract",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 5,
+      "records": 6,
+      "mode": "api",
+      "note": "raw 4138 edu 993",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:bid",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 59 edu 59",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:award_reg",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 356 edu 62",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "물품",
+      "kind": "g2b:plan",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 4,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 231 edu 37",
+      "finished_at": "2026-12-31 02:03"
     },
     {
       "search_term": "미래엔",
@@ -46717,6 +47029,18 @@
       "finished_at": "2026-12-30 02:12"
     },
     {
+      "search_term": "미래엔",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:12"
+    },
+    {
       "search_term": "밀크T",
       "kind": "normal",
       "from": "20260201",
@@ -46873,6 +47197,18 @@
       "finished_at": "2026-12-30 02:39"
     },
     {
+      "search_term": "밀크T",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 밀크",
+      "finished_at": "2026-12-31 02:38"
+    },
+    {
       "search_term": "밀크티",
       "kind": "normal",
       "from": "20260201",
@@ -47027,6 +47363,18 @@
       "mode": "requests-excel",
       "note": "via 밀크",
       "finished_at": "2026-12-30 02:39"
+    },
+    {
+      "search_term": "밀크티",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 밀크",
+      "finished_at": "2026-12-31 02:38"
     },
     {
       "search_term": "비상교육",
@@ -48145,6 +48493,18 @@
       "finished_at": "2026-12-30 02:16"
     },
     {
+      "search_term": "비상교육",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:16"
+    },
+    {
       "search_term": "비상교육 옥수수",
       "kind": "normal",
       "from": "20260201",
@@ -49187,6 +49547,18 @@
       "mode": "requests-excel",
       "note": "via 옥수수",
       "finished_at": "2026-12-30 02:17"
+    },
+    {
+      "search_term": "비상교육 옥수수",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "via 옥수수",
+      "finished_at": "2026-12-31 02:17"
     },
     {
       "search_term": "수학",
@@ -50401,6 +50773,18 @@
       "finished_at": "2026-12-30 02:06"
     },
     {
+      "search_term": "수학",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 21,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:06"
+    },
+    {
       "search_term": "수학대장",
       "kind": "normal",
       "from": "20260201",
@@ -51443,6 +51827,18 @@
       "mode": "requests-excel",
       "note": "via 수학",
       "finished_at": "2026-12-30 02:06"
+    },
+    {
+      "search_term": "수학대장",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 21,
+      "mode": "requests-excel",
+      "note": "via 수학",
+      "finished_at": "2026-12-31 02:06"
     },
     {
       "search_term": "스마트올",
@@ -52489,6 +52885,18 @@
       "finished_at": "2026-12-30 02:21"
     },
     {
+      "search_term": "스마트올",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:21"
+    },
+    {
       "search_term": "스쿨런",
       "kind": "normal",
       "from": "20260201",
@@ -53531,6 +53939,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:19"
+    },
+    {
+      "search_term": "스쿨런",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:19"
     },
     {
       "search_term": "스쿨플랫",
@@ -54637,6 +55057,18 @@
       "finished_at": "2026-12-30 02:33"
     },
     {
+      "search_term": "스쿨플랫",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:33"
+    },
+    {
       "search_term": "에듀테크",
       "kind": "normal",
       "from": "20260201",
@@ -55679,6 +56111,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:30"
+    },
+    {
+      "search_term": "에듀테크",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 24,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:30"
     },
     {
       "search_term": "영어",
@@ -56893,6 +57337,18 @@
       "finished_at": "2026-12-30 02:07"
     },
     {
+      "search_term": "영어",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 8,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:07"
+    },
+    {
       "search_term": "옥수수",
       "kind": "normal",
       "from": "20260201",
@@ -58009,6 +58465,18 @@
       "finished_at": "2026-12-30 02:17"
     },
     {
+      "search_term": "옥수수",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:17"
+    },
+    {
       "search_term": "온라인 강의",
       "kind": "normal",
       "from": "20260201",
@@ -58165,6 +58633,18 @@
       "finished_at": "2026-12-30 02:43"
     },
     {
+      "search_term": "온라인 강의",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
+    },
+    {
       "search_term": "온라인 강좌",
       "kind": "normal",
       "from": "20260201",
@@ -58321,6 +58801,18 @@
       "finished_at": "2026-12-30 02:43"
     },
     {
+      "search_term": "온라인 강좌",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
+    },
+    {
       "search_term": "온라인 콘텐츠",
       "kind": "normal",
       "from": "20260201",
@@ -58477,6 +58969,18 @@
       "finished_at": "2026-12-30 02:43"
     },
     {
+      "search_term": "온라인 콘텐츠",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
+    },
+    {
       "search_term": "온라인강의",
       "kind": "normal",
       "from": "20260201",
@@ -58633,6 +59137,18 @@
       "finished_at": "2026-12-30 02:43"
     },
     {
+      "search_term": "온라인강의",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
+    },
+    {
       "search_term": "온라인강좌",
       "kind": "normal",
       "from": "20260201",
@@ -58789,6 +59305,18 @@
       "finished_at": "2026-12-30 02:43"
     },
     {
+      "search_term": "온라인강좌",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
+    },
+    {
       "search_term": "온라인콘텐츠",
       "kind": "normal",
       "from": "20260201",
@@ -58943,6 +59471,18 @@
       "mode": "requests-excel",
       "note": "via 온라인",
       "finished_at": "2026-12-30 02:43"
+    },
+    {
+      "search_term": "온라인콘텐츠",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 4,
+      "mode": "requests-excel",
+      "note": "via 온라인",
+      "finished_at": "2026-12-31 02:44"
     },
     {
       "search_term": "용역",
@@ -77126,6 +77666,30 @@
     },
     {
       "search_term": "용역",
+      "kind": "g2b:bid_pub",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 9,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 90 edu 1",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_pub",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 9,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 60 edu 0",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "용역",
       "kind": "g2b:contract",
       "from": "20261225",
       "to": "20261225",
@@ -77363,6 +77927,54 @@
       "mode": "api",
       "note": "raw 561 edu 153",
       "finished_at": "2026-12-30 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:contract",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 23,
+      "records": 12,
+      "mode": "api",
+      "note": "raw 22801 edu 3195",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:bid",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "api",
+      "note": "raw 222 edu 222",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:award_reg",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 2,
+      "records": 2,
+      "mode": "api",
+      "note": "raw 1303 edu 105",
+      "finished_at": "2026-12-31 02:03"
+    },
+    {
+      "search_term": "용역",
+      "kind": "g2b:plan",
+      "from": "20261230",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 4,
+      "records": 0,
+      "mode": "api",
+      "note": "raw 592 edu 135",
+      "finished_at": "2026-12-31 02:03"
     },
     {
       "search_term": "원아워",
@@ -78469,6 +79081,18 @@
       "finished_at": "2026-12-30 02:36"
     },
     {
+      "search_term": "원아워",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:36"
+    },
+    {
       "search_term": "자작자작",
       "kind": "normal",
       "from": "20260201",
@@ -79513,6 +80137,18 @@
       "finished_at": "2026-12-30 02:23"
     },
     {
+      "search_term": "자작자작",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 2,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:24"
+    },
+    {
       "search_term": "전자도서관",
       "kind": "normal",
       "from": "20260201",
@@ -79669,6 +80305,18 @@
       "finished_at": "2026-12-30 02:42"
     },
     {
+      "search_term": "전자도서관",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 전자",
+      "finished_at": "2026-12-31 02:42"
+    },
+    {
       "search_term": "전자자료",
       "kind": "normal",
       "from": "20260201",
@@ -79825,6 +80473,18 @@
       "finished_at": "2026-12-30 02:42"
     },
     {
+      "search_term": "전자자료",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 전자",
+      "finished_at": "2026-12-31 02:43"
+    },
+    {
       "search_term": "전자콘텐츠",
       "kind": "normal",
       "from": "20260201",
@@ -79979,6 +80639,18 @@
       "mode": "requests-excel",
       "note": "via 전자",
       "finished_at": "2026-12-30 02:42"
+    },
+    {
+      "search_term": "전자콘텐츠",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 전자",
+      "finished_at": "2026-12-31 02:43"
     },
     {
       "search_term": "지니아",
@@ -81097,6 +81769,18 @@
       "finished_at": "2026-12-30 02:26"
     },
     {
+      "search_term": "지니아",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:27"
+    },
+    {
       "search_term": "지니아튜터",
       "kind": "normal",
       "from": "20260201",
@@ -82141,6 +82825,18 @@
       "finished_at": "2026-12-30 02:26"
     },
     {
+      "search_term": "지니아튜터",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 지니아",
+      "finished_at": "2026-12-31 02:27"
+    },
+    {
       "search_term": "천재교과서",
       "kind": "normal",
       "from": "20260201",
@@ -83185,6 +83881,18 @@
       "finished_at": "2026-12-30 02:27"
     },
     {
+      "search_term": "천재교과서",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 천재",
+      "finished_at": "2026-12-31 02:27"
+    },
+    {
       "search_term": "천재교육",
       "kind": "normal",
       "from": "20260201",
@@ -84227,6 +84935,18 @@
       "mode": "requests-excel",
       "note": "via 천재",
       "finished_at": "2026-12-30 02:27"
+    },
+    {
+      "search_term": "천재교육",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "via 천재",
+      "finished_at": "2026-12-31 02:27"
     },
     {
       "search_term": "초코클래스",
@@ -85333,6 +86053,18 @@
       "finished_at": "2026-12-30 02:14"
     },
     {
+      "search_term": "초코클래스",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:14"
+    },
+    {
       "search_term": "초코팝",
       "kind": "normal",
       "from": "20260201",
@@ -86375,6 +87107,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:13"
+    },
+    {
+      "search_term": "초코팝",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:13"
     },
     {
       "search_term": "코딩",
@@ -87575,6 +88319,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:11"
+    },
+    {
+      "search_term": "코딩",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 21,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:11"
     },
     {
       "search_term": "코스웨어",
@@ -88789,6 +89545,18 @@
       "finished_at": "2026-12-30 02:04"
     },
     {
+      "search_term": "코스웨어",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 12,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:04"
+    },
+    {
       "search_term": "클래스팅",
       "kind": "normal",
       "from": "20260201",
@@ -89831,6 +90599,18 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:24"
+    },
+    {
+      "search_term": "클래스팅",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 1,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:24"
     },
     {
       "search_term": "토도수학",
@@ -90877,6 +91657,18 @@
       "finished_at": "2026-12-30 02:06"
     },
     {
+      "search_term": "토도수학",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 21,
+      "mode": "requests-excel",
+      "note": "via 수학",
+      "finished_at": "2026-12-31 02:06"
+    },
+    {
       "search_term": "토도영어",
       "kind": "normal",
       "from": "20260201",
@@ -91919,6 +92711,18 @@
       "mode": "requests-excel",
       "note": "via 영어",
       "finished_at": "2026-12-30 02:07"
+    },
+    {
+      "search_term": "토도영어",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 8,
+      "mode": "requests-excel",
+      "note": "via 영어",
+      "finished_at": "2026-12-31 02:07"
     },
     {
       "search_term": "토도한글",
@@ -92965,6 +93769,18 @@
       "finished_at": "2026-12-30 02:29"
     },
     {
+      "search_term": "토도한글",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 3,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:29"
+    },
+    {
       "search_term": "플랭",
       "kind": "normal",
       "from": "20260201",
@@ -94009,6 +94825,18 @@
       "finished_at": "2026-12-30 02:25"
     },
     {
+      "search_term": "플랭",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 0,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:26"
+    },
+    {
       "search_term": "홈런",
       "kind": "normal",
       "from": "20260201",
@@ -95051,7 +95879,19 @@
       "mode": "requests-excel",
       "note": "",
       "finished_at": "2026-12-30 02:18"
+    },
+    {
+      "search_term": "홈런",
+      "kind": "normal",
+      "from": "20261224",
+      "to": "20261230",
+      "status": "complete",
+      "pages": 1,
+      "records": 3,
+      "mode": "requests-excel",
+      "note": "",
+      "finished_at": "2026-12-31 02:18"
     }
   ],
-  "updated_at": "2026-12-30 02:43"
+  "updated_at": "2026-12-31 02:44"
 }

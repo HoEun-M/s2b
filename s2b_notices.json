@@ -1,15 +1,44 @@
 {
- "exported_at": "2026-12-30 02:46",
+ "exported_at": "2026-12-31 02:46",
  "meta": {
-  "lastImportedAt": "2026-12-30 02:46",
-  "lastSearchPeriod": "20261216~20261229",
-  "total": 184,
+  "lastImportedAt": "2026-12-31 02:46",
+  "lastSearchPeriod": "20261217~20261230",
+  "total": 185,
   "bySource": {
-   "plan": 165,
+   "plan": 166,
    "bid": 19
   }
  },
  "records": [
+  {
+   "id": "s2b_plan:BJ2026123003677",
+   "source": "plan",
+   "seq": "2026123004694",
+   "plan_no": "BJ2026123003677",
+   "name": "2026. 교수학습 보조기기 태블릿PC 구입",
+   "institution": "창원천광학교",
+   "location": "경남 창원시 성산구 원이대로878번길",
+   "region": "경남",
+   "category": "물품",
+   "method": "제한경쟁",
+   "method_reason": "",
+   "order_month": "2026-12",
+   "date": "2026-12-30",
+   "amount": "56,700,000",
+   "usage": "",
+   "spec": "Android 14 이상 또는 iPadOS 17 이상, 옥타코어(8코어) 이상,6GB 이상,10.9인치 ~ 11인치 이상,해상도 WUXGA(2000×1200) 이상, Wi-Fi 5 이상, Bluetooth 5.1 이상,7,000mAh 이상, 전용 펜(필기) 지원 등",
+   "quantity": "81 대",
+   "note": "",
+   "link": "https://www.s2b.kr/S2BNCustomer/tcmp100.do",
+   "keywords": [
+    "수학"
+   ],
+   "excluded": true,
+   "school_level": "기타",
+   "school_category": "기타학교",
+   "last_imported_at": "2026-12-31 02:46",
+   "first_imported_at": "2026-12-31 02:46"
+  },
   {
    "id": "s2b_plan:BJ2026122803676",
    "source": "plan",
@@ -34,7 +63,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-29 02:39"
   },
   {
@@ -61,7 +90,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -88,7 +117,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -115,7 +144,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -142,7 +171,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -169,7 +198,7 @@
    "excluded": true,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-24 02:39"
   },
   {
@@ -196,7 +225,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -223,7 +252,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -250,7 +279,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
@@ -279,7 +308,7 @@
    "excluded": true,
    "school_level": "초",
    "school_category": "초등학교",
-   "last_imported_at": "2026-12-30 02:46",
+   "last_imported_at": "2026-12-31 02:46",
    "first_imported_at": "2026-12-18 02:39"
   },
   {
