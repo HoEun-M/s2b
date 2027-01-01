@@ -1,8 +1,8 @@
 {
- "exported_at": "2027-01-01 02:45",
+ "exported_at": "2027-01-02 02:43",
  "meta": {
-  "lastImportedAt": "2027-01-01 02:45",
-  "lastSearchPeriod": "20261218~20261231",
+  "lastImportedAt": "2027-01-02 02:43",
+  "lastSearchPeriod": "20261219~20270101",
   "total": 185,
   "bySource": {
    "plan": 166,
@@ -36,7 +36,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-31 02:46"
   },
   {
@@ -63,7 +63,7 @@
    "excluded": false,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-29 02:39"
   },
   {
@@ -90,7 +90,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -117,7 +117,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -144,7 +144,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -171,7 +171,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-27 02:38"
   },
   {
@@ -198,7 +198,7 @@
    "excluded": true,
    "school_level": "고",
    "school_category": "고등학교",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-24 02:39"
   },
   {
@@ -225,7 +225,7 @@
    "excluded": false,
    "school_level": "기타",
    "school_category": "기타학교",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
@@ -252,7 +252,7 @@
    "excluded": true,
    "school_level": "기타",
    "school_category": "기타기관",
-   "last_imported_at": "2027-01-01 02:45",
+   "last_imported_at": "2027-01-02 02:43",
    "first_imported_at": "2026-12-23 02:38"
   },
   {
